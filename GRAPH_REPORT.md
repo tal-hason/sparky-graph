@@ -1,7 +1,7 @@
 # Graph Report - sparky-backup  (2026-12-06)
 
 ## Corpus Check
-- 308 files · ~667,038 words
+- 308 files · ~667,212 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 16 file(s) not represented in the graph (top: (none) 8, .service 5, .example 1)
 
@@ -1324,7 +1324,7 @@ Nodes (8): assert, dsl, extractComposeServiceBlock(), fs, path, SERVER_PATH, tes
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `8.1 Security & Backend Routes` connect `memoryGraphUtils.ts` to `apiFetch`, `redactSecretText`?**
-  _High betweenness centrality (0.074) - this node is a cross-community bridge._
+  _High betweenness centrality (0.075) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `redactSecretsInError()` (e.g. with `handleAcpOrSearchRoute()` and `incident-store.js`) actually correct?**
   _`redactSecretsInError()` has 3 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PATH`, `PATH`, `PATH` to the rest of the system?**
@@ -1336,4 +1336,4 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `reaction-commands.test.js` be split into smaller, more focused modules?**
   _Cohesion score 0.08831908831908832 - nodes in this community are weakly interconnected._
 - **Why does `ConfirmModal()` connect `apiFetch` to `Agent Technical Handoff: Knowledge Graph Explorer UI & Visualization Logic`, `memoryGraphUtils.ts`?**
-  _High betweenness centrality (0.064) - this node is a cross-community bridge._
+  _High betweenness centrality (0.065) - this node is a cross-community bridge._

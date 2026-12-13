@@ -60,7 +60,7 @@ hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
 <div class="container">
 
 <h1>sparky-backup — Complete Call Flow &amp; Architecture Documentation</h1>
-<p class="subtitle">Generated from graphify knowledge graph: 7326 nodes, 19264 edges, 306 communities. Commit: 9626b07</p>
+<p class="subtitle">Generated from graphify knowledge graph: 7327 nodes, 19266 edges, 290 communities. Commit: b59ab14</p>
 
 <div class="nav">
     <a href="#overview">Architecture Overview</a>
@@ -94,17 +94,17 @@ flowchart LR
     class BUILD_GRAPH_321CBB04 module;
     ANALYSIS_CLUSTERING_C79796DA("Analysis &amp; Clustering<br/><small>69 nodes</small>")
     class ANALYSIS_CLUSTERING_C79796DA module;
-    OUTPUTS_DOCS_ED82387C("Outputs &amp; Docs<br/><small>17 nodes</small>")
+    OUTPUTS_DOCS_ED82387C("Outputs &amp; Docs<br/><small>18 nodes</small>")
     class OUTPUTS_DOCS_ED82387C module;
-    CLI_SKILLS_9964CBB8("CLI &amp; Skill Installers<br/><small>209 nodes</small>")
+    CLI_SKILLS_9964CBB8("CLI &amp; Skill Installers<br/><small>210 nodes</small>")
     class CLI_SKILLS_9964CBB8 module;
-    INGEST_CACHE_UPDATE_FF457338("Ingestion &amp; Updates<br/><small>262 nodes</small>")
+    INGEST_CACHE_UPDATE_FF457338("Ingestion &amp; Updates<br/><small>211 nodes</small>")
     class INGEST_CACHE_UPDATE_FF457338 module;
-    SERVE_API_35EC8E86("Serving API<br/><small>4414 nodes</small>")
+    SERVE_API_35EC8E86("Serving API<br/><small>4442 nodes</small>")
     class SERVE_API_35EC8E86 module;
-    SECURITY_GLOBAL_5B9C6A04("Security &amp; Global Graph<br/><small>35 nodes</small>")
+    SECURITY_GLOBAL_5B9C6A04("Security &amp; Global Graph<br/><small>3 nodes</small>")
     class SECURITY_GLOBAL_5B9C6A04 module;
-    TESTS_FIXTURES_B84B1DCC("Tests &amp; Fixtures<br/><small>1729 nodes</small>")
+    TESTS_FIXTURES_B84B1DCC("Tests &amp; Fixtures<br/><small>1810 nodes</small>")
     class TESTS_FIXTURES_B84B1DCC module;
     RUNTIME_SERVICES_SPARKY_99E9671F("Runtime Services Sparky<br/><small>45 nodes</small>")
     class RUNTIME_SERVICES_SPARKY_99E9671F module;
@@ -116,20 +116,20 @@ flowchart LR
     class SERVICES_SPARKY_MCP_D7A382D7 module;
     IMAGE_GENERATOR_POLICYJS_B02E260B("Image Generator Policyjs<br/><small>20 nodes</small>")
     class IMAGE_GENERATOR_POLICYJS_B02E260B module;
-    OTHER_D0941E68("Other<br/><small>236 nodes</small>")
+    OTHER_D0941E68("Other<br/><small>209 nodes</small>")
     class OTHER_D0941E68 module;
-    TESTS_FIXTURES_B84B1DCC -->|imports x214| SERVE_API_35EC8E86
-    SERVE_API_35EC8E86 -->|imports x185| TESTS_FIXTURES_B84B1DCC
-    SERVE_API_35EC8E86 -->|imports x95| INGEST_CACHE_UPDATE_FF457338
-    SERVE_API_35EC8E86 -->|imports x39| SECURITY_GLOBAL_5B9C6A04
-    TESTS_FIXTURES_B84B1DCC -->|imports x34| INGEST_CACHE_UPDATE_FF457338
+    TESTS_FIXTURES_B84B1DCC -->|imports x290| SERVE_API_35EC8E86
+    SERVE_API_35EC8E86 -->|imports x180| TESTS_FIXTURES_B84B1DCC
     ANALYSIS_CLUSTERING_C79796DA -->|imports x29| CLI_SKILLS_9964CBB8
-    INGEST_CACHE_UPDATE_FF457338 -->|imports x27| SERVE_API_35EC8E86
+    TESTS_FIXTURES_B84B1DCC -->|imports x28| INGEST_CACHE_UPDATE_FF457338
     TESTS_FIXTURES_B84B1DCC -->|imports x20| ANALYSIS_CLUSTERING_C79796DA
     TESTS_FIXTURES_B84B1DCC -->|imports x19| CLI_SKILLS_9964CBB8
     TESTS_FIXTURES_B84B1DCC -->|imports x17| RUNTIME_SERVICES_SPARKY_99E9671F
-    BUILD_GRAPH_321CBB04 -->|contains x17| SERVE_API_35EC8E86
-    OTHER_D0941E68 -->|contains x16| SERVE_API_35EC8E86
+    BUILD_GRAPH_321CBB04 -->|contains x16| SERVE_API_35EC8E86
+    CLI_SKILLS_9964CBB8 -->|contains x15| ANALYSIS_CLUSTERING_C79796DA
+    WORKSPACE_MCP_SERVICES_84EBF786 -->|imports x15| INGEST_CACHE_UPDATE_FF457338
+    SERVE_API_35EC8E86 -->|imports x14| INGEST_CACHE_UPDATE_FF457338
+    INGEST_CACHE_UPDATE_FF457338 -->|imports x14| TESTS_FIXTURES_B84B1DCC
     classDef entry fill:#422006,stroke:#fbbf24,color:#fde68a,stroke-width:1px;
     classDef api fill:#450a0a,stroke:#f87171,color:#fee2e2,stroke-width:1px;
     classDef async fill:#2e1065,stroke:#a78bfa,color:#ede9fe,stroke-width:1px;
@@ -146,19 +146,19 @@ flowchart LR
     <h4>Architecture Layers</h4>
     <table style="width:100%;font-size:0.85rem;">
       <tr><th>Layer</th><th>Nodes</th><th>Communities</th></tr>
-      <tr><td>Extraction Pipeline</td><td>36</td><td><code>15, 217</code></td></tr><tr><td>Graph Build</td><td>178</td><td><code>7, 159, 56, 197, 288, 225, 235, 75, 100, 129, 144, 203, 17, 138, 52, 6, 110</code></td></tr><tr><td>Analysis &amp; Clustering</td><td>69</td><td><code>117, 189, 202</code></td></tr><tr><td>Outputs &amp; Docs</td><td>17</td><td><code>190, 24</code></td></tr><tr><td>CLI &amp; Skill Installers</td><td>209</td><td><code>128, 5, 253, 256, 228, 106, 112, 121, 185, 265, 273, 282, 133, 279, 285, 107, 108, 65, 32</code></td></tr><tr><td>Ingestion &amp; Updates</td><td>262</td><td><code>18, 58, 139, 55, 142, 114, 161, 212, 246, 28, 22</code></td></tr><tr><td>Serving API</td><td>4414</td><td><code>10, 0, 54, 14, 30, 16, 174, 122, 71, 47, 146, 81, 259, 4, 136, 96, 134, 42, 79, 148, 105, 135, 261, 29, 53, 176, 82, 149, 187, 113, 119, 120, 137, 126, 150, 175, 186, 8, 92, 178, 266, 84, 238, 255, 157, 168, 188, 45, 181, 196, 64, 116, 152, 215, 87, 109, 213, 224, 104, 177, 183, 201, 27, 171, 191, 244, 124, 172, 205, 226, 230, 41, 83, 94, 125, 221, 232, 89, 57, 180, 195, 210, 216, 231, 51, 80, 103, 248, 147, 239, 115, 219, 243, 37, 48, 101, 151, 211, 194, 258, 262, 268, 204, 207, 271, 277, 169, 218, 283, 182, 247, 284, 222, 229, 192, 251, 275, 291, 86, 278, 293, 294, 170, 241, 269, 296, 297, 298, 299, 250, 260, 300, 302, 303, 286, 304, 62, 289, 290, 305, 198</code></td></tr><tr><td>Security &amp; Global Graph</td><td>35</td><td><code>97, 67</code></td></tr><tr><td>Tests &amp; Fixtures</td><td>1729</td><td><code>61, 233, 36, 3, 193, 153, 264, 46, 60, 44, 11, 50, 91, 145, 209, 90, 173, 214, 63, 70, 99, 1, 35, 78, 123, 163, 2, 267, 131, 158, 270, 38, 39, 223, 85, 127, 130, 155, 220, 25, 26, 40, 276, 236, 93, 165, 287, 9, 237, 240, 292, 227, 295, 102, 141, 280, 140, 59, 118, 164, 88, 184, 242, 245, 249, 272, 34, 199, 200, 206, 208</code></td></tr><tr><td>Runtime Services Sparky</td><td>45</td><td><code>162</code></td></tr><tr><td>Workspace Mcp Services</td><td>29</td><td><code>43</code></td></tr><tr><td>Agy Daemon Services</td><td>26</td><td><code>66</code></td></tr><tr><td>Services Sparky Mcp</td><td>21</td><td><code>179</code></td></tr><tr><td>Image Generator Policyjs</td><td>20</td><td><code>234</code></td></tr><tr><td>Other</td><td>236</td><td><code>98, 274, 95, 252, 156, 19, 12, 160, 263, 13, 254, 257, 111, 23, 281, 301, 33, 166, 132, 154, 20, 167, 21, 143, 68, 72, 31, 49, 69, 73, 74, 76, 77</code></td></tr>
+      <tr><td>Extraction Pipeline</td><td>36</td><td><code>15, 217</code></td></tr><tr><td>Graph Build</td><td>178</td><td><code>7, 159, 56, 197, 288, 225, 235, 75, 100, 129, 144, 203, 17, 138, 52, 6, 110</code></td></tr><tr><td>Analysis &amp; Clustering</td><td>69</td><td><code>117, 189, 202</code></td></tr><tr><td>Outputs &amp; Docs</td><td>18</td><td><code>190, 24</code></td></tr><tr><td>CLI &amp; Skill Installers</td><td>210</td><td><code>128, 5, 253, 256, 228, 106, 112, 121, 185, 265, 273, 282, 133, 279, 285, 107, 108, 65, 32</code></td></tr><tr><td>Ingestion &amp; Updates</td><td>211</td><td><code>18, 139, 55, 142, 114, 161, 212, 246, 28, 22</code></td></tr><tr><td>Serving API</td><td>4442</td><td><code>10, 0, 14, 16, 54, 146, 30, 47, 42, 136, 174, 81, 122, 71, 119, 175, 97, 89, 135, 96, 291, 94, 134, 58, 266, 105, 148, 149, 4, 261, 45, 57, 29, 176, 215, 113, 126, 8, 92, 168, 248, 64, 186, 238, 84, 51, 109, 120, 187, 116, 181, 86, 87, 183, 224, 115, 201, 53, 83, 191, 124, 150, 172, 216, 27, 41, 177, 221, 284, 303, 88, 101, 194, 147, 180, 80, 103, 210, 244, 125, 137, 239, 178, 211, 219, 231, 37, 151, 152, 157, 170, 188, 232, 262, 79, 204, 104, 271, 48, 169, 218, 158, 171, 205, 222, 229, 227, 192, 230, 237, 251, 275, 278, 241, 296, 297, 260, 207, 247, 255, 259, 277, 62, 290, 268, 269, 198</code></td></tr><tr><td>Security &amp; Global Graph</td><td>3</td><td><code>67</code></td></tr><tr><td>Tests &amp; Fixtures</td><td>1810</td><td><code>233, 61, 90, 36, 193, 3, 264, 153, 46, 82, 11, 44, 50, 60, 91, 145, 209, 173, 1, 63, 70, 99, 35, 78, 163, 2, 214, 258, 267, 39, 250, 304, 38, 131, 223, 85, 220, 127, 130, 155, 25, 26, 40, 236, 272, 276, 93, 123, 165, 9, 182, 195, 196, 243, 213, 295, 102, 141, 226, 140, 59, 118, 164, 184, 242, 245, 249, 270, 34, 199, 200, 206, 208</code></td></tr><tr><td>Runtime Services Sparky</td><td>45</td><td><code>162</code></td></tr><tr><td>Workspace Mcp Services</td><td>29</td><td><code>43</code></td></tr><tr><td>Agy Daemon Services</td><td>26</td><td><code>66</code></td></tr><tr><td>Services Sparky Mcp</td><td>21</td><td><code>179</code></td></tr><tr><td>Image Generator Policyjs</td><td>20</td><td><code>234</code></td></tr><tr><td>Other</td><td>209</td><td><code>98, 95, 252, 156, 19, 12, 160, 263, 13, 254, 257, 111, 23, 33, 166, 132, 154, 20, 240, 167, 21, 143, 68, 72, 31, 49, 69, 73, 74, 76, 77</code></td></tr>
     </table>
   </div>
   <div class="card">
     <h4>Core Flow</h4>
-    <div class="arrow-chain">Graph Build -&gt; Serving API -&gt; Tests &amp; Fixtures -&gt; Ingestion &amp; Updates -&gt; Runtime Services Sparky -&gt; Services Sparky Mcp -&gt; Other</div>
+    <div class="arrow-chain">Security &amp; Global Graph -&gt; Extraction Pipeline -&gt; Tests &amp; Fixtures -&gt; Serving API -&gt; Ingestion &amp; Updates -&gt; Runtime Services Sparky -&gt; Services Sparky Mcp</div>
   </div>
 </div>
 <div class="grid">
   <div class="card">
     <h4>Graph Report Highlights</h4>
     <ul>
-      <li>7326 nodes · 19264 edges · 306 communities (249 shown, 57 thin omitted)</li>
+      <li>7327 nodes · 19266 edges · 290 communities (238 shown, 52 thin omitted)</li>
       <li>Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 1842 edges (avg confidence: 0.86)</li>
       <li>Token cost: 0 input · 0 output</li>
       <li>1. `Op()` - 404 edges</li>
@@ -1274,16 +1274,17 @@ flowchart LR
 
 <!-- ====== 5. Outputs & Docs ====== -->
 <h2 id="outputs-docs">5. Outputs &amp; Docs</h2>
-<p>Outputs &amp; Docs groups implementation around readabilityjs, services, vertex, search, mostly in services/vertex-search-bridge/html-readability.js, scripts/render-local-kg-html.sh. This section covers 17 nodes and 36 internal edges; the diagram shows only representative relationships to stay readable.</p>
+<p>Outputs &amp; Docs groups implementation around readabilityjs, services, vertex, search, mostly in services/vertex-search-bridge/html-readability.js, scripts/render-local-kg-html.sh. This section covers 18 nodes and 38 internal edges; the diagram shows only representative relationships to stay readable.</p>
 
 <div class="mermaid">
 %%{init: {"theme": "dark", "themeVariables": {"fontSize": "15.0px", "fontFamily": "Segoe UI, system-ui, sans-serif", "primaryColor": "#1e293b", "primaryTextColor": "#e2e8f0", "primaryBorderColor": "#38bdf8", "secondaryColor": "#0f172a", "tertiaryColor": "#334155", "lineColor": "#64748b", "textColor": "#e2e8f0"}, "flowchart": {"htmlLabels": true, "curve": "basis", "nodeSpacing": 48, "rankSpacing": 64, "padding": 14, "diagramPadding": 10, "useMaxWidth": true}}}%%
 flowchart LR
-    %% Section: Outputs &amp; Docs (17 nodes, 36 edges)
+    %% Section: Outputs &amp; Docs (18 nodes, 38 edges)
     subgraph outputs_docs_services_vertex_search_bridge_html_e94ccedb["services/vertex-search-bridge/html-readability.js"]
         services_vertex_search_bridge_html_readability_i_2abb1531("isEmptySpaHtml()<br/><small>services/vertex-search-bridge/html-readability.js</small>")
         services_vertex_search_bridge_html_readability_s_1d690a6f("scanHtmlLinear()<br/><small>services/vertex-search-bridge/html-readability.js</small>")
         services_vertex_search_bridge_html_readability_s_1fda1a6d("skipNestedContainer()<br/><small>services/vertex-search-bridge/html-readability.js</small>")
+        services_vertex_search_bridge_html_readability_e_fd91f98f("extractReadableDom()<br/><small>services/vertex-search-bridge/html-readability.js</small>")
         services_vertex_search_bridge_html_readability_f_41c0a370("findRawBlockEnd()<br/><small>services/vertex-search-bridge/html-readability.js</small>")
         services_vertex_search_bridge_html_readability_s_47bb9c69("scanTag()<br/><small>services/vertex-search-bridge/html-readability.js</small>")
         services_vertex_search_bridge_html_readability_a_d160a8d0("asciiLower()<br/><small>services/vertex-search-bridge/html-readability.js</small>")
@@ -1301,6 +1302,7 @@ flowchart LR
         scripts_render_local_kg_html_bd5fce64("render-local-kg-html.sh")
         scripts_render_local_kg_html_sh_entry_94d55ffc("render-local-kg-html.sh script<br/><small>scripts/render-local-kg-html.sh</small>")
     end
+    services_vertex_search_bridge_html_readability_e_fd91f98f -->|calls| services_vertex_search_bridge_html_readability_s_1d690a6f
     services_vertex_search_bridge_html_readability_f_41c0a370 -->|calls| services_vertex_search_bridge_html_readability_s_47bb9c69
     services_vertex_search_bridge_html_readability_i_2abb1531 -->|calls| services_vertex_search_bridge_html_readability_a_d160a8d0
     services_vertex_search_bridge_html_readability_i_2abb1531 -->|calls| services_vertex_search_bridge_html_readability_f_f6d1438d
@@ -1325,6 +1327,7 @@ flowchart LR
     class services_vertex_search_bridge_html_readability_i_2abb1531 function;
     class services_vertex_search_bridge_html_readability_s_1d690a6f function;
     class services_vertex_search_bridge_html_readability_s_1fda1a6d function;
+    class services_vertex_search_bridge_html_readability_e_fd91f98f function;
     class services_vertex_search_bridge_html_readability_f_41c0a370 function;
     class services_vertex_search_bridge_html_readability_s_47bb9c69 function;
     class services_vertex_search_bridge_html_readability_a_d160a8d0 function;
@@ -1378,6 +1381,14 @@ flowchart LR
 </tr>
 <tr>
   <td>3</td>
+  <td><code>extractReadableDom()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>cdp-browser-renderer.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>fetchPagePrivate()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>html-readability.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br>+1 more</td>
+  <td><code>scanHtmlLinear()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
+  <td>extractReadableDom() node in services/vertex-search-bridge/html-readability.js.</td>
+</tr>
+<tr>
+  <td>4</td>
   <td><code>findCommentEnd()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>isEmptySpaHtml()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br><code>scanHtmlLinear()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br><code>skipNestedContainer()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
@@ -1385,7 +1396,7 @@ flowchart LR
   <td>findCommentEnd() node in services/vertex-search-bridge/html-readability.js.</td>
 </tr>
 <tr>
-  <td>4</td>
+  <td>5</td>
   <td><code>findRawBlockEnd()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>isEmptySpaHtml()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br><code>scanHtmlLinear()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br><code>skipNestedContainer()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
@@ -1393,7 +1404,7 @@ flowchart LR
   <td>findRawBlockEnd() node in services/vertex-search-bridge/html-readability.js.</td>
 </tr>
 <tr>
-  <td>5</td>
+  <td>6</td>
   <td><code>isEmptySpaHtml()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>cdp-browser-renderer.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>fetchPagePrivate()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>html-readability.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
@@ -1401,7 +1412,7 @@ flowchart LR
   <td>Exports documentation data to a target format.</td>
 </tr>
 <tr>
-  <td>6</td>
+  <td>7</td>
   <td><code>parseTagHeader()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>isEmptySpaHtml()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br><code>scanHtmlLinear()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br><code>skipNestedContainer()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
@@ -1409,7 +1420,7 @@ flowchart LR
   <td>parseTagHeader() node in services/vertex-search-bridge/html-readability.js.</td>
 </tr>
 <tr>
-  <td>7</td>
+  <td>8</td>
   <td><code>scanHtmlLinear()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>extractReadableDom()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br><code>isEmptySpaHtml()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
@@ -1417,7 +1428,7 @@ flowchart LR
   <td>Starts scanning or handles scan status.</td>
 </tr>
 <tr>
-  <td>8</td>
+  <td>9</td>
   <td><code>scanTag()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>findRawBlockEnd()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br><code>isEmptySpaHtml()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br><code>scanHtmlLinear()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br>+1 more</td>
@@ -1425,7 +1436,7 @@ flowchart LR
   <td>Starts scanning or handles scan status.</td>
 </tr>
 <tr>
-  <td>9</td>
+  <td>10</td>
   <td><code>skipNestedContainer()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>isEmptySpaHtml()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br><code>scanHtmlLinear()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small><br><code>skipNestedContainer()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
@@ -1433,7 +1444,7 @@ flowchart LR
   <td>skipNestedContainer() node in services/vertex-search-bridge/html-readability.js.</td>
 </tr>
 <tr>
-  <td>10</td>
+  <td>11</td>
   <td><code>html-readability.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
   <td><span class="tag tag-class">Module</span></td>
   <td><code>cdp-browser-renderer.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>url-watcher.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/url-watcher.test.js</small></td>
@@ -1441,7 +1452,7 @@ flowchart LR
   <td>Exports documentation data to a target format.</td>
 </tr>
 <tr>
-  <td>11</td>
+  <td>12</td>
   <td><code>CONTAINER_SKIP_TAGS</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
   <td><span class="tag tag-class">Class</span></td>
   <td>External entry / no inbound edge</td>
@@ -1449,7 +1460,7 @@ flowchart LR
   <td>CONTAINER_SKIP_TAGS node in services/vertex-search-bridge/html-readability.js.</td>
 </tr>
 <tr>
-  <td>12</td>
+  <td>13</td>
   <td><code>RAW_SKIP_TAGS</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
   <td><span class="tag tag-class">Class</span></td>
   <td>External entry / no inbound edge</td>
@@ -1457,7 +1468,7 @@ flowchart LR
   <td>RAW_SKIP_TAGS node in services/vertex-search-bridge/html-readability.js.</td>
 </tr>
 <tr>
-  <td>13</td>
+  <td>14</td>
   <td><code>SPA_MOUNT_IDS</code><br><small style="color:var(--muted)">services/vertex-search-bridge/html-readability.js</small></td>
   <td><span class="tag tag-class">Class</span></td>
   <td>External entry / no inbound edge</td>
@@ -1465,7 +1476,7 @@ flowchart LR
   <td>SPA_MOUNT_IDS node in services/vertex-search-bridge/html-readability.js.</td>
 </tr>
 <tr>
-  <td>14</td>
+  <td>15</td>
   <td><code>render-local-kg-html.sh</code><br><small style="color:var(--muted)">scripts/render-local-kg-html.sh</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
@@ -1473,7 +1484,7 @@ flowchart LR
   <td>Exports documentation data to a target format.</td>
 </tr>
 <tr>
-  <td>15</td>
+  <td>16</td>
   <td><code>HOME</code><br><small style="color:var(--muted)">scripts/render-local-kg-html.sh</small></td>
   <td><span class="tag tag-class">Class</span></td>
   <td>External entry / no inbound edge</td>
@@ -1481,7 +1492,7 @@ flowchart LR
   <td>HOME node in scripts/render-local-kg-html.sh.</td>
 </tr>
 <tr>
-  <td>16</td>
+  <td>17</td>
   <td><code>PATH</code><br><small style="color:var(--muted)">scripts/render-local-kg-html.sh</small></td>
   <td><span class="tag tag-class">Class</span></td>
   <td>External entry / no inbound edge</td>
@@ -1489,7 +1500,7 @@ flowchart LR
   <td>PATH node in scripts/render-local-kg-html.sh.</td>
 </tr>
 <tr>
-  <td>17</td>
+  <td>18</td>
   <td><code>render-local-kg-html.sh script</code><br><small style="color:var(--muted)">scripts/render-local-kg-html.sh</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
@@ -1503,25 +1514,25 @@ flowchart LR
     <h4>Key Files</h4>
     <table style="width:100%;font-size:0.85rem;">
       <tr><th>File</th><th>Coverage</th></tr>
-      <tr><td><code>services/vertex-search-bridge/html-readability.js</code></td><td>13 nodes</td></tr>
+      <tr><td><code>services/vertex-search-bridge/html-readability.js</code></td><td>14 nodes</td></tr>
 <tr><td><code>scripts/render-local-kg-html.sh</code></td><td>4 nodes</td></tr>
     </table>
   </div>
   <div class="card">
     <h4>Design Notes</h4>
-    <p>This section comes from graphify community clustering. Relationship summary: calls x21, contains x12, defines x2, indirect call x1. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
+    <p>This section comes from graphify community clustering. Relationship summary: calls x22, contains x12, indirect call x2, defines x2. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
   </div>
 </div>
 <hr>
 
 <!-- ====== 6. CLI & Skill Installers ====== -->
 <h2 id="cli-skills">6. CLI &amp; Skill Installers</h2>
-<p>CLI &amp; Skill Installers groups implementation around sparky, services, agy, skillmd, mostly in services/sparky-agy/tool-policy.js, services/sparky-agy/acp-session-pool.js, services/sparky-agy/sleep-runner.js. This section covers 209 nodes and 288 internal edges; the diagram shows only representative relationships to stay readable.</p>
+<p>CLI &amp; Skill Installers groups implementation around sparky, services, agy, skillmd, mostly in services/sparky-agy/tool-policy.js, services/sparky-agy/acp-session-pool.js, services/sparky-agy/sleep-runner.js. This section covers 210 nodes and 290 internal edges; the diagram shows only representative relationships to stay readable.</p>
 
 <div class="mermaid">
 %%{init: {"theme": "dark", "themeVariables": {"fontSize": "15.0px", "fontFamily": "Segoe UI, system-ui, sans-serif", "primaryColor": "#1e293b", "primaryTextColor": "#e2e8f0", "primaryBorderColor": "#38bdf8", "secondaryColor": "#0f172a", "tertiaryColor": "#334155", "lineColor": "#64748b", "textColor": "#e2e8f0"}, "flowchart": {"htmlLabels": true, "curve": "basis", "nodeSpacing": 48, "rankSpacing": 64, "padding": 14, "diagramPadding": 10, "useMaxWidth": true}}}%%
 flowchart LR
-    %% Section: CLI &amp; Skill Installers (209 nodes, 288 edges)
+    %% Section: CLI &amp; Skill Installers (210 nodes, 290 edges)
     subgraph cli_skills_services_sparky_agy_tool_policy_js_2b442857["services/sparky-agy/tool-policy.js"]
         services_sparky_agy_tool_policy_istoolallowedfor_4fb9329c("isToolAllowedForProfile()<br/><small>services/sparky-agy/tool-policy.js</small>")
         services_sparky_agy_tool_policy_isallowedforrest_8af3039d("isAllowedForRestrictedTextWa()<br/><small>services/sparky-agy/tool-policy.js</small>")
@@ -1537,14 +1548,12 @@ flowchart LR
         services_sparky_agy_tool_policy_hasnonnullvalue_27056f48("hasNonNullValue()<br/><small>services/sparky-agy/tool-policy.js</small>")
         services_sparky_agy_tool_policy_hasanyforbiddenk_d4a98e35("hasAnyForbiddenKey()<br/><small>services/sparky-agy/tool-policy.js</small>")
     end
-    subgraph cli_skills_services_sparky_agy_acp_session_pool_163dcb43["services/sparky-agy/acp-session-pool.js"]
-        services_sparky_agy_acp_session_pool_createacpse_31825024("executeTurn()<br/><small>services/sparky-agy/acp-session-pool.js</small>")
-        services_sparky_agy_acp_session_pool_createacpse_7a54e4ff("handlePermissionRequest()<br/><small>services/sparky-agy/acp-session-pool.js</small>")
-    end
     subgraph cli_skills_services_sparky_agy_sleep_runner_js_70baf00b["services/sparky-agy/sleep-runner.js"]
         services_sparky_agy_sleep_runner_27646d58("sleep-runner.js")
+        services_sparky_agy_sleep_runner_runsleepconsoli_fbf0e0f8("attemptModel()<br/><small>services/sparky-agy/sleep-runner.js</small>")
         services_sparky_agy_sleep_runner_runsleepconsoli_d36b299e("runSleepConsolidation()<br/><small>services/sparky-agy/sleep-runner.js</small>")
     end
+    services_sparky_agy_acp_session_pool_createacpse_31825024("executeTurn()<br/><small>services/sparky-agy/acp-session-pool.js</small>")
     services_sparky_agy_session_helpers_loadboundedr_13e996a1("loadBoundedRehydration()<br/><small>services/sparky-agy/session-helpers.js</small>")
     services_sparky_agy_session_helpers_loadboundedr_13e996a1 -->|calls| services_sparky_agy_tool_policy_strippolicyspoof_9b8a33a2
     services_sparky_agy_tool_policy_collecttoolargob_c7b739cd -->|calls| services_sparky_agy_tool_policy_parsesingleargva_77d0e0e8
@@ -1566,10 +1575,8 @@ flowchart LR
     services_sparky_agy_tool_policy_istoolallowedfor_4fb9329c -->|calls| services_sparky_agy_tool_policy_isallowedforrest_ff306a5a
     services_sparky_agy_tool_policy_istoolallowedfor_4fb9329c -->|calls| services_sparky_agy_tool_policy_isallowedforrest_ec5c25ab
     services_sparky_agy_tool_policy_istoolallowedfor_4fb9329c -->|calls| services_sparky_agy_tool_policy_isallowedforagyd_e6495157
-    services_sparky_agy_acp_session_pool_createacpse_7a54e4ff -->|calls| services_sparky_agy_tool_policy_collecttoolargob_c7b739cd
-    services_sparky_agy_acp_session_pool_createacpse_7a54e4ff -->|calls| services_sparky_agy_tool_policy_istoolallowedfor_4fb9329c
     services_sparky_agy_sleep_runner_27646d58 -->|imports| services_sparky_agy_tool_policy_collecttoolargob_c7b739cd
-    %% Omitted for readability: 191 nodes, 0 edges
+    %% Omitted for readability: 192 nodes, 0 edges
     class services_sparky_agy_tool_policy_istoolallowedfor_4fb9329c function;
     class services_sparky_agy_tool_policy_isallowedforrest_8af3039d function;
     class services_sparky_agy_tool_policy_strippolicyspoof_9b8a33a2 function;
@@ -1583,10 +1590,10 @@ flowchart LR
     class services_sparky_agy_tool_policy_isallowedforrest_ec5c25ab function;
     class services_sparky_agy_tool_policy_hasnonnullvalue_27056f48 function;
     class services_sparky_agy_tool_policy_hasanyforbiddenk_d4a98e35 function;
-    class services_sparky_agy_acp_session_pool_createacpse_31825024 function;
-    class services_sparky_agy_acp_session_pool_createacpse_7a54e4ff function;
     class services_sparky_agy_sleep_runner_27646d58 module;
+    class services_sparky_agy_sleep_runner_runsleepconsoli_fbf0e0f8 function;
     class services_sparky_agy_sleep_runner_runsleepconsoli_d36b299e function;
+    class services_sparky_agy_acp_session_pool_createacpse_31825024 function;
     class services_sparky_agy_session_helpers_loadboundedr_13e996a1 function;
     classDef entry fill:#422006,stroke:#fbbf24,color:#fde68a,stroke-width:1px;
     classDef api fill:#450a0a,stroke:#f87171,color:#fee2e2,stroke-width:1px;
@@ -1858,7 +1865,7 @@ flowchart LR
       <tr><th>File</th><th>Coverage</th></tr>
       <tr><td><code>services/sparky-agy/tool-policy.js</code></td><td>51 nodes</td></tr>
 <tr><td><code>services/sparky-agy/acp-session-pool.js</code></td><td>22 nodes</td></tr>
-<tr><td><code>services/sparky-agy/sleep-runner.js</code></td><td>20 nodes</td></tr>
+<tr><td><code>services/sparky-agy/sleep-runner.js</code></td><td>21 nodes</td></tr>
 <tr><td><code>services/sparky-agy/hook-utils.js</code></td><td>16 nodes</td></tr>
 <tr><td><code>sparky-mcp/hooks/sparky-hook.js</code></td><td>11 nodes</td></tr>
 <tr><td><code>tal-skills/visual-creation/SKILL.md</code></td><td>10 nodes</td></tr>
@@ -1868,19 +1875,19 @@ flowchart LR
   </div>
   <div class="card">
     <h4>Design Notes</h4>
-    <p>This section comes from graphify community clustering. Relationship summary: contains x146, calls x84, indirect call x41, imports x10. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
+    <p>This section comes from graphify community clustering. Relationship summary: contains x147, calls x85, indirect call x41, imports x10. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
   </div>
 </div>
 <hr>
 
 <!-- ====== 7. Ingestion & Updates ====== -->
 <h2 id="ingest-cache-update">7. Ingestion &amp; Updates</h2>
-<p>Ingestion &amp; Updates groups implementation around services, mcp, sparky, vertex, mostly in services/vertex-search-bridge/url-watcher.js, services/sparky-agy/instagram-policy.js, services/sparky-mcp/http-server.js. This section covers 262 nodes and 475 internal edges; the diagram shows only representative relationships to stay readable.</p>
+<p>Ingestion &amp; Updates groups implementation around services, mcp, sparky, workspace, mostly in services/sparky-agy/instagram-policy.js, services/sparky-mcp/http-server.js, services/workspace-mcp/gmail-tools.js. This section covers 211 nodes and 364 internal edges; the diagram shows only representative relationships to stay readable.</p>
 
 <div class="mermaid">
 %%{init: {"theme": "dark", "themeVariables": {"fontSize": "15.0px", "fontFamily": "Segoe UI, system-ui, sans-serif", "primaryColor": "#1e293b", "primaryTextColor": "#e2e8f0", "primaryBorderColor": "#38bdf8", "secondaryColor": "#0f172a", "tertiaryColor": "#334155", "lineColor": "#64748b", "textColor": "#e2e8f0"}, "flowchart": {"htmlLabels": true, "curve": "basis", "nodeSpacing": 48, "rankSpacing": 64, "padding": 14, "diagramPadding": 10, "useMaxWidth": true}}}%%
 flowchart LR
-    %% Section: Ingestion &amp; Updates (262 nodes, 475 edges)
+    %% Section: Ingestion &amp; Updates (211 nodes, 364 edges)
     subgraph ingest_cache_update_services_workspace_mcp_googl_1d307a9c["services/workspace-mcp/google-rest.js"]
         services_workspace_mcp_google_rest_googlerestreq_2e79de8c("googleRestRequest()<br/><small>services/workspace-mcp/google-rest.js</small>")
         services_workspace_mcp_google_rest_clamplimit_c58faac2("clampLimit()<br/><small>services/workspace-mcp/google-rest.js</small>")
@@ -1894,21 +1901,21 @@ flowchart LR
         services_workspace_mcp_calendar_tools_executecal_9f90ff21("executeCalendarTool()<br/><small>services/workspace-mcp/calendar-tools.js</small>")
         services_workspace_mcp_calendar_tools_normalizee_c0dd64a1("normalizeEventDateTime()<br/><small>services/workspace-mcp/calendar-tools.js</small>")
     end
+    subgraph ingest_cache_update_services_sparky_agy_instagra_855be869["services/sparky-agy/instagram-policy.js"]
+        services_sparky_agy_instagram_policy_createinsta_1f65efbd("isAllowedForDailyPost()<br/><small>services/sparky-agy/instagram-policy.js</small>")
+        services_sparky_agy_instagram_policy_isplainobj_7b531d83("isPlainObj()<br/><small>services/sparky-agy/instagram-policy.js</small>")
+    end
     subgraph ingest_cache_update_services_sparky_mcp_http_ser_31578284["services/sparky-mcp/http-server.js"]
         services_sparky_mcp_http_server_createmcphttpser_97c954bb("createMcpHttpServer()<br/><small>services/sparky-mcp/http-server.js</small>")
         services_sparky_mcp_http_server_0a76e8a3("http-server.js")
-    end
-    subgraph ingest_cache_update_services_vertex_search_bridg_a93c8f86["services/vertex-search-bridge/url-watcher-job.js"]
-        services_vertex_search_bridge_url_watcher_job_a979ecb3("url-watcher-job.js")
-        services_vertex_search_bridge_url_watcher_job_cr_f33d39c1("createUrlWatcherJob()<br/><small>services/vertex-search-bridge/url-watcher-job.js</small>")
     end
     subgraph ingest_cache_update_services_workspace_mcp_drive_4cec2db5["services/workspace-mcp/drive-tools.js"]
         services_workspace_mcp_drive_tools_executedrivet_5f98ba6f("executeDriveTool()<br/><small>services/workspace-mcp/drive-tools.js</small>")
         services_workspace_mcp_drive_tools_isutf8textdri_98ad0f5f("isUtf8TextDriveFile()<br/><small>services/workspace-mcp/drive-tools.js</small>")
     end
-    services_sparky_agy_instagram_policy_createinsta_1f65efbd("isAllowedForDailyPost()<br/><small>services/sparky-agy/instagram-policy.js</small>")
     services_sparky_mcp_index_511be458("index.js")
     services_vertex_search_bridge_omni_video_client_3f44c7ce("generateOmniVideo()<br/><small>services/vertex-search-bridge/omni-video-client.js</small>")
+    services_workspace_mcp_gmail_tools_executegmailt_9c24ab3a("executeGmailTool()<br/><small>services/workspace-mcp/gmail-tools.js</small>")
     services_workspace_mcp_calendar_tools_calendarre_456d14b7 -->|calls| services_workspace_mcp_google_rest_googlerestreq_2e79de8c
     services_workspace_mcp_calendar_tools_executecal_9f90ff21 -->|calls| services_workspace_mcp_google_rest_clamplimit_c58faac2
     services_workspace_mcp_calendar_tools_executecal_9f90ff21 -->|calls| services_workspace_mcp_calendar_tools_calendarre_456d14b7
@@ -1921,8 +1928,10 @@ flowchart LR
     services_workspace_mcp_google_rest_googlerestreq_2e79de8c -->|calls| services_workspace_mcp_google_rest_fetchwithgoog_79721c84
     services_workspace_mcp_google_rest_uploaddrivemu_c52d5da6 -->|calls| services_workspace_mcp_google_rest_builddrivemul_4049ff80
     services_workspace_mcp_google_rest_uploaddrivemu_c52d5da6 -->|calls| services_workspace_mcp_google_rest_googlerestreq_2e79de8c
+    services_sparky_agy_instagram_policy_createinsta_1f65efbd -->|calls| services_sparky_agy_instagram_policy_isplainobj_7b531d83
+    services_workspace_mcp_gmail_tools_executegmailt_9c24ab3a -->|calls| services_workspace_mcp_google_rest_clamplimit_c58faac2
     services_sparky_mcp_http_server_0a76e8a3 -->|imports| services_sparky_mcp_index_511be458
-    %% Omitted for readability: 244 nodes, 0 edges
+    %% Omitted for readability: 193 nodes, 0 edges
     class services_workspace_mcp_google_rest_googlerestreq_2e79de8c function;
     class services_workspace_mcp_google_rest_clamplimit_c58faac2 function;
     class services_workspace_mcp_google_rest_uploaddrivemu_c52d5da6 function;
@@ -1932,15 +1941,15 @@ flowchart LR
     class services_workspace_mcp_calendar_tools_calendarre_456d14b7 function;
     class services_workspace_mcp_calendar_tools_executecal_9f90ff21 function;
     class services_workspace_mcp_calendar_tools_normalizee_c0dd64a1 function;
+    class services_sparky_agy_instagram_policy_createinsta_1f65efbd function;
+    class services_sparky_agy_instagram_policy_isplainobj_7b531d83 function;
     class services_sparky_mcp_http_server_createmcphttpser_97c954bb function;
     class services_sparky_mcp_http_server_0a76e8a3 module;
-    class services_vertex_search_bridge_url_watcher_job_a979ecb3 module;
-    class services_vertex_search_bridge_url_watcher_job_cr_f33d39c1 function;
     class services_workspace_mcp_drive_tools_executedrivet_5f98ba6f function;
     class services_workspace_mcp_drive_tools_isutf8textdri_98ad0f5f function;
-    class services_sparky_agy_instagram_policy_createinsta_1f65efbd function;
     class services_sparky_mcp_index_511be458 module;
     class services_vertex_search_bridge_omni_video_client_3f44c7ce function;
+    class services_workspace_mcp_gmail_tools_executegmailt_9c24ab3a function;
     classDef entry fill:#422006,stroke:#fbbf24,color:#fde68a,stroke-width:1px;
     classDef api fill:#450a0a,stroke:#f87171,color:#fee2e2,stroke-width:1px;
     classDef async fill:#2e1065,stroke:#a78bfa,color:#ede9fe,stroke-width:1px;
@@ -2209,31 +2218,31 @@ flowchart LR
     <h4>Key Files</h4>
     <table style="width:100%;font-size:0.85rem;">
       <tr><th>File</th><th>Coverage</th></tr>
-      <tr><td><code>services/vertex-search-bridge/url-watcher.js</code></td><td>38 nodes</td></tr>
-<tr><td><code>services/sparky-agy/instagram-policy.js</code></td><td>37 nodes</td></tr>
+      <tr><td><code>services/sparky-agy/instagram-policy.js</code></td><td>35 nodes</td></tr>
 <tr><td><code>services/sparky-mcp/http-server.js</code></td><td>27 nodes</td></tr>
 <tr><td><code>services/workspace-mcp/gmail-tools.js</code></td><td>26 nodes</td></tr>
 <tr><td><code>services/vertex-search-bridge/omni-video-client.js</code></td><td>24 nodes</td></tr>
 <tr><td><code>services/sparky-mcp/index.js</code></td><td>18 nodes</td></tr>
 <tr><td><code>services/shared/google-oauth-client.js</code></td><td>13 nodes</td></tr>
 <tr><td><code>services/workspace-mcp/google-oauth-client.js</code></td><td>13 nodes</td></tr>
+<tr><td><code>tal-skills/video-direction/SKILL.md</code></td><td>11 nodes</td></tr>
     </table>
   </div>
   <div class="card">
     <h4>Design Notes</h4>
-    <p>This section comes from graphify community clustering. Relationship summary: calls x190, contains x154, indirect call x71, imports x34. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
+    <p>This section comes from graphify community clustering. Relationship summary: calls x138, contains x137, indirect call x43, imports x21. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
   </div>
 </div>
 <hr>
 
 <!-- ====== 8. Serving API ====== -->
 <h2 id="serve-api">8. Serving API</h2>
-<p>Serving API groups implementation around vertex, bridge, search, services, mostly in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js, dashboard-dist/assets/index-BLStSfuh.js, services/vertex-search-bridge/server.js. This section covers 4414 nodes and 13802 internal edges; the diagram shows only representative relationships to stay readable.</p>
+<p>Serving API groups implementation around vertex, bridge, search, services, mostly in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js, dashboard-dist/assets/index-BLStSfuh.js, services/vertex-search-bridge/server.js. This section covers 4442 nodes and 13957 internal edges; the diagram shows only representative relationships to stay readable.</p>
 
 <div class="mermaid">
 %%{init: {"theme": "dark", "themeVariables": {"fontSize": "15.0px", "fontFamily": "Segoe UI, system-ui, sans-serif", "primaryColor": "#1e293b", "primaryTextColor": "#e2e8f0", "primaryBorderColor": "#38bdf8", "secondaryColor": "#0f172a", "tertiaryColor": "#334155", "lineColor": "#64748b", "textColor": "#e2e8f0"}, "flowchart": {"htmlLabels": true, "curve": "basis", "nodeSpacing": 48, "rankSpacing": 64, "padding": 14, "diagramPadding": 10, "useMaxWidth": true}}}%%
 flowchart LR
-    %% Section: Serving API (4414 nodes, 13802 edges)
+    %% Section: Serving API (4442 nodes, 13957 edges)
     subgraph serve_api_dashboard_dist_assets_MemoryGraphCanva_438fed28["dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js"]
         services_vertex_search_bridge_dashboard_dist_ass_a1039a90("_V()<br/><small>dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small>")
         services_vertex_search_bridge_dashboard_dist_ass_ef2b0714("r2()<br/><small>dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small>")
@@ -2269,11 +2278,11 @@ flowchart LR
     services_vertex_search_bridge_dashboard_dist_ass_90e57e16 -->|method| services_vertex_search_bridge_dashboard_dist_ass_e1e8297e
     services_vertex_search_bridge_dashboard_dist_ass_45d87842 -->|calls| services_vertex_search_bridge_dashboard_dist_ass_4d9bf344
     services_vertex_search_bridge_dashboard_dist_ass_59251d66 -->|calls| services_vertex_search_bridge_dashboard_dist_ass_45d87842
+    services_vertex_search_bridge_dashboard_dist_ass_29c32dde -->|calls| services_vertex_search_bridge_dashboard_dist_ass_5c72c831
     services_vertex_search_bridge_dashboard_dist_ass_86f663f0 -->|calls| services_vertex_search_bridge_dashboard_dist_ass_fb1bf834
     services_vertex_search_bridge_dashboard_dist_ass_fb1bf834 -->|calls| services_vertex_search_bridge_dashboard_dist_ass_29c32dde
-    services_vertex_search_bridge_dashboard_dist_ass_29c32dde -->|calls| services_vertex_search_bridge_dashboard_dist_ass_5c72c831
     services_vertex_search_bridge_dashboard_dist_ass_a1039a90 -->|calls| services_vertex_search_bridge_dashboard_dist_ass_385a664a
-    %% Omitted for readability: 4396 nodes, 0 edges
+    %% Omitted for readability: 4424 nodes, 0 edges
     class services_vertex_search_bridge_dashboard_dist_ass_a1039a90 function;
     class services_vertex_search_bridge_dashboard_dist_ass_ef2b0714 function;
     class services_vertex_search_bridge_dashboard_dist_ass_720312af function;
@@ -2315,14 +2324,6 @@ flowchart LR
 </tr>
 <tr>
   <td>1</td>
-  <td><code>dk()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>Pm()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>setColor()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><code>De()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>draw()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>e()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br>+5 more</td>
-  <td>dk() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
-</tr>
-<tr>
-  <td>2</td>
   <td><code>iK()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>nK()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2330,15 +2331,7 @@ flowchart LR
   <td>iK() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>3</td>
-  <td><code>lk()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>Cm()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>Pm()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><code>_getDistanceToBezierEdge2()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>r()</code><br><small style="color:var(--muted)">dashboard-dist/assets/index-BLStSfuh.js</small></td>
-  <td>lk() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
-</tr>
-<tr>
-  <td>4</td>
+  <td>2</td>
   <td><code>mk()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>bU()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>fU()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2346,7 +2339,7 @@ flowchart LR
   <td>mk() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>5</td>
+  <td>3</td>
   <td><code>Oo()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>U0()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2354,7 +2347,7 @@ flowchart LR
   <td>Oo() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>6</td>
+  <td>4</td>
   <td><code>br()</code><br><small style="color:var(--muted)">dashboard-dist/assets/index-BLStSfuh.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>bn()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>Fy()</code><br><small style="color:var(--muted)">dashboard-dist/assets/index-BLStSfuh.js</small><br><code>Hi()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br>+3 more</td>
@@ -2362,7 +2355,7 @@ flowchart LR
   <td>br() node in dashboard-dist/assets/index-BLStSfuh.js.</td>
 </tr>
 <tr>
-  <td>7</td>
+  <td>5</td>
   <td><code>MemoryGraphCanvas-DT0t4lT3.js</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-class">Class</span></td>
   <td><code>Fp</code><br><small style="color:var(--muted)">dashboard-dist/assets/index-BLStSfuh.js</small></td>
@@ -2370,15 +2363,7 @@ flowchart LR
   <td>Builds dependency relationships and graph data.</td>
 </tr>
 <tr>
-  <td>8</td>
-  <td><code>a2()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td>External entry / no inbound edge</td>
-  <td><code>me()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>n()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>o2()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td>a2() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
-</tr>
-<tr>
-  <td>9</td>
+  <td>6</td>
   <td><code>A5()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
@@ -2386,7 +2371,7 @@ flowchart LR
   <td>A5() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>10</td>
+  <td>7</td>
   <td><code>AG()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>Ek()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2394,7 +2379,15 @@ flowchart LR
   <td>AG() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>11</td>
+  <td>8</td>
+  <td><code>aj()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>uj()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td><code>dn()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>n()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>nt()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td>aj() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
+</tr>
+<tr>
+  <td>9</td>
   <td><code>_apply()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
@@ -2402,15 +2395,7 @@ flowchart LR
   <td>_apply() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>12</td>
-  <td><code>AU()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>jN()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><code>shift()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td>AU() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
-</tr>
-<tr>
-  <td>13</td>
+  <td>10</td>
   <td><code>aV()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>uV()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2418,7 +2403,15 @@ flowchart LR
   <td>aV() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>14</td>
+  <td>11</td>
+  <td><code>aW()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>cB()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td><code>e()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>fF()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>Re()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td>aW() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
+</tr>
+<tr>
+  <td>12</td>
   <td><code>ax()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>Ie()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2426,7 +2419,7 @@ flowchart LR
   <td>ax() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>15</td>
+  <td>13</td>
   <td><code>_B()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>wB()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2434,7 +2427,7 @@ flowchart LR
   <td>_B() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>16</td>
+  <td>14</td>
   <td><code>B0()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>gj()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2442,7 +2435,15 @@ flowchart LR
   <td>B0() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>17</td>
+  <td>15</td>
+  <td><code>b3()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td>External entry / no inbound edge</td>
+  <td><code>m3()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td>b3() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
+</tr>
+<tr>
+  <td>16</td>
   <td><code>B5()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
@@ -2450,7 +2451,7 @@ flowchart LR
   <td>B5() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>18</td>
+  <td>17</td>
   <td><code>bG()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>_G()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2458,7 +2459,7 @@ flowchart LR
   <td>bG() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>19</td>
+  <td>18</td>
   <td><code>_bindHammer()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
@@ -2466,7 +2467,7 @@ flowchart LR
   <td>_bindHammer() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>20</td>
+  <td>19</td>
   <td><code>bj()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
@@ -2474,7 +2475,7 @@ flowchart LR
   <td>bj() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>21</td>
+  <td>20</td>
   <td><code>bk()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>Ht()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>Ie()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2482,15 +2483,7 @@ flowchart LR
   <td>bk() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>22</td>
-  <td><code>bL()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>updateOnly()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><code>WN()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td>bL() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
-</tr>
-<tr>
-  <td>23</td>
+  <td>21</td>
   <td><code>bU()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>getPointer()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2498,7 +2491,7 @@ flowchart LR
   <td>bU() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>24</td>
+  <td>22</td>
   <td><code>c8()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
@@ -2506,15 +2499,7 @@ flowchart LR
   <td>c8() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>25</td>
-  <td><code>cF()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>_drawDashedLine()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>MemoryGraphCanvas-DT0t4lT3.js</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><code>e()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>i5()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>moveTo()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br>+1 more</td>
-  <td>cF() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
-</tr>
-<tr>
-  <td>26</td>
+  <td>23</td>
   <td><code>check()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>parse()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2522,7 +2507,7 @@ flowchart LR
   <td>check() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>27</td>
+  <td>24</td>
   <td><code>checkFields()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>check()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
@@ -2530,7 +2515,7 @@ flowchart LR
   <td>checkFields() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>28</td>
+  <td>25</td>
   <td><code>_clean()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
@@ -2538,20 +2523,44 @@ flowchart LR
   <td>_clean() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 <tr>
-  <td>29</td>
-  <td><code>Cm()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>_drawForces()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>Pm()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td><code>lk()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
-  <td>Cm() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
-</tr>
-<tr>
-  <td>30</td>
+  <td>26</td>
   <td><code>_constructOptions()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td><code>_update()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>getOptions()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
   <td>No direct outbound edge</td>
   <td>_constructOptions() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
+</tr>
+<tr>
+  <td>27</td>
+  <td><code>_create()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td>External entry / no inbound edge</td>
+  <td><code>_clean()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>_handleObject()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>_makeButton()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br>+11 more</td>
+  <td>_create() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
+</tr>
+<tr>
+  <td>28</td>
+  <td><code>cU()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>dU()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td>No direct outbound edge</td>
+  <td>cU() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
+</tr>
+<tr>
+  <td>29</td>
+  <td><code>cV()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>nF()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td><code>n()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td>cV() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
+</tr>
+<tr>
+  <td>30</td>
+  <td><code>d8()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>c8()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td><code>l8()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small><br><code>Pi()</code><br><small style="color:var(--muted)">dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</small></td>
+  <td>d8() node in dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js.</td>
 </tr>
 </table>
 
@@ -2562,91 +2571,36 @@ flowchart LR
       <tr><th>File</th><th>Coverage</th></tr>
       <tr><td><code>dashboard-dist/assets/MemoryGraphCanvas-DT0t4lT3.js</code></td><td>1500 nodes</td></tr>
 <tr><td><code>dashboard-dist/assets/index-BLStSfuh.js</code></td><td>533 nodes</td></tr>
-<tr><td><code>services/vertex-search-bridge/server.js</code></td><td>290 nodes</td></tr>
+<tr><td><code>services/vertex-search-bridge/server.js</code></td><td>291 nodes</td></tr>
+<tr><td><code>services/vertex-search-bridge/url-watcher.js</code></td><td>42 nodes</td></tr>
+<tr><td><code>services/vertex-search-bridge/kg-store.js</code></td><td>41 nodes</td></tr>
 <tr><td><code>dashboard-ui/src/types.ts</code></td><td>40 nodes</td></tr>
-<tr><td><code>services/vertex-search-bridge/kg-store.js</code></td><td>40 nodes</td></tr>
 <tr><td><code>vertex-search-bridge/dashboard-ui/package.json</code></td><td>36 nodes</td></tr>
 <tr><td><code>services/vertex-search-bridge/family-relay.js</code></td><td>36 nodes</td></tr>
-<tr><td><code>services/vertex-search-bridge/sentinel-jobs.js</code></td><td>34 nodes</td></tr>
     </table>
   </div>
   <div class="card">
     <h4>Design Notes</h4>
-    <p>This section comes from graphify community clustering. Relationship summary: calls x7699, contains x2623, indirect call x1200, imports x916. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
+    <p>This section comes from graphify community clustering. Relationship summary: calls x7782, contains x2636, indirect call x1238, imports x911. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
   </div>
 </div>
 <hr>
 
 <!-- ====== 9. Security & Global Graph ====== -->
 <h2 id="security-global">9. Security &amp; Global Graph</h2>
-<p>Security &amp; Global Graph groups implementation around services, http, ssrf, clientjs, mostly in services/vertex-search-bridge/ssrf-http-client.js, scripts/sync-services-to-repo.sh. This section covers 35 nodes and 59 internal edges; the diagram shows only representative relationships to stay readable.</p>
+<p>Security &amp; Global Graph groups implementation around sync, services, reposh, scripts, mostly in scripts/sync-services-to-repo.sh. This section covers 3 nodes and 3 internal edges; the diagram shows only representative relationships to stay readable.</p>
 
 <div class="mermaid">
 %%{init: {"theme": "dark", "themeVariables": {"fontSize": "15.0px", "fontFamily": "Segoe UI, system-ui, sans-serif", "primaryColor": "#1e293b", "primaryTextColor": "#e2e8f0", "primaryBorderColor": "#38bdf8", "secondaryColor": "#0f172a", "tertiaryColor": "#334155", "lineColor": "#64748b", "textColor": "#e2e8f0"}, "flowchart": {"htmlLabels": true, "curve": "basis", "nodeSpacing": 48, "rankSpacing": 64, "padding": 14, "diagramPadding": 10, "useMaxWidth": true}}}%%
 flowchart LR
-    %% Section: Security &amp; Global Graph (35 nodes, 59 edges)
-    subgraph security_global_services_vertex_search_bridge_ss_cfda76a4["services/vertex-search-bridge/ssrf-http-client.js"]
-        services_vertex_search_bridge_ssrf_http_client_f_f2edbc09("fetchBufferFromUrl()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_f_eae049a4("fetchPinnedRawResponse()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_i_66fe7af6("isPrivateOrLocalIp()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_h_69f58a01("handleWebReadRoute()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_r_03c7c988("resolveSafeMediaFilePath()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_a_97928038("assertDnsWithDeadline()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_a_96138c2c("assertSafePublicUrlWithDns()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_f_ec4c0700("fetchPinnedHttpBuffer()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_r_51f9b770("readHeaderValue()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_f_45a1f7f8("flattenResponseHeaders()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_c_536ddc4f("combineAbortSignals()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_r_a4c68391("readResponseBuffer()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_t_c577b81b("tooLargeError()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_i_149d95f3("isCapabilityOrSensitiveUrl()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_p_3dcf87e5("parseIpv4ToUint32()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_i_f128c62a("isPrivateOrLocalIpv4Uint32()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-        services_vertex_search_bridge_ssrf_http_client_p_c71196b6("parseIpv6Groups()<br/><small>services/vertex-search-bridge/ssrf-http-client.js</small>")
-    end
+    %% Section: Security &amp; Global Graph (3 nodes, 3 edges)
     scripts_sync_services_to_repo_sh_entry_78eaaa82("sync-services-to-repo.sh script<br/><small>scripts/sync-services-to-repo.sh</small>")
-    services_vertex_search_bridge_ssrf_http_client_a_97928038 -->|calls| services_vertex_search_bridge_ssrf_http_client_a_96138c2c
-    services_vertex_search_bridge_ssrf_http_client_a_96138c2c -->|calls| services_vertex_search_bridge_ssrf_http_client_i_66fe7af6
-    services_vertex_search_bridge_ssrf_http_client_f_f2edbc09 -->|calls| services_vertex_search_bridge_ssrf_http_client_a_97928038
-    services_vertex_search_bridge_ssrf_http_client_f_f2edbc09 -->|calls| services_vertex_search_bridge_ssrf_http_client_f_ec4c0700
-    services_vertex_search_bridge_ssrf_http_client_f_f2edbc09 -->|calls| services_vertex_search_bridge_ssrf_http_client_f_f2edbc09
-    services_vertex_search_bridge_ssrf_http_client_f_f2edbc09 -->|calls| services_vertex_search_bridge_ssrf_http_client_r_51f9b770
-    services_vertex_search_bridge_ssrf_http_client_f_f2edbc09 -->|calls| services_vertex_search_bridge_ssrf_http_client_f_45a1f7f8
-    services_vertex_search_bridge_ssrf_http_client_f_f2edbc09 -->|calls| services_vertex_search_bridge_ssrf_http_client_c_536ddc4f
-    services_vertex_search_bridge_ssrf_http_client_f_f2edbc09 -->|calls| services_vertex_search_bridge_ssrf_http_client_r_a4c68391
-    services_vertex_search_bridge_ssrf_http_client_f_ec4c0700 -->|calls| services_vertex_search_bridge_ssrf_http_client_t_c577b81b
-    services_vertex_search_bridge_ssrf_http_client_f_eae049a4 -->|calls| services_vertex_search_bridge_ssrf_http_client_a_97928038
-    services_vertex_search_bridge_ssrf_http_client_f_eae049a4 -->|calls| services_vertex_search_bridge_ssrf_http_client_c_536ddc4f
-    services_vertex_search_bridge_ssrf_http_client_f_eae049a4 -->|calls| services_vertex_search_bridge_ssrf_http_client_r_51f9b770
-    services_vertex_search_bridge_ssrf_http_client_f_eae049a4 -->|calls| services_vertex_search_bridge_ssrf_http_client_r_a4c68391
-    services_vertex_search_bridge_ssrf_http_client_f_eae049a4 -->|calls| services_vertex_search_bridge_ssrf_http_client_f_ec4c0700
-    services_vertex_search_bridge_ssrf_http_client_f_eae049a4 -->|calls| services_vertex_search_bridge_ssrf_http_client_f_45a1f7f8
-    services_vertex_search_bridge_ssrf_http_client_h_69f58a01 -->|calls| services_vertex_search_bridge_ssrf_http_client_a_96138c2c
-    services_vertex_search_bridge_ssrf_http_client_h_69f58a01 -->|calls| services_vertex_search_bridge_ssrf_http_client_i_149d95f3
-    services_vertex_search_bridge_ssrf_http_client_i_66fe7af6 -->|calls| services_vertex_search_bridge_ssrf_http_client_p_3dcf87e5
-    services_vertex_search_bridge_ssrf_http_client_i_66fe7af6 -->|calls| services_vertex_search_bridge_ssrf_http_client_i_f128c62a
-    services_vertex_search_bridge_ssrf_http_client_i_66fe7af6 -->|calls| services_vertex_search_bridge_ssrf_http_client_p_c71196b6
-    services_vertex_search_bridge_ssrf_http_client_p_c71196b6 -->|calls| services_vertex_search_bridge_ssrf_http_client_p_3dcf87e5
-    services_vertex_search_bridge_ssrf_http_client_r_a4c68391 -->|calls| services_vertex_search_bridge_ssrf_http_client_t_c577b81b
-    %% Omitted for readability: 17 nodes, 0 edges
-    class services_vertex_search_bridge_ssrf_http_client_f_f2edbc09 function;
-    class services_vertex_search_bridge_ssrf_http_client_f_eae049a4 function;
-    class services_vertex_search_bridge_ssrf_http_client_i_66fe7af6 function;
-    class services_vertex_search_bridge_ssrf_http_client_h_69f58a01 api;
-    class services_vertex_search_bridge_ssrf_http_client_r_03c7c988 function;
-    class services_vertex_search_bridge_ssrf_http_client_a_97928038 async;
-    class services_vertex_search_bridge_ssrf_http_client_a_96138c2c async;
-    class services_vertex_search_bridge_ssrf_http_client_f_ec4c0700 function;
-    class services_vertex_search_bridge_ssrf_http_client_r_51f9b770 function;
-    class services_vertex_search_bridge_ssrf_http_client_f_45a1f7f8 function;
-    class services_vertex_search_bridge_ssrf_http_client_c_536ddc4f function;
-    class services_vertex_search_bridge_ssrf_http_client_r_a4c68391 function;
-    class services_vertex_search_bridge_ssrf_http_client_t_c577b81b function;
-    class services_vertex_search_bridge_ssrf_http_client_i_149d95f3 function;
-    class services_vertex_search_bridge_ssrf_http_client_p_3dcf87e5 function;
-    class services_vertex_search_bridge_ssrf_http_client_i_f128c62a function;
-    class services_vertex_search_bridge_ssrf_http_client_p_c71196b6 function;
+    scripts_sync_services_to_repo_check_forbidden_fi_14f514cc("check_forbidden_filename()<br/><small>scripts/sync-services-to-repo.sh</small>")
+    scripts_sync_services_to_repo_576e5bf5("sync-services-to-repo.sh")
+    scripts_sync_services_to_repo_sh_entry_78eaaa82 -->|calls| scripts_sync_services_to_repo_check_forbidden_fi_14f514cc
     class scripts_sync_services_to_repo_sh_entry_78eaaa82 function;
+    class scripts_sync_services_to_repo_check_forbidden_fi_14f514cc function;
+    class scripts_sync_services_to_repo_576e5bf5 function;
     classDef entry fill:#422006,stroke:#fbbf24,color:#fde68a,stroke-width:1px;
     classDef api fill:#450a0a,stroke:#f87171,color:#fee2e2,stroke-width:1px;
     classDef async fill:#2e1065,stroke:#a78bfa,color:#ede9fe,stroke-width:1px;
@@ -2670,243 +2624,27 @@ flowchart LR
 </tr>
 <tr>
   <td>1</td>
-  <td><code>assertDnsWithDeadline()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-async">Async</span></td>
-  <td><code>assertSafeBrowserUrlAsync()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>cdp-browser-renderer.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>fetchBufferFromUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br>+3 more</td>
-  <td><code>assertSafePublicUrlWithDns()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>assertDnsWithDeadline() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
+  <td><code>sync-services-to-repo.sh</code><br><small style="color:var(--muted)">scripts/sync-services-to-repo.sh</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>sync-services-to-repo.sh node in scripts/sync-services-to-repo.sh.</td>
 </tr>
 <tr>
   <td>2</td>
-  <td><code>assertSafePublicUrlWithDns()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-async">Async</span></td>
-  <td><code>assertDnsWithDeadline()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>createHostAdapters()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/host-adapters.js</small><br><code>handleWebReadRoute()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br>+2 more</td>
-  <td><code>isPrivateOrLocalIp()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>assertSafePublicUrlWithDns() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
+  <td><code>check_forbidden_filename()</code><br><small style="color:var(--muted)">scripts/sync-services-to-repo.sh</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>sync-services-to-repo.sh script</code><br><small style="color:var(--muted)">scripts/sync-services-to-repo.sh</small></td>
+  <td>No direct outbound edge</td>
+  <td>check_forbidden_filename() node in scripts/sync-services-to-repo.sh.</td>
 </tr>
 <tr>
   <td>3</td>
-  <td><code>combineAbortSignals()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>fetchBufferFromUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>fetchPinnedRawResponse()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>No direct outbound edge</td>
-  <td>combineAbortSignals() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>4</td>
-  <td><code>fetchBufferFromUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>cdp-browser-renderer.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>fetchBufferFromUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>fetchPagePrivate()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br>+2 more</td>
-  <td><code>assertDnsWithDeadline()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>combineAbortSignals()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>fetchBufferFromUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br>+4 more</td>
-  <td>fetchBufferFromUrl() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>5</td>
-  <td><code>fetchPinnedHttpBuffer()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>fetchBufferFromUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>fetchPinnedRawResponse()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><code>tooLargeError()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>fetchPinnedHttpBuffer() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>6</td>
-  <td><code>fetchPinnedRawResponse()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>cdp-browser-renderer.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>host-adapters.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/host-adapters.js</small><br><code>renderWithBrowserlessCdp()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br>+1 more</td>
-  <td><code>assertDnsWithDeadline()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>combineAbortSignals()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>fetchPinnedHttpBuffer()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br>+3 more</td>
-  <td>fetchPinnedRawResponse() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>7</td>
-  <td><code>flattenResponseHeaders()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>fetchBufferFromUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>fetchPinnedRawResponse()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>No direct outbound edge</td>
-  <td>flattenResponseHeaders() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>8</td>
-  <td><code>handleWebReadRoute()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-endpoint">API</span></td>
-  <td><code>host-adapters.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/host-adapters.js</small><br><code>ssrf-http-client.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><code>assertSafePublicUrlWithDns()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>isCapabilityOrSensitiveUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>redactSecretsInError()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/incident-store.js</small><br>+1 more</td>
-  <td>handleWebReadRoute() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>9</td>
-  <td><code>isCapabilityOrSensitiveUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>cdp-browser-renderer.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>handleWebReadRoute()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>host-adapters.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/host-adapters.js</small><br>+4 more</td>
-  <td><code>isTokenLikePathSegment()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/url-watcher.js</small></td>
-  <td>isCapabilityOrSensitiveUrl() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>10</td>
-  <td><code>isPrivateOrLocalIp()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>assertSafePublicUrlWithDns()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>createMetaMediaFetcher()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/whatsapp-intake-media.js</small><br><code>dashboard-routes.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/dashboard-routes.js</small><br>+10 more</td>
-  <td><code>isPrivateOrLocalIpv4Uint32()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>parseIpv4ToUint32()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>parseIpv6Groups()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>isPrivateOrLocalIp() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>11</td>
-  <td><code>isPrivateOrLocalIpv4Uint32()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>isPrivateOrLocalIp()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>No direct outbound edge</td>
-  <td>isPrivateOrLocalIpv4Uint32() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>12</td>
-  <td><code>isWithinDir()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>resolveSafeMediaFilePath()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>No direct outbound edge</td>
-  <td>isWithinDir() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>13</td>
-  <td><code>parseIpv4ToUint32()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>isPrivateOrLocalIp()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>parseIpv6Groups()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>No direct outbound edge</td>
-  <td>parseIpv4ToUint32() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>14</td>
-  <td><code>parseIpv6Groups()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>isPrivateOrLocalIp()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><code>parseIpv4ToUint32()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>parseIpv6Groups() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>15</td>
-  <td><code>readHeaderValue()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>fetchBufferFromUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>fetchPinnedRawResponse()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>No direct outbound edge</td>
-  <td>readHeaderValue() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>16</td>
-  <td><code>readResponseBuffer()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>cdp-browser-renderer.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>fetchBufferFromUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>fetchPinnedRawResponse()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br>+2 more</td>
-  <td><code>tooLargeError()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>readResponseBuffer() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>17</td>
-  <td><code>resolveRealOrLex()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>resolveSafeMediaFilePath()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>No direct outbound edge</td>
-  <td>resolveRealOrLex() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>18</td>
-  <td><code>resolveSafeMediaFilePath()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>handleBridgeRoute()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/karen-wardrobe-routes.js</small><br><code>handleCockpitRoute()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/karen-wardrobe-routes.js</small><br><code>handleImageRoute()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/image-routes.js</small><br>+7 more</td>
-  <td><code>isWithinDir()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>resolveRealOrLex()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>resolveSafeMediaFilePath() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>19</td>
-  <td><code>tooLargeError()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td><code>fetchPinnedHttpBuffer()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>readResponseBuffer()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td>No direct outbound edge</td>
-  <td>tooLargeError() node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>20</td>
-  <td><code>ssrf-http-client.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-cmd">Entry</span></td>
-  <td><code>cdp-browser-renderer.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/cdp-browser-renderer.js</small><br><code>dashboard-routes.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/dashboard-routes.js</small><br><code>host-adapters.js</code><br><small style="color:var(--muted)">services/vertex-search-bridge/host-adapters.js</small><br>+7 more</td>
-  <td><code>assertDnsWithDeadline()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>assertSafePublicUrlWithDns()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br><code>fetchBufferFromUrl()</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small><br>+19 more</td>
-  <td>ssrf-http-client.js node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>21</td>
-  <td><code>DEFAULT_ALLOWED_PUBLIC_PORTS</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-class">Class</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>DEFAULT_ALLOWED_PUBLIC_PORTS node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>22</td>
-  <td><code>dns</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
+  <td><code>sync-services-to-repo.sh script</code><br><small style="color:var(--muted)">scripts/sync-services-to-repo.sh</small></td>
   <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>dns node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>23</td>
-  <td><code>fs</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>fs node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>24</td>
-  <td><code>HOP_BY_HOP_HEADERS</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-class">Class</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>HOP_BY_HOP_HEADERS node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>25</td>
-  <td><code>http</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>http node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>26</td>
-  <td><code>https</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>https node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>27</td>
-  <td><code>{ isTokenLikePathSegment, redactUrlForLog }</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>{ isTokenLikePathSegment, redactUrlForLog } node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>28</td>
-  <td><code>net</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>net node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>29</td>
-  <td><code>os</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>os node in services/vertex-search-bridge/ssrf-http-client.js.</td>
-</tr>
-<tr>
-  <td>30</td>
-  <td><code>path</code><br><small style="color:var(--muted)">services/vertex-search-bridge/ssrf-http-client.js</small></td>
-  <td><span class="tag tag-func">Function</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>path node in services/vertex-search-bridge/ssrf-http-client.js.</td>
+  <td><code>check_forbidden_filename()</code><br><small style="color:var(--muted)">scripts/sync-services-to-repo.sh</small></td>
+  <td>sync-services-to-repo.sh script node in scripts/sync-services-to-repo.sh.</td>
 </tr>
 </table>
 
@@ -2915,25 +2653,24 @@ flowchart LR
     <h4>Key Files</h4>
     <table style="width:100%;font-size:0.85rem;">
       <tr><th>File</th><th>Coverage</th></tr>
-      <tr><td><code>services/vertex-search-bridge/ssrf-http-client.js</code></td><td>32 nodes</td></tr>
-<tr><td><code>scripts/sync-services-to-repo.sh</code></td><td>3 nodes</td></tr>
+      <tr><td><code>scripts/sync-services-to-repo.sh</code></td><td>3 nodes</td></tr>
     </table>
   </div>
   <div class="card">
     <h4>Design Notes</h4>
-    <p>This section comes from graphify community clustering. Relationship summary: calls x26, contains x23, indirect call x9, defines x1. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
+    <p>This section comes from graphify community clustering. Relationship summary: contains x1, defines x1, calls x1. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
   </div>
 </div>
 <hr>
 
 <!-- ====== 10. Tests & Fixtures ====== -->
 <h2 id="tests-fixtures">10. Tests &amp; Fixtures</h2>
-<p>Tests &amp; Fixtures groups implementation around services, test, bridge, vertex, mostly in vertex-search-bridge/test/url-watcher.test.js, services/sparky-whisper/test_whisper.py, vertex-search-bridge/test/server-endpoints.test.js. This section covers 1729 nodes and 2720 internal edges; the diagram shows only representative relationships to stay readable.</p>
+<p>Tests &amp; Fixtures groups implementation around services, test, bridge, vertex, mostly in vertex-search-bridge/test/url-watcher.test.js, services/sparky-whisper/test_whisper.py, vertex-search-bridge/test/server-endpoints.test.js. This section covers 1810 nodes and 2856 internal edges; the diagram shows only representative relationships to stay readable.</p>
 
 <div class="mermaid">
 %%{init: {"theme": "dark", "themeVariables": {"fontSize": "15.0px", "fontFamily": "Segoe UI, system-ui, sans-serif", "primaryColor": "#1e293b", "primaryTextColor": "#e2e8f0", "primaryBorderColor": "#38bdf8", "secondaryColor": "#0f172a", "tertiaryColor": "#334155", "lineColor": "#64748b", "textColor": "#e2e8f0"}, "flowchart": {"htmlLabels": true, "curve": "basis", "nodeSpacing": 48, "rankSpacing": 64, "padding": 14, "diagramPadding": 10, "useMaxWidth": true}}}%%
 flowchart LR
-    %% Section: Tests &amp; Fixtures (1729 nodes, 2720 edges)
+    %% Section: Tests &amp; Fixtures (1810 nodes, 2856 edges)
     subgraph tests_fixtures_vertex_search_bridge_test_phase2_04d00bb0["vertex-search-bridge/test/phase2-remediation.test.js"]
         services_vertex_search_bridge_test_phase2_remedi_a0b31790("phase2-remediation.test.js")
         services_vertex_search_bridge_test_phase2_remedi_c181b0b0("MockCdpWebSocket<br/><small>vertex-search-bridge/test/phase2-remediation.test.js</small>")
@@ -2952,10 +2689,10 @@ flowchart LR
         services_vertex_search_bridge_test_host_adapters_92e2d219("_emit()<br/><small>vertex-search-bridge/test/host-adapters.test.js</small>")
     end
     services_browser_mcp_test_browser_mcp_test_76415332("browser-mcp.test.js")
+    services_sparky_agy_test_acp_gateway_and_pool_te_10dd21bc("acp-gateway-and-pool.test.js")
     services_sparky_mcp_test_mcp_test_5d312607("mcp.test.js")
     services_vertex_search_bridge_test_phase3_remedi_b8ea7d4b("phase3-remediation.test.js")
     services_vertex_search_bridge_test_url_watcher_t_74e6c629("url-watcher.test.js")
-    services_vertex_search_bridge_test_whatsapp_ingr_338566a3("whatsapp-ingress.test.js")
     services_vertex_search_bridge_test_phase2_remedi_c181b0b0 -->|method| services_vertex_search_bridge_test_phase2_remedi_da999e67
     services_vertex_search_bridge_test_phase2_remedi_c181b0b0 -->|method| services_vertex_search_bridge_test_phase2_remedi_8d43cedb
     services_vertex_search_bridge_test_phase2_remedi_c181b0b0 -->|method| services_vertex_search_bridge_test_phase2_remedi_dcad156a
@@ -2972,7 +2709,7 @@ flowchart LR
     services_vertex_search_bridge_test_phase2_remedi_eed1a61f -->|calls| services_vertex_search_bridge_test_phase2_remedi_fe8df2e4
     services_vertex_search_bridge_test_phase2_remedi_fe8df2e4 -->|calls| services_vertex_search_bridge_test_phase2_remedi_d129223e
     services_vertex_search_bridge_test_phase2_remedi_a0b31790 -->|calls| services_vertex_search_bridge_test_phase2_remedi_36059da9
-    %% Omitted for readability: 1711 nodes, 0 edges
+    %% Omitted for readability: 1792 nodes, 0 edges
     class services_vertex_search_bridge_test_phase2_remedi_a0b31790 test;
     class services_vertex_search_bridge_test_phase2_remedi_c181b0b0 test;
     class services_vertex_search_bridge_test_phase2_remedi_da999e67 test;
@@ -2987,10 +2724,10 @@ flowchart LR
     class services_vertex_search_bridge_test_host_adapters_183d11b9 test;
     class services_vertex_search_bridge_test_host_adapters_92e2d219 test;
     class services_browser_mcp_test_browser_mcp_test_76415332 test;
+    class services_sparky_agy_test_acp_gateway_and_pool_te_10dd21bc test;
     class services_sparky_mcp_test_mcp_test_5d312607 test;
     class services_vertex_search_bridge_test_phase3_remedi_b8ea7d4b test;
     class services_vertex_search_bridge_test_url_watcher_t_74e6c629 test;
-    class services_vertex_search_bridge_test_whatsapp_ingr_338566a3 test;
     classDef entry fill:#422006,stroke:#fbbf24,color:#fde68a,stroke-width:1px;
     classDef api fill:#450a0a,stroke:#f87171,color:#fee2e2,stroke-width:1px;
     classDef async fill:#2e1065,stroke:#a78bfa,color:#ede9fe,stroke-width:1px;
@@ -3014,243 +2751,251 @@ flowchart LR
 </tr>
 <tr>
   <td>1</td>
-  <td><code>json()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/acp-lockdown.test.js</small></td>
+  <td><code>makeTempBrain()</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
   <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>json() node in vertex-search-bridge/test/acp-lockdown.test.js.</td>
+  <td>makeTempBrain() node in sparky-agy/test/image-generator-policy.test.js.</td>
 </tr>
 <tr>
   <td>2</td>
-  <td><code>loadPoolMod()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/acp-lockdown.test.js</small></td>
+  <td><code>startParent()</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
   <td>External entry / no inbound edge</td>
-  <td><code>resolveAcpSessionPoolPath()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td>loadPoolMod() node in vertex-search-bridge/test/acp-lockdown.test.js.</td>
+  <td>No direct outbound edge</td>
+  <td>startParent() node in sparky-agy/test/image-generator-policy.test.js.</td>
 </tr>
 <tr>
   <td>3</td>
-  <td><code>runWithConcurrency()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/acp-lockdown.test.js</small></td>
+  <td><code>getConfigOrSkip()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/config.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
   <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>runWithConcurrency() node in vertex-search-bridge/test/acp-lockdown.test.js.</td>
+  <td>Reads, resolves, or persists project configuration.</td>
 </tr>
 <tr>
   <td>4</td>
-  <td><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>getDbOrSkip()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/db-adapter.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>acp-hook-driver.js</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>acp-lockdown.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/acp-lockdown.test.js</small><br><code>acp-tool-only-egress.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/acp-tool-only-egress.test.js</small><br>+6 more</td>
-  <td><code>close()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>createTempTranscript()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>runPreToolHook()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br>+5 more</td>
-  <td>createAcpHookDriver() node in test/drivers/acp-hook-driver.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>getDbOrSkip() node in vertex-search-bridge/test/db-adapter.test.js.</td>
 </tr>
 <tr>
   <td>5</td>
-  <td><code>close()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>loadGrantModuleOrFail()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/instagram-daily-post.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>close()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td><code>close()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td>close() node in test/drivers/acp-hook-driver.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>loadGrantModuleOrFail() node in vertex-search-bridge/test/instagram-daily-post.test.js.</td>
 </tr>
 <tr>
   <td>6</td>
-  <td><code>createTempTranscript()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>loadJobModuleOrFail()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/instagram-daily-post.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>createTempTranscript() node in test/drivers/acp-hook-driver.js.</td>
+  <td>loadJobModuleOrFail() node in vertex-search-bridge/test/instagram-daily-post.test.js.</td>
 </tr>
 <tr>
   <td>7</td>
-  <td><code>execHook()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>makeMockRes()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/instagram-daily-post.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>runPreToolHook()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>runStopHook()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>execHook() node in test/drivers/acp-hook-driver.js.</td>
+  <td>makeMockRes() node in vertex-search-bridge/test/instagram-daily-post.test.js.</td>
 </tr>
 <tr>
   <td>8</td>
-  <td><code>runPreToolHook()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>loadRegistry()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/persona-registry.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td><code>execHook()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td>runPreToolHook() node in test/drivers/acp-hook-driver.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>loadRegistry() node in vertex-search-bridge/test/persona-registry.test.js.</td>
 </tr>
 <tr>
   <td>9</td>
-  <td><code>runStopHook()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>loadCommuteHelpers()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/sentinel-commute-helpers.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td><code>execHook()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td>runStopHook() node in test/drivers/acp-hook-driver.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>loadCommuteHelpers() node in vertex-search-bridge/test/sentinel-commute-helpers.test.js.</td>
 </tr>
 <tr>
   <td>10</td>
-  <td><code>setDelayMs()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>getEgressOrSkip()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/whatsapp-egress.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>setDelayMs() node in test/drivers/acp-hook-driver.js.</td>
+  <td>getEgressOrSkip() node in vertex-search-bridge/test/whatsapp-egress.test.js.</td>
 </tr>
 <tr>
   <td>11</td>
-  <td><code>setForceStatus()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>image-generator-policy.test.js</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td>No direct outbound edge</td>
-  <td>setForceStatus() node in test/drivers/acp-hook-driver.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td><code>acp-session-pool.js</code><br><small style="color:var(--muted)">services/sparky-agy/acp-session-pool.js</small><br><code>createAcpSessionPool()</code><br><small style="color:var(--muted)">services/sparky-agy/acp-session-pool.js</small><br><code>createInstagramPolicy()</code><br><small style="color:var(--muted)">services/sparky-agy/instagram-policy.js</small><br>+7 more</td>
+  <td>Verifies imports, entry points, or version behavior.</td>
 </tr>
 <tr>
   <td>12</td>
-  <td><code>setTurnContext()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>assert</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>setTurnContext() node in test/drivers/acp-hook-driver.js.</td>
+  <td>assert node in sparky-agy/test/image-generator-policy.test.js.</td>
 </tr>
 <tr>
   <td>13</td>
-  <td><code>start()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>{ createAcpSessionPool }</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>start() node in test/drivers/acp-hook-driver.js.</td>
+  <td>{ createAcpSessionPool } node in sparky-agy/test/image-generator-policy.test.js.</td>
 </tr>
 <tr>
   <td>14</td>
-  <td><code>resolveAcpSessionPoolPath()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>dsl</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>acp-hook-driver.js</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>acp-lockdown.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/acp-lockdown.test.js</small><br><code>attemptForbiddenHostAction()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br>+3 more</td>
-  <td><code>resolveFirstExisting()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td>resolveAcpSessionPoolPath() node in test/drivers/acp-hook-driver.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>dsl node in sparky-agy/test/image-generator-policy.test.js.</td>
 </tr>
 <tr>
   <td>15</td>
-  <td><code>resolveFamilyPreToolHookPath()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>fs</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>acp-hook-driver.js</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>acp-lockdown.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/acp-lockdown.test.js</small><br><code>attemptForbiddenHostAction()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br>+1 more</td>
-  <td><code>resolveFirstExisting()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td>resolveFamilyPreToolHookPath() node in test/drivers/acp-hook-driver.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>fs node in sparky-agy/test/image-generator-policy.test.js.</td>
 </tr>
 <tr>
   <td>16</td>
-  <td><code>resolveFirstExisting()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>os</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>resolveAcpSessionPoolPath()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>resolveFamilyPreToolHookPath()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>resolveTalPreToolHookPath()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br>+1 more</td>
+  <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>resolveFirstExisting() node in test/drivers/acp-hook-driver.js.</td>
+  <td>os node in sparky-agy/test/image-generator-policy.test.js.</td>
 </tr>
 <tr>
   <td>17</td>
-  <td><code>resolveTalPreToolHookPath()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>path</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>acp-hook-driver.js</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>acp-lockdown.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/acp-lockdown.test.js</small><br><code>attemptForbiddenHostAction()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br>+4 more</td>
-  <td><code>resolveFirstExisting()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td>resolveTalPreToolHookPath() node in test/drivers/acp-hook-driver.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>path node in sparky-agy/test/image-generator-policy.test.js.</td>
 </tr>
 <tr>
   <td>18</td>
-  <td><code>resolveTalStopHookPath()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
+  <td><code>PolicyDriver</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>acp-hook-driver.js</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>acp-lockdown.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/acp-lockdown.test.js</small><br><code>acp-tool-only-egress.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/acp-tool-only-egress.test.js</small><br>+4 more</td>
-  <td><code>resolveFirstExisting()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td>resolveTalStopHookPath() node in test/drivers/acp-hook-driver.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>PolicyDriver node in sparky-agy/test/image-generator-policy.test.js.</td>
 </tr>
 <tr>
   <td>19</td>
-  <td><code>buildMetaWebhookPayload()</code><br><small style="color:var(--muted)">test/drivers/whatsapp-webhook-driver.js</small></td>
+  <td><code>test</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>phase3-remediation.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/phase3-remediation.test.js</small><br><code>probeWhatsappWebhookSecurity()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br><code>resolveEmailReactionClearsGmail()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br>+5 more</td>
-  <td>No direct outbound edge</td>
-  <td>buildMetaWebhookPayload() node in test/drivers/whatsapp-webhook-driver.js.</td>
-</tr>
-<tr>
-  <td>20</td>
-  <td><code>listenWebhookTestServer()</code><br><small style="color:var(--muted)">test/drivers/whatsapp-webhook-driver.js</small></td>
-  <td><span class="tag tag-func">Test</span></td>
-  <td><code>probeWhatsappWebhookSecurity()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br><code>sparky-runtime-dsl.js</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br><code>whatsapp-webhook-driver.js</code><br><small style="color:var(--muted)">test/drivers/whatsapp-webhook-driver.js</small></td>
+  <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
   <td>Verifies imports, entry points, or version behavior.</td>
 </tr>
 <tr>
-  <td>21</td>
-  <td><code>sendRawWebhookRequest()</code><br><small style="color:var(--muted)">test/drivers/whatsapp-webhook-driver.js</small></td>
+  <td>20</td>
+  <td><code>toolPolicy</code><br><small style="color:var(--muted)">sparky-agy/test/image-generator-policy.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>probeWhatsappWebhookSecurity()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br><code>sparky-runtime-dsl.js</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br><code>whatsapp-webhook-driver.js</code><br><small style="color:var(--muted)">test/drivers/whatsapp-webhook-driver.js</small></td>
+  <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>sendRawWebhookRequest() node in test/drivers/whatsapp-webhook-driver.js.</td>
+  <td>toolPolicy node in sparky-agy/test/image-generator-policy.test.js.</td>
+</tr>
+<tr>
+  <td>21</td>
+  <td><code>sleep-runner.test.js</code><br><small style="color:var(--muted)">sparky-agy/test/sleep-runner.test.js</small></td>
+  <td><span class="tag tag-func">Test</span></td>
+  <td>External entry / no inbound edge</td>
+  <td><code>createPermissionHandler()</code><br><small style="color:var(--muted)">services/sparky-agy/sleep-runner.js</small><br><code>isAllowedSleepTool()</code><br><small style="color:var(--muted)">services/sparky-agy/sleep-runner.js</small><br><code>ref_node_assert</code><br>+6 more</td>
+  <td>Verifies imports, entry points, or version behavior.</td>
 </tr>
 <tr>
   <td>22</td>
-  <td><code>signMetaPayload()</code><br><small style="color:var(--muted)">test/drivers/whatsapp-webhook-driver.js</small></td>
+  <td><code>assert</code><br><small style="color:var(--muted)">sparky-agy/test/sleep-runner.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>instagram-dm-studio.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/instagram-dm-studio.test.js</small><br><code>instagram-webhook-and-hitm.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/instagram-webhook-and-hitm.test.js</small><br><code>invokeIngressWebhook()</code><br><small style="color:var(--muted)">vertex-search-bridge/test/whatsapp-intake-parity.test.js</small><br>+5 more</td>
+  <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>signMetaPayload() node in test/drivers/whatsapp-webhook-driver.js.</td>
+  <td>assert node in sparky-agy/test/sleep-runner.test.js.</td>
 </tr>
 <tr>
   <td>23</td>
-  <td><code>attemptForbiddenHostAction()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
+  <td><code>fs</code><br><small style="color:var(--muted)">sparky-agy/test/sleep-runner.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>sparky-runtime-dsl.js</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
-  <td><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>requireOrFail()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br><code>resolveAcpSessionPoolPath()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br>+2 more</td>
-  <td>attemptForbiddenHostAction() node in test/dsl/sparky-runtime-dsl.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>fs node in sparky-agy/test/sleep-runner.test.js.</td>
 </tr>
 <tr>
   <td>24</td>
-  <td><code>converseAfterRuntimeRestart()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
+  <td><code>{
+  isAllowedSleepTool,
+  createPermissionHandler,
+  runSleepConsolidation,
+}</code><br><small style="color:var(--muted)">sparky-agy/test/sleep-runner.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>sparky-runtime-dsl.js</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
-  <td><code>createMockAcpFaultDriver()</code><br><small style="color:var(--muted)">test/drivers/mock-acp-fault-driver.js</small><br><code>createPostgresMemoryDriver()</code><br><small style="color:var(--muted)">test/drivers/postgres-memory-driver.js</small><br><code>requireOrFail()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br>+1 more</td>
-  <td>converseAfterRuntimeRestart() node in test/dsl/sparky-runtime-dsl.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>{
+  isAllowedSleepTool,
+  createPermissionHandler,
+  runSleepConsolidation,
+} node in sparky-agy/test/sleep-runner.test.js.</td>
 </tr>
 <tr>
   <td>25</td>
-  <td><code>exerciseAllWorkspaceOperations()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
+  <td><code>os</code><br><small style="color:var(--muted)">sparky-agy/test/sleep-runner.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>sparky-runtime-dsl.js</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
-  <td><code>createGoogleRestMockDriver()</code><br><small style="color:var(--muted)">test/drivers/google-rest-mock-driver.js</small><br><code>requireOrFail()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br><code>resolveFirstExisting()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
-  <td>exerciseAllWorkspaceOperations() node in test/dsl/sparky-runtime-dsl.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>os node in sparky-agy/test/sleep-runner.test.js.</td>
 </tr>
 <tr>
   <td>26</td>
-  <td><code>exerciseUnifiedActorStreamAndToolOnlyEgress()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
+  <td><code>path</code><br><small style="color:var(--muted)">sparky-agy/test/sleep-runner.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>sparky-runtime-dsl.js</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
-  <td><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>createMockAcpFaultDriver()</code><br><small style="color:var(--muted)">test/drivers/mock-acp-fault-driver.js</small><br><code>requireOrFail()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br>+1 more</td>
-  <td>exerciseUnifiedActorStreamAndToolOnlyEgress() node in test/dsl/sparky-runtime-dsl.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>path node in sparky-agy/test/sleep-runner.test.js.</td>
 </tr>
 <tr>
   <td>27</td>
-  <td><code>ingestEmailEventIsolated()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
+  <td><code>test</code><br><small style="color:var(--muted)">sparky-agy/test/sleep-runner.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>sparky-runtime-dsl.js</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
-  <td><code>createAcpHookDriver()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small><br><code>requireOrFail()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br><code>resolveTalPreToolHookPath()</code><br><small style="color:var(--muted)">test/drivers/acp-hook-driver.js</small></td>
-  <td>Turns a local path or remote repository into analysis context.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>Verifies imports, entry points, or version behavior.</td>
 </tr>
 <tr>
   <td>28</td>
-  <td><code>mirrorTurnRunRepairAndConsolidate()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
+  <td><code>config.test.js</code><br><small style="color:var(--muted)">vertex-search-bridge/test/config.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>sparky-runtime-dsl.js</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
-  <td><code>createPostgresMemoryDriver()</code><br><small style="color:var(--muted)">test/drivers/postgres-memory-driver.js</small><br><code>requireOrFail()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
-  <td>mirrorTurnRunRepairAndConsolidate() node in test/dsl/sparky-runtime-dsl.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td><code>ref_node_assert</code><br><code>ref_node_fs</code><br><code>ref_node_os</code><br>+2 more</td>
+  <td>Reads, resolves, or persists project configuration.</td>
 </tr>
 <tr>
   <td>29</td>
-  <td><code>probeSsrfPerimeter()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
+  <td><code>assert</code><br><small style="color:var(--muted)">vertex-search-bridge/test/config.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>sparky-runtime-dsl.js</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
+  <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>probeSsrfPerimeter() node in test/dsl/sparky-runtime-dsl.js.</td>
+  <td>assert node in vertex-search-bridge/test/config.test.js.</td>
 </tr>
 <tr>
   <td>30</td>
-  <td><code>probeWhatsappWebhookSecurity()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
+  <td><code>CONFIG_PATH</code><br><small style="color:var(--muted)">vertex-search-bridge/test/config.test.js</small></td>
   <td><span class="tag tag-func">Test</span></td>
-  <td><code>resolveEmailReactionClearsGmail()</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small><br><code>sparky-runtime-dsl.js</code><br><small style="color:var(--muted)">test/dsl/sparky-runtime-dsl.js</small></td>
-  <td><code>buildMetaWebhookPayload()</code><br><small style="color:var(--muted)">test/drivers/whatsapp-webhook-driver.js</small><br><code>listenWebhookTestServer()</code><br><small style="color:var(--muted)">test/drivers/whatsapp-webhook-driver.js</small><br><code>ref_node_url</code><br>+3 more</td>
-  <td>probeWhatsappWebhookSecurity() node in test/dsl/sparky-runtime-dsl.js.</td>
+  <td>External entry / no inbound edge</td>
+  <td>No direct outbound edge</td>
+  <td>Reads, resolves, or persists project configuration.</td>
 </tr>
 </table>
 
@@ -3271,7 +3016,7 @@ flowchart LR
   </div>
   <div class="card">
     <h4>Design Notes</h4>
-    <p>This section comes from graphify community clustering. Relationship summary: contains x1204, calls x495, imports x490, indirect call x212. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
+    <p>This section comes from graphify community clustering. Relationship summary: contains x1261, calls x518, imports x515, indirect call x221. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
   </div>
 </div>
 <hr>
@@ -4807,12 +4552,12 @@ flowchart LR
 
 <!-- ====== 16. Other ====== -->
 <h2 id="other">16. Other</h2>
-<p>Other groups implementation around sparky, services, docs, scripts, mostly in services/sparky-agy/sentinel-reviewer-policy.js, docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md, services/sparky-sentinel-ro/index.js. This section covers 236 nodes and 278 internal edges; the diagram shows only representative relationships to stay readable.</p>
+<p>Other groups implementation around sparky, services, scripts, docs, mostly in services/sparky-agy/sentinel-reviewer-policy.js, services/sparky-sentinel-ro/index.js, services/sparky-agy/acp-gateway.js. This section covers 209 nodes and 253 internal edges; the diagram shows only representative relationships to stay readable.</p>
 
 <div class="mermaid">
 %%{init: {"theme": "dark", "themeVariables": {"fontSize": "15.0px", "fontFamily": "Segoe UI, system-ui, sans-serif", "primaryColor": "#1e293b", "primaryTextColor": "#e2e8f0", "primaryBorderColor": "#38bdf8", "secondaryColor": "#0f172a", "tertiaryColor": "#334155", "lineColor": "#64748b", "textColor": "#e2e8f0"}, "flowchart": {"htmlLabels": true, "curve": "basis", "nodeSpacing": 48, "rankSpacing": 64, "padding": 14, "diagramPadding": 10, "useMaxWidth": true}}}%%
 flowchart LR
-    %% Section: Other (236 nodes, 278 edges)
+    %% Section: Other (209 nodes, 253 edges)
     subgraph other_services_workspace_mcp_sheets_docs_slides_32495752["services/workspace-mcp/sheets-docs-slides.js"]
         services_workspace_mcp_sheets_docs_slides_execut_5087632f("executeSheetsDocsSlidesTool()<br/><small>services/workspace-mcp/sheets-docs-slides.js</small>")
         services_workspace_mcp_sheets_docs_slides_encode_ed73b43b("encodeA1RangeKeepPunct()<br/><small>services/workspace-mcp/sheets-docs-slides.js</small>")
@@ -4848,7 +4593,7 @@ flowchart LR
     services_sparky_agy_acp_gateway_createacpgateway_4b8e928f -->|calls| services_sparky_agy_acp_gateway_safetokenequal_b77d1063
     services_sparky_agy_acp_gateway_createacpgateway_4b8e928f -->|calls| services_sparky_agy_acp_gateway_readjsonbody_79bbd202
     services_sparky_agy_stdio_rpc_client_createstdio_eacc739b -->|calls| services_sparky_agy_stdio_rpc_client_createstdio_bd89fb07
-    %% Omitted for readability: 218 nodes, 0 edges
+    %% Omitted for readability: 191 nodes, 0 edges
     class services_workspace_mcp_sheets_docs_slides_execut_5087632f function;
     class services_workspace_mcp_sheets_docs_slides_encode_ed73b43b function;
     class services_workspace_mcp_sheets_docs_slides_format_4869d833 function;
@@ -5050,83 +4795,83 @@ flowchart LR
 </tr>
 <tr>
   <td>21</td>
-  <td><code>DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</code><br><small style="color:var(--muted)">docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</small></td>
-  <td><span class="tag tag-func">Concept</span></td>
+  <td><code>bridgeRoGet()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>Documentation node describing DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md.</td>
+  <td><code>redactErrorText()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>resolveBridgeToken()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>resolveBridgeUrl()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td>bridgeRoGet() node in services/sparky-sentinel-ro/index.js.</td>
 </tr>
 <tr>
   <td>22</td>
-  <td><code>1. Adaptive Autonomy &amp; Closed-Loop Feedback (Epic E4)</code><br><small style="color:var(--muted)">docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</small></td>
-  <td><span class="tag tag-func">Concept</span></td>
-  <td>External entry / no inbound edge</td>
+  <td><code>cleanEnvVal()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>index.js</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>resolveBridgeToken()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>resolveBridgeUrl()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
   <td>No direct outbound edge</td>
-  <td>Documentation node describing 1. Adaptive Autonomy &amp; Closed-Loop Feedback (Epic E4).</td>
+  <td>cleanEnvVal() node in services/sparky-sentinel-ro/index.js.</td>
 </tr>
 <tr>
   <td>23</td>
-  <td><code>2. Quality Gates, Observability &amp; Disaster Recovery (Epic E3)</code><br><small style="color:var(--muted)">docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</small></td>
-  <td><span class="tag tag-func">Concept</span></td>
-  <td>External entry / no inbound edge</td>
+  <td><code>handleToolCall()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>index.js</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>startStdioServer()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
   <td>No direct outbound edge</td>
-  <td>Documentation node describing 2. Quality Gates, Observability &amp; Disaster Recovery (Epic E3).</td>
+  <td>handleToolCall() node in services/sparky-sentinel-ro/index.js.</td>
 </tr>
 <tr>
   <td>24</td>
-  <td><code>3. Platform Architecture &amp; Refactoring (Epic E5)</code><br><small style="color:var(--muted)">docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</small></td>
-  <td><span class="tag tag-func">Concept</span></td>
-  <td>External entry / no inbound edge</td>
+  <td><code>redactErrorText()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>bridgeRoGet()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>startStdioServer()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
   <td>No direct outbound edge</td>
-  <td>Documentation node describing 3. Platform Architecture &amp; Refactoring (Epic E5).</td>
+  <td>redactErrorText() node in services/sparky-sentinel-ro/index.js.</td>
 </tr>
 <tr>
   <td>25</td>
-  <td><code>DEF-01: Global Attention Budget &amp; Quiet Hours Hold Queue (`23:00–07:00`)</code><br><small style="color:var(--muted)">docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</small></td>
-  <td><span class="tag tag-func">Concept</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>Documentation node describing DEF-01: Global Attention Budget &amp; Quiet Hours Hold Queue (`23:00–07:00`).</td>
+  <td><code>resolveBridgeToken()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>bridgeRoGet()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>index.js</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>startStdioServer()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><code>cleanEnvVal()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td>resolveBridgeToken() node in services/sparky-sentinel-ro/index.js.</td>
 </tr>
 <tr>
   <td>26</td>
-  <td><code>DEF-02: Nudge-Effectiveness Telemetry &amp; Sentinel Self-Tuning</code><br><small style="color:var(--muted)">docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</small></td>
-  <td><span class="tag tag-func">Concept</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>Documentation node describing DEF-02: Nudge-Effectiveness Telemetry &amp; Sentinel Self-Tuning.</td>
+  <td><code>resolveBridgeUrl()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>bridgeRoGet()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>index.js</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><code>cleanEnvVal()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td>resolveBridgeUrl() node in services/sparky-sentinel-ro/index.js.</td>
 </tr>
 <tr>
   <td>27</td>
-  <td><code>DEF-03: Sunday Weekly Review &amp; Overdue Loop Escalation Ladder</code><br><small style="color:var(--muted)">docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</small></td>
-  <td><span class="tag tag-func">Concept</span></td>
+  <td><code>roAnn()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
   <td>External entry / no inbound edge</td>
   <td>No direct outbound edge</td>
-  <td>Documentation node describing DEF-03: Sunday Weekly Review &amp; Overdue Loop Escalation Ladder.</td>
+  <td>roAnn() node in services/sparky-sentinel-ro/index.js.</td>
 </tr>
 <tr>
   <td>28</td>
-  <td><code>DEF-06: Auto-Incident Knowledge Base (`knowledge-base.json`) Draft Capture</code><br><small style="color:var(--muted)">docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</small></td>
-  <td><span class="tag tag-func">Concept</span></td>
-  <td>External entry / no inbound edge</td>
+  <td><code>sendJsonRpc()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>startStdioServer()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
   <td>No direct outbound edge</td>
-  <td>Documentation node describing DEF-06: Auto-Incident Knowledge Base (`knowledge-base.json`) Draft Capture.</td>
+  <td>sendJsonRpc() node in services/sparky-sentinel-ro/index.js.</td>
 </tr>
 <tr>
   <td>29</td>
-  <td><code>DEF-07: Golden Evaluation Dataset Expansion (`3/45` → Core Tools) &amp; Change Gate</code><br><small style="color:var(--muted)">docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</small></td>
-  <td><span class="tag tag-func">Concept</span></td>
-  <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>Documentation node describing DEF-07: Golden Evaluation Dataset Expansion (`3/45` → Core Tools) &amp; Change Gate.</td>
+  <td><code>startStdioServer()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><span class="tag tag-func">Function</span></td>
+  <td><code>index.js</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><code>handleToolCall()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>redactErrorText()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>resolveBridgeToken()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br>+1 more</td>
+  <td>startStdioServer() node in services/sparky-sentinel-ro/index.js.</td>
 </tr>
 <tr>
   <td>30</td>
-  <td><code>DEF-08: Daily Sentinel Heartbeat SLO Monitor</code><br><small style="color:var(--muted)">docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</small></td>
-  <td><span class="tag tag-func">Concept</span></td>
+  <td><code>sparky-sentinel-ro/index.js</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small></td>
+  <td><span class="tag tag-class">Module</span></td>
   <td>External entry / no inbound edge</td>
-  <td>No direct outbound edge</td>
-  <td>Documentation node describing DEF-08: Daily Sentinel Heartbeat SLO Monitor.</td>
+  <td><code>cleanEnvVal()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>handleToolCall()</code><br><small style="color:var(--muted)">services/sparky-sentinel-ro/index.js</small><br><code>ref_node_fs</code><br>+6 more</td>
+  <td>sparky-sentinel-ro/index.js node in services/sparky-sentinel-ro/index.js.</td>
 </tr>
 </table>
 
@@ -5136,18 +4881,18 @@ flowchart LR
     <table style="width:100%;font-size:0.85rem;">
       <tr><th>File</th><th>Coverage</th></tr>
       <tr><td><code>services/sparky-agy/sentinel-reviewer-policy.js</code></td><td>20 nodes</td></tr>
-<tr><td><code>docs/DEFERRED_AUTONOMOUS_LIFECYCLE_BACKLOG.md</code></td><td>17 nodes</td></tr>
 <tr><td><code>services/sparky-sentinel-ro/index.js</code></td><td>15 nodes</td></tr>
 <tr><td><code>services/sparky-agy/acp-gateway.js</code></td><td>14 nodes</td></tr>
 <tr><td><code>n8n-stack/scripts/sparky-watchdog.sh</code></td><td>11 nodes</td></tr>
 <tr><td><code>docs/gemini-tasks-prompts.md</code></td><td>11 nodes</td></tr>
 <tr><td><code>architecture/SENTINEL_ACTOR_MODEL.md</code></td><td>10 nodes</td></tr>
 <tr><td><code>services/workspace-mcp/sheets-docs-slides.js</code></td><td>10 nodes</td></tr>
+<tr><td><code>architecture/OODA_CYNEFIN_FRAMEWORK.md</code></td><td>9 nodes</td></tr>
     </table>
   </div>
   <div class="card">
     <h4>Design Notes</h4>
-    <p>This section comes from graphify community clustering. Relationship summary: contains x146, calls x75, defines x35, indirect call x20. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
+    <p>This section comes from graphify community clustering. Relationship summary: contains x121, calls x75, defines x35, indirect call x20. The diagram prioritizes high-confidence calls or usage relationships; the table keeps the broader node inventory.</p>
   </div>
 </div>
 <hr>
@@ -5158,17 +4903,17 @@ flowchart LR
   <div class="card">
     <h4>Graph</h4>
     <table style="width:100%;font-size:0.85rem;">
-      <tr><td>Nodes</td><td>7326</td></tr>
-      <tr><td>Edges</td><td>19264</td></tr>
+      <tr><td>Nodes</td><td>7327</td></tr>
+      <tr><td>Edges</td><td>19266</td></tr>
       <tr><td>Hyperedges</td><td>0</td></tr>
-      <tr><td>Communities</td><td>306</td></tr>
+      <tr><td>Communities</td><td>290</td></tr>
       <tr><td>Documented Sections</td><td>15</td></tr>
     </table>
   </div>
   <div class="card">
     <h4>Edge Confidence</h4>
     <table style="width:100%;font-size:0.85rem;">
-      <tr><td>EXTRACTED</td><td>17422</td></tr>
+      <tr><td>EXTRACTED</td><td>17424</td></tr>
       <tr><td>INFERRED</td><td>1842</td></tr>
       <tr><td>AMBIGUOUS</td><td>0</td></tr>
     </table>
@@ -5177,7 +4922,7 @@ flowchart LR
 
 <div style="text-align:center; padding:40px 0; color: var(--muted); font-size:0.9rem;">
   <p>sparky-backup — Architecture Documentation</p>
-  <p>Generated: 2026-12-12 01:01 UTC · graphify callflow-html</p>
+  <p>Generated: 2026-12-13 01:01 UTC · graphify callflow-html</p>
 </div>
 
 </div><!-- .container -->

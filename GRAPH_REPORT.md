@@ -1,17 +1,17 @@
-# Graph Report - sparky-backup  (2026-12-21)
+# Graph Report - sparky-backup  (2026-12-22)
 
 ## Corpus Check
-- 436 files · ~1,003,600 words
+- 436 files · ~1,003,859 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 21 file(s) not represented in the graph (top: (none) 11, .service 5, .css 3)
 
 ## Summary
-- 8424 nodes · 21869 edges · 312 communities (249 shown, 63 thin omitted)
+- 8425 nodes · 21870 edges · 321 communities (247 shown, 74 thin omitted)
 - Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 2084 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a07da047`
+- Built from commit: `80536516`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -20,7 +20,7 @@
 - reaction-commands.test.js
 - MemoryGraphCanvas-BkVs93KK.js
 - url-watcher.test.js
-- t
+- n
 - sleep-runner.js
 - Requirements Anchor: Sparky-AI Nightly Dreaming Knowledge Graph (`sparky-nightly-knowledge-graph`)
 - Semantic Vector Memory & Cortex Sleep Consolidation Architecture
@@ -31,8 +31,8 @@
 - Sentinel Actor Model & Conversational Handshake Architecture
 - The Four Cynefin Domains in Sparky
 - Bb
-- n
-- xf
+- WN
+- l
 - sparky-mcp/package.json
 - _V
 - sparky-watchdog.sh
@@ -46,7 +46,7 @@
 - ti
 - update.sh
 - types.ts
-- instagram-publish-grant.js
+- createAcpSessionPool
 - patch-gemini4-langchain.sh
 - install-apps.sh
 - restore.sh
@@ -61,25 +61,25 @@
 - sentinel-queue-policy.js
 - workspace-mcp/index.js
 - daemon.py
-- l
+- createPostgresMemoryDriver
 - google-oauth-client.test.js
 - whatsapp-ingress.js
 - family-concierge-store.test.js
 - patch-n8n-memory-orphans.sh
 - N6
-- ut
+- pn
 - publish-graph.sh
 - instagram-story-carousel.test.js
-- sentinel-review-contract.test.js
+- instagram-routes.js
 - gmail-tools.js
 - run-acp-eval.py
-- createWallOfFameStore
-- c
+- wall-of-fame-store.js
+- xf
 - TestAcpPluginSafetyGuard
 - ar
 - sparky-runtime-dsl.js
 - Runbook: Containerized Vertex Search Bridge & Sub-Minute Systemd Rollback (`DEF-10`)
-- chat-window-helpers.test.js
+- callVertexWithCascade
 - b4
 - run-agent-eval.sh
 - TaskDaemon
@@ -106,7 +106,7 @@
 - createTimerStore
 - vertex-fallback.test.js
 - p8
-- dz
+- n
 - TestSparkyWhisperService
 - memoryGraphUtils.ts
 - omni-video-and-reels.test.js
@@ -121,7 +121,7 @@
 - Cr4InspectWs
 - createDashboardTelemetryHandler
 - multimodal-rag-store.js
-- .add
+- acp-gateway.js
 - Commitments & Scheduling Discipline
 - Executive Onboarding Protocol
 - Family Relay Privacy & Delivery Protocol
@@ -136,13 +136,13 @@
 - whatsapp-egress.js
 - IwRejectWs
 - oK
-- instagram-routes.js
+- persona-registry.js
 - Sparky Travel, Conference & Trip Prep Workflow
 - apiFetch
 - reaction-commands.js
 - MemoryTab.tsx
 - m4
-- callVertexWithCascade
+- sparky-mcp/index.js
 - test_whisper.py
 - tool-policy.js
 - workspace-mcp/package.json
@@ -162,7 +162,7 @@
 - cortex-sleep-mcp/package.json
 - server-endpoints.test.js
 - acp-session-pool.js
-- instagram-webhook-and-hitm.test.js
+- lifecycle.test.js
 - karen-wardrobe-store.js
 - wall-of-fame-routes.js
 - karen-wardrobe-routes.js
@@ -170,10 +170,10 @@
 - agents-md-reconciler.test.js
 - whatsapp-ooxml-parser.js
 - scene-pinboard.test.js
-- Rs
-- instagram-story-carousel-helpers.js
+- cdp-card-renderer.js
+- ji
 - agents-md-reconciler.js
-- Io
+- sentinel-ro-helpers.js
 - compilerOptions
 - sheets-docs-slides.js
 - createGoogleOAuthClient
@@ -195,76 +195,76 @@
 - turn-trace-store.js
 - whatsapp-ingress-helpers.js
 - aK
-- le
+- ut
 - memory-hygiene.js
 - instagram-api-and-signer.test.js
-- host-adapters.test.js
+- syncMemoryGraphVault
 - dG
 - Precision Timers & Multi-Phase Conversational Arcs
-- instagram-cockpit-routes.js
-- .off
+- karen-ping-window.js
+- .on
 - dashboard-memory-helpers.js
 - graphify-cluster.py
-- sentinel-ro.test.js
+- sentinel-review-contract.test.js
 - TurnsTab.tsx
 - persona-registry.js
 - warm-context-delta.test.js
 - heartbeat-store.test.js
-- .updateShape
+- ge
 - wall-of-fame-tools.js
-- a4
+- instagram-daily-post-job.js
 - vertex-search-bridge/docs/eval-history.md
-- c4
-- syncMemoryGraphVault
+- .needsRefresh
+- image-generator-policy.js
 - sparky-sentinel-ro/package.json
 - http-server.js
-- config.js
+- instagram-cockpit-routes.js
 - Te
-- family-mcp/index.js
+- family-mcp.test.js
 - phase2-remediation.test.js
 - createHostAdapters
 - shared/google-oauth-client.js
-- createSentinelScheduler
+- karen-routine-config.js
 - backfill-wardrobe-refs.js
 - sleep-mcp.test.js
 - db.js
 - persona-lore-store.js
 - image-capabilities.test.js
 - .moveTo
-- decision-helpers.js
-- ref_node_path
+- family-relay.test.js
+- ref_node_assert
 - cdp-browser-renderer.js
 - De
 - y6
-- instagram-media-signer.js
+- createDashboardMemoryHandler
 - persona-reference-policy.test.js
 - field-notes-promotion.test.js
 - Visual Creation & Pre-Send Quality Check
 - vertex-search-bridge/google-oauth-client.js
-- dashboard-memory.test.js
+- phase35-parity.test.js
 - loop-store.js
-- sentinel-error-boundary.js
-- instagram-dm-studio.js
-- whatsapp-intake-media.js
+- .add
+- ref_node_crypto
+- createStdioAcpRpcClient
 - Agent Technical Handoff: Replicating Sparky RAGraph Design in Blackboard
-- createDashboardMemoryHandler
+- wall-of-fame-rag.js
 - ref_fs
 - gemini-media-tools.js
 - karen-spontaneous-ping.test.js
-- tr
+- sentinel-reviewer-policy.js
 - draw
 - run
 - incident-store.test.js
 - Conversational Multimodal Video Creation
 - TestGoldenDatasetPresence
 - Video Direction & Motion Continuity
-- incident-store.test.js
+- sentinel-jobs.js
 - incident-store.js
 - run
 - kg-store.js
-- sentinel-scheduler.test.js
+- PD
 - acp-client.js
-- soft-recycle.test.js
+- v8
 - createSentinelQueueMockDb
 - persona-directive-loader.js
 - mcp.test.js
@@ -273,35 +273,39 @@
 - qK
 - MockEventSource
 - redactSecretText
-- Sparky-Plex: Autonomous Executive Assistant & Infrastructure
-- Instagram Candid Lifestyle & Feed Craft
-- probe-memory-contradictions.js
-- Sparky Brain Sync Workflow
 - kg-store.test.js
-- createHostAdapters
+- Instagram Candid Lifestyle & Feed Craft
+- incident-store.test.js
+- Sparky Brain Sync Workflow
+- tr
+- sentinel-commute-helpers.js
 - Agent Technical Handoff: Knowledge Graph Explorer UI & Visualization Logic
 - sparky-agy/chat-history-filter.js
 - html-readability.js
 - vertex-search-bridge/package.json
 - s6
 - Decision Pipeline & Conversational Flow
-- createInstagramApiClient
+- ref_node_crypto
 - dashboard-control-routes.js
 - VU
 - karen-weekly-planner-job.js
-- createMetaTokenReader
+- pp
 - Wardrobe & Weekly Routine Flow
 - persona-directive-loader.test.js
 - Lm
 - Workspace, Browser & Research Discipline
-- instagram-inbound-media.js
+- ref_child_process
 - To
 - Public Instagram Editorial & Triage
 - cockpit-memory-dsl.js
-- Cj
+- u8
 - dashboard-memory.test.js
 - generate-flow-map.js
+- .commit
+- legal-portal.js
 - whisper-transcribe.test.js
+- q6
+- pB
 - createInboundImageCoalescer
 - Sibling Persona Reference (On-Demand Only)
 - context-continuation.test.js
@@ -310,10 +314,15 @@
 - references/jarvis.md
 - references/karen.md
 - references/tars.md
+- services_vertex_search_bridge_url_watcher_invisible_format_re
 - Design Spec: Persona Visual Self-Awareness (A+B) — `EDITH`, `FRIDAY`, `KAREN`
 - Turn-Flow Map (Overlapping-Loops Architecture)
-- createInstagramAuthStore
-- migrate-workflow-bridge-urls.js
+- aB
+- ._drawShape
+- Yk
+- rx
+- HangingOpenWs
+- .setImages
 
 ## God Nodes (most connected - your core abstractions)
 1. `Bb()` - 407 edges
@@ -328,31 +337,31 @@
 10. `a()` - 102 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `5.5 Sandbox Write Access & Complex Probe (`services/sparky-agy/`)` --references--> `createStdioAcpRpcClient()`  [INFERRED]
-  docs/superpowers/specs/2026-12-15-sparky-email-attachments-drive-upload-design.md → services/sparky-agy/stdio-rpc-client.js
-- `7.3 Cold-Start 48h Rehydration (`GET /cortex/rehydrate-48h`)` --references--> `sanitizeRehydrateText()`  [INFERRED]
-  architecture/KB_RAG_KNOWLEDGE_GRAPH_HANDOFF.md → services/vertex-search-bridge/cortex-rehydrate.js
 - `5.2 Frontend Verification Suites` --references--> `ConfirmModal()`  [INFERRED]
   architecture/GRAPH_EXPLORER_UI_HANDOFF.md → services/vertex-search-bridge/dashboard-ui/src/components/ConfirmModal.tsx
 - `7.2 `GET|POST /kg/query` & `/kg/stats` ([kg-store.js](file:///root/vertex-search-bridge/kg-store.js#L1433-L1646))` --references--> `queryKgSubgraphForVector()`  [INFERRED]
   architecture/KB_RAG_KNOWLEDGE_GRAPH_HANDOFF.md → services/vertex-search-bridge/kg-store.js
 - `1. User Intent & Selected Architecture` --references--> `buildSessionPreamble()`  [INFERRED]
   docs/brainstorms/sparky-dynamic-model-routing-requirements.md → services/vertex-search-bridge/server.js
+- `Task 5: Selective Live ACP `ImageContentBlock` Injection & State Persistence `[Complicated]`` --references--> `runSingleAttempt()`  [INFERRED]
+  docs/superpowers/plans/2026-12-05-persona-visual-self-awareness.md → services/sparky-agy/acp-session-pool.js
+- `Task 5: Selective Live ACP `ImageContentBlock` Injection & State Persistence `[Complicated]`` --references--> `executeTurn()`  [INFERRED]
+  docs/superpowers/plans/2026-12-05-persona-visual-self-awareness.md → services/sparky-agy/acp-session-pool.js
 
 ## Import Cycles
 - 2-file cycle: `services/vertex-search-bridge/chat-mirror-store.js -> services/vertex-search-bridge/chat-window-helpers.js -> services/vertex-search-bridge/chat-mirror-store.js`
 
-## Communities (312 total, 63 thin omitted)
+## Communities (321 total, 74 thin omitted)
 
 ### Community 0 - "server.js"
 Cohesion: 0.01
-Nodes (166): acpClient, acpRoutes, AGY_DAEMON_TOKEN, agyMissionQueueStore, {
+Nodes (181): readStreamUtf8(), acpClient, acpRoutes, AGY_DAEMON_TOKEN, agyMissionQueueStore, {
   ALLOWED_WORKSPACES,
   ALLOWED_AGY_MODELS,
   validateOptionalAgyModel,
   buildAgyTaskPayload,
   createAgyMissionQueueStore,
-}, backgroundPostTurnPromises, BRIDGE_API_TOKEN, BRIDGE_STARTED_AT (+158 more)
+}, backgroundPostTurnPromises, BRIDGE_API_TOKEN (+173 more)
 
 ### Community 1 - "reaction-commands.test.js"
 Cohesion: 0.08
@@ -360,19 +369,19 @@ Nodes (13): AgyDriver, assert, BridgeCommandDriver, { EventEmitter }, fs, loadCo
 
 ### Community 2 - "MemoryGraphCanvas-BkVs93KK.js"
 Cohesion: 0.02
-Nodes (188): Dn(), Db(), Rb(), AG(), aj(), _apply(), AU(), aV() (+180 more)
+Nodes (191): Dn(), AG(), aj(), _apply(), AU(), aV(), ax(), _B() (+183 more)
 
 ### Community 3 - "url-watcher.test.js"
 Cohesion: 0.04
-Nodes (39): DB_ERR_SENTINEL, isDbError(), runOpenLoopsGC(), runJob(), acpClientMod, acpRoutesMod, assert, { buildMetaWebhookPayload } (+31 more)
+Nodes (40): createDecisionRoutesHandler(), DB_ERR_SENTINEL, DB_ERR_SENTINEL, isDbError(), runOpenLoopsGC(), runJob(), acpClientMod, acpRoutesMod (+32 more)
 
-### Community 4 - "t"
+### Community 4 - "n"
 Cohesion: 0.05
-Nodes (151): $i(), Is(), Me(), sr(), T(), r(), wn(), Wo() (+143 more)
+Nodes (133): cb(), Is(), Me(), sr(), T(), a(), Wo(), yb() (+125 more)
 
 ### Community 5 - "sleep-runner.js"
 Cohesion: 0.07
-Nodes (42): isAllowedLazyMcpCall(), readGatewayToken(), redactSecretsInError(), isQuotaOutputText(), ALLOWED_OVERRIDE_MODELS, buildNudgePrompt(), buildSleepMcpServers(), buildTriggerPrompt() (+34 more)
+Nodes (39): spawnedChildCids(), detectTranscriptCompaction(), extractCheckpointSummary(), fs, http, https, isAllowedLazyMcpCall(), isAllowedTranscriptRealpath() (+31 more)
 
 ### Community 6 - "Requirements Anchor: Sparky-AI Nightly Dreaming Knowledge Graph (`sparky-nightly-knowledge-graph`)"
 Cohesion: 0.50
@@ -383,8 +392,8 @@ Cohesion: 0.11
 Nodes (18): 1. Architectural Blueprint & Cognitive Model, 2. Infrastructure & Storage (`pgvector`), 3. Multilingual Embedding Pipeline, 4. Bridge Microservice Endpoints ([`server.js`](file:///root/vertex-search-bridge/server.js)), 5. Main Agent Integration (`search_memory` FunctionCall), 6. Nightly Cortex Sleep Consolidation (`POST /cortex/sleep-cycle`), 7.1 PostgreSQL Relational + Vector Graph Schema, 7.2 Nightly Single-Pass Extraction & Backfill (+10 more)
 
 ### Community 8 - "e"
-Cohesion: 0.07
-Nodes (142): Km(), nb(), no(), so(), a(), i(), u(), b() (+134 more)
+Cohesion: 0.08
+Nodes (137): $i(), Km(), Mi(), i(), r(), u(), Vb(), AL() (+129 more)
 
 ### Community 9 - "test_graphify_integration.py"
 Cohesion: 0.07
@@ -392,11 +401,11 @@ Nodes (9): _extract_source_files(), TestAntigravitySkillAndRulesRegistration, Te
 
 ### Community 10 - "index-C2mxOoj0.js"
 Cohesion: 0.06
-Nodes (119): $a(), Al(), ax(), $b(), be(), Ce(), H(), ha() (+111 more)
+Nodes (121): $a(), Al(), ax(), $b(), be(), Bl(), c(), Ce() (+113 more)
 
 ### Community 11 - "image-generator-lifecycle.test.js"
-Cohesion: 0.04
-Nodes (45): computeDirFingerprint(), walk(), createAcpGatewayServer(), { createAcpSessionPool }, createCachedTokenReader(), crypto, fs, http (+37 more)
+Cohesion: 0.06
+Nodes (21): assert, { createAcpGatewayServer }, { createAcpSessionPool }, { evaluatePostTool }, { evaluatePreTool }, { evaluateStop }, fs, http (+13 more)
 
 ### Community 12 - "Sentinel Actor Model & Conversational Handshake Architecture"
 Cohesion: 0.20
@@ -408,15 +417,15 @@ Nodes (8): 1. Clear / Simple Domain (Known Knowns), 2. Complicated Domain (Known
 
 ### Community 14 - "Bb"
 Cohesion: 0.03
-Nodes (111): Bb(), af(), ah(), al(), ar(), as(), Bc(), bf() (+103 more)
+Nodes (131): Bb(), aa(), Ac(), af(), al(), am(), as(), At() (+123 more)
 
-### Community 15 - "n"
-Cohesion: 0.05
-Nodes (93): je(), ot(), _2(), $3(), _6(), a2(), aH(), b2() (+85 more)
+### Community 15 - "WN"
+Cohesion: 0.33
+Nodes (6): no(), pb(), so(), bL(), f8(), WN()
 
-### Community 16 - "xf"
+### Community 16 - "l"
 Cohesion: 0.07
-Nodes (56): bi(), cn(), cu(), de(), $e(), Gd(), gf(), gi() (+48 more)
+Nodes (79): ah(), ar(), au(), Bc(), ch(), cu(), Dc(), dr() (+71 more)
 
 ### Community 17 - "sparky-mcp/package.json"
 Cohesion: 0.22
@@ -446,17 +455,9 @@ Nodes (7): cleanup_wf_export(), encrypt_file(), HOME, PATH, resolve_encrypted_dr
 Cohesion: 0.50
 Nodes (3): HOME, PATH, render-local-kg-html.sh script
 
-### Community 25 - "gi"
-Cohesion: 0.08
-Nodes (4): gi(), PD, print(), Yk()
-
 ### Community 26 - "scripts/test-n8n-patches.js"
 Cohesion: 0.11
 Nodes (17): { cleanupOrphanedMessages }, { ensureParams, failedAttemptHandler }, failedHandlerPath, fs, geminiCjsPath, geminiMessages, geminiMessagesPath, { getGeminiAPI } (+9 more)
-
-### Community 27 - "ti"
-Cohesion: 0.06
-Nodes (5): xc(), aB(), ji(), nW(), ti
 
 ### Community 28 - "update.sh"
 Cohesion: 0.57
@@ -466,25 +467,25 @@ Nodes (6): compose_cmd(), PATH, recreate_acp_containers(), rollback_acp_containe
 Cohesion: 0.05
 Nodes (56): @testing-library/react, ApiHttpError, ImageLightbox(), ImageLightboxProps, clampInt(), formatIlTime(), formatPingWindowStatus(), formatTimeValue() (+48 more)
 
-### Community 30 - "instagram-publish-grant.js"
-Cohesion: 0.13
-Nodes (24): { assertPublicSafeWardrobeAndTrace, WARDROBE_REF_BASENAME_RE }, handleGrantPublish(), crypto, DAILY_ASPECTS, enforceDailyPostImageBounds(), fs, GRANT_KINDS, httpErr() (+16 more)
+### Community 30 - "createAcpSessionPool"
+Cohesion: 0.16
+Nodes (22): createAcpSessionPool(), buildMcpServers(), clearWarmState(), currentAuth(), eligibleChildType(), ensureParentQuotaChecked(), executeTurn(), fetchImageQuotaExhausted() (+14 more)
 
 ### Community 33 - "restore.sh"
 Cohesion: 0.43
 Nodes (5): HOME, PATH, resolve_encrypted_bundle(), restore.sh script, verify_and_extract_secrets()
 
 ### Community 35 - "url-watcher.js"
-Cohesion: 0.07
-Nodes (58): coerceRawText(), decodeBase64Url(), escapeDrivePhraseLiteral(), extractGmailPlainText(), GOOGLE_EXPORT_MAP, googleRequestWithRetry(), htmlToPlainText(), { INVISIBLE_FORMAT_RE, stripPromptInjectionMarkers } (+50 more)
+Cohesion: 0.10
+Nodes (41): markMeetingBriefed(), advanceInTransitLoopOnKeepTracking(), sentinelQueue, ALLOWED_FETCH_MODE_SET, ALLOWED_FETCH_MODES, buildCenteredExcerpt(), buildNonAttachWatcherPatch(), buildUrlChangePrompt() (+33 more)
 
 ### Community 36 - "createCdpSession"
 Cohesion: 0.05
 Nodes (77): RFC-6455, buildWsUrl(), clampIdleTtl(), CONTENT_AX_ROLES, createCdpSession(), applyViewport(), click(), close() (+69 more)
 
 ### Community 37 - "instagram-publish-grant.js"
-Cohesion: 0.12
-Nodes (24): handleHitm(), APPROVE_EMOJIS, CANCEL_EMOJIS, createInstagramHitmHandler(), executeDecision(), handleInbound(), crypto, fs (+16 more)
+Cohesion: 0.07
+Nodes (46): APPROVE_EMOJIS, CANCEL_EMOJIS, createInstagramHitmHandler(), executeDecision(), handleInbound(), crypto, fs, { INVISIBLE_FORMAT_RE } (+38 more)
 
 ### Community 38 - "_install_ci_stubs_if_missing"
 Cohesion: 0.11
@@ -503,8 +504,8 @@ Cohesion: 0.11
 Nodes (21): ALLOWED_CDP, ALLOWED_DOMAINS, createInstagramMonitorJob(), readState(), run(), saveState(), crypto, dns (+13 more)
 
 ### Community 42 - "sentinel-queue-policy.js"
-Cohesion: 0.05
-Nodes (71): getDecisionSourceAliases(), escXmlAttr(), formatPersonaVoiceXml(), PERSONA_PROFILES, BYPASS_SOURCES, getLocalHour(), hourFormatter, isQuietWindow() (+63 more)
+Cohesion: 0.06
+Nodes (62): getDecisionSourceAliases(), escXmlAttr(), formatPersonaVoiceXml(), ADMIN_MUTATION_CLAUSES, buildAdminMutationSql(), buildClaimSql(), buildKarenReviewMandate(), buildUntrustedIgEventPreview() (+54 more)
 
 ### Community 43 - "workspace-mcp/index.js"
 Cohesion: 0.09
@@ -514,44 +515,44 @@ Nodes (27): DRIVE_TOOLS, GMAIL_TOOLS, ALL_TOOL_NAMES, buildContext(), analyzeDoc
 Cohesion: 0.09
 Nodes (5): extract_stream_json_result(), redact_secrets(), resolve_task_model(), resolve_timeouts(), TestDaemon
 
-### Community 45 - "l"
-Cohesion: 0.10
-Nodes (46): Ac(), At(), au(), d(), Dc(), eu(), Fd(), gm() (+38 more)
+### Community 45 - "createPostgresMemoryDriver"
+Cohesion: 0.06
+Nodes (39): assert, CONFIG_PATH, { createPostgresMemoryDriver }, dsl, fs, path, SERVER_PATH, SUT_PATH (+31 more)
 
 ### Community 46 - "google-oauth-client.test.js"
 Cohesion: 0.05
 Nodes (26): createGoogleRestMockDriver(), close(), dispatchRequest(), start(), http, makeMockResponse(), toBase64Url(), assert (+18 more)
 
 ### Community 47 - "whatsapp-ingress.js"
-Cohesion: 0.08
-Nodes (45): classifyDecisionIntent(), { createInboundImageCoalescer }, createWhatsAppIngressHandler(), enqueuePersonaShift(), executePostEnrichTurn(), handleFamilyTurn(), handleWebhookRequest(), logInboundActivity() (+37 more)
+Cohesion: 0.05
+Nodes (62): createMetaTokenReader(), getMetaAppSecret(), getMetaVerifyToken(), parseEnvKey(), refreshIfNeeded(), classifyDecisionIntent(), FAMILY_NON_DECISION_SOURCES, INTERACTIVE_SENTINEL_SOURCES (+54 more)
 
 ### Community 48 - "family-concierge-store.test.js"
 Cohesion: 0.05
-Nodes (68): {
+Nodes (64): {
   ADMIN_PHONE,
   normalizeIsraeliPhone,
   resolveAuthorizedUserByPhone,
   sanitizeFamilyText,
   parseRelayOutboxItem,
   isDuplicateRelayAnswer,
-}, createFamilyConciergeStore(), completeRelayFromAgent(), flushMessagesForTal(), getCachedSchedule(), loadOpenRelayLoops(), manageMessageForTal(), manageMessageForTalUnlocked() (+60 more)
+}, createFamilyConciergeStore(), completeRelayFromAgent(), flushMessagesForTal(), getCachedSchedule(), loadOpenRelayLoops(), manageMessageForTal(), manageMessageForTalUnlocked() (+56 more)
 
-### Community 51 - "ut"
-Cohesion: 0.08
-Nodes (46): aa(), ab(), Ci(), dm(), Ds(), ei(), er(), f() (+38 more)
+### Community 51 - "pn"
+Cohesion: 0.07
+Nodes (47): Ai(), B(), bm(), Ci(), Co(), da(), dl(), ei() (+39 more)
 
 ### Community 52 - "publish-graph.sh"
 Cohesion: 0.50
 Nodes (3): HOME, PATH, publish-graph.sh script
 
 ### Community 53 - "instagram-story-carousel.test.js"
-Cohesion: 0.09
-Nodes (17): assert, { buildDailyFormatDirective }, { createInstagramApiClient }, { createInstagramCockpitHandler }, { createInstagramDmStudio }, { createInstagramHitmHandler }, { createInstagramPublishGrantHandler }, { createInstagramRoutesHandler } (+9 more)
+Cohesion: 0.06
+Nodes (41): createInstagramApiClient(), graphRequest(), publishMediaPost(), publishReelPost(), replyToComment(), sendDirectMessage(), { publishReelContainer }, { publishStoryContainer, publishCarouselContainer } (+33 more)
 
-### Community 54 - "sentinel-review-contract.test.js"
-Cohesion: 0.05
-Nodes (37): assertNotSymlinkFile(), crypto, decryptN8nCredential(), evpBytesToKeyMd5(), { execFileSync }, fs, inspectWorkflowVerifyFallback(), main() (+29 more)
+### Community 54 - "instagram-routes.js"
+Cohesion: 0.10
+Nodes (28): { chunkDmText }, createInstagramRoutesHandler(), createDraft(), handleDraft(), handleInstagramRoute(), handleStatus(), crypto, fs (+20 more)
 
 ### Community 55 - "gmail-tools.js"
 Cohesion: 0.15
@@ -561,31 +562,35 @@ Nodes (26): RFC-2045, buildMimeRaw(), collectParts(), decodeBase64Url(), decodeH
 Cohesion: 0.12
 Nodes (12): build_eval_system_context(), compute_runtime_fingerprint(), evaluate_case(), extract_tool_name(), http_post_json(), load_bridge_token(), main(), normalize_tool_name() (+4 more)
 
-### Community 57 - "createWallOfFameStore"
-Cohesion: 0.09
-Nodes (52): isRealDir(), ALLOWED_MEDIA_TYPES, assertNoSecrets(), createWallOfFameRag(), deleteWallOfFameVectorsBySlug(), getSecrets(), indexWallOfFameItem(), searchWallOfFameMemories() (+44 more)
+### Community 57 - "wall-of-fame-store.js"
+Cohesion: 0.14
+Nodes (36): isAnimatedWebp(), getSecrets(), normalizeTags(), stripInvisible(), assertValidWofSlug(), createWallOfFameStore(), createItem(), deleteItem() (+28 more)
 
-### Community 58 - "c"
-Cohesion: 0.09
-Nodes (40): am(), Ba(), bd(), Bn(), bo(), Bu(), c(), cp() (+32 more)
+### Community 58 - "xf"
+Cohesion: 0.08
+Nodes (53): bi(), Bn(), cn(), cp(), de(), dh(), $e(), hs() (+45 more)
+
+### Community 60 - "ar"
+Cohesion: 0.10
+Nodes (3): _4, ar(), Dr()
 
 ### Community 61 - "sparky-runtime-dsl.js"
-Cohesion: 0.02
-Nodes (101): inferDefaultActor(), assert, {
+Cohesion: 0.03
+Nodes (77): assert, {
   createAcpHookDriver,
   resolveTalPreToolHookPath,
   resolveTalStopHookPath,
   resolveFamilyPreToolHookPath,
   resolveAcpSessionPoolPath,
-}, DENIED_BUILTINS, dsl, EXPECTED_FAMILY, EXPECTED_GEMINI_UNTRUSTED, EXPECTED_SENTINEL_AGYDAEMON (+93 more)
+}, DENIED_BUILTINS, dsl, EXPECTED_FAMILY, EXPECTED_GEMINI_UNTRUSTED, EXPECTED_SENTINEL_AGYDAEMON, EXPECTED_SENTINEL_REVIEWER (+69 more)
 
 ### Community 62 - "Runbook: Containerized Vertex Search Bridge & Sub-Minute Systemd Rollback (`DEF-10`)"
 Cohesion: 0.33
 Nodes (5): Emergency Sub-Minute Rollback to Host `systemd` (`vertex-search.service`), Overview, Returning from Host `systemd` to Container (`vertex-bridge`), Runbook: Containerized Vertex Search Bridge & Sub-Minute Systemd Rollback (`DEF-10`), Standard Deployment & Digest Rollback (`deploy-bridge.sh`)
 
-### Community 63 - "chat-window-helpers.test.js"
-Cohesion: 0.18
-Nodes (15): extractTraceTimestampMs(), filterCleanChatHistoryRows(), isAiRole(), isHumanRole(), isReactionMessageContent(), isSilentIgnoreReply(), isTruthyPgBool(), parseNonNegativeId() (+7 more)
+### Community 63 - "callVertexWithCascade"
+Cohesion: 0.12
+Nodes (28): 6. Bounded Complex Probes Required at Session 2 Bootstrap, E. WhatsApp Ingress, Audio, Google Workspace MCP & Sentinels, 3. Goals, Non-Goals & Anti-Goals, Anti-Goals, Goals, Non-Goals, analyzeImageBuffer(), analyzeImageByMediaId() (+20 more)
 
 ### Community 64 - "b4"
 Cohesion: 0.11
@@ -616,28 +621,24 @@ Cohesion: 0.12
 Nodes (6): _decode_audio_to_float32(), health(), lifespan(), transcribe(), _transcribe_and_release(), _transcribe_sync()
 
 ### Community 79 - "family-relay.js"
-Cohesion: 0.07
-Nodes (55): classifyFamilyInboundText(), createFamilyRelayService(), configureFamilyMember(), handleFamilyInbound(), loadCtx(), loadFamilyLoops(), processFamilyInbound(), recordChatHistory() (+47 more)
-
-### Community 80 - "qi"
-Cohesion: 0.09
-Nodes (4): lF(), ND, qi, resize()
+Cohesion: 0.08
+Nodes (52): classifyFamilyInboundText(), createFamilyRelayService(), configureFamilyMember(), handleFamilyInbound(), loadCtx(), loadFamilyLoops(), processFamilyInbound(), recordChatHistory() (+44 more)
 
 ### Community 81 - "triage-helpers.js"
 Cohesion: 0.06
-Nodes (54): RFC-2822, ALLOWED_ACTOR_SOURCE_SET, ALLOWED_ACTOR_SOURCES, BRIEF_ACTOR_SOURCES, { computeSenderAdjustment }, createEventIngestHandler(), ingestEvent(), recordSuppressedEcho() (+46 more)
+Nodes (53): RFC-2822, ALLOWED_ACTOR_SOURCE_SET, ALLOWED_ACTOR_SOURCES, BRIEF_ACTOR_SOURCES, { computeSenderAdjustment }, createEventIngestHandler(), ingestEvent(), recordSuppressedEcho() (+45 more)
 
 ### Community 82 - "whatsapp-intake-parity.test.js"
-Cohesion: 0.06
-Nodes (28): assert, buildTestZip(), crc32Buf(), crypto, egressMod, { EventEmitter }, extractBraceFunction(), familyConciergeMod (+20 more)
+Cohesion: 0.04
+Nodes (44): signMetaPayload(), assert, { createAcpRoutesHandler }, { createDb }, dsl, { execFileSync }, fs, http (+36 more)
 
 ### Community 83 - "image-safety-fallback.js"
 Cohesion: 0.05
-Nodes (68): assertExistingNonSymlinkFile(), buildImageResponseExtras(), cleanOpt(), { execSql, TRACE_ID_RE }, fs, httpErr(), IG_ISOLATED_PHASES, isIgImageRequest() (+60 more)
+Nodes (69): assertExistingNonSymlinkFile(), buildImageResponseExtras(), cleanOpt(), { execSql, TRACE_ID_RE }, fs, httpErr(), IG_ISOLATED_PHASES, isIgImageRequest() (+61 more)
 
 ### Community 84 - "whatsapp-ingress-helpers.js"
-Cohesion: 0.11
-Nodes (36): stripMcpToolPrefix(), buildAgentTurnInput(), buildPhaseOverrideXml(), classifyActiveTurnBusy(), COMMAND_REACTIONS, crypto, escXml(), extractDeliveryStatuses() (+28 more)
+Cohesion: 0.10
+Nodes (40): stripMcpToolPrefix(), decisionIdMatchesButton(), parseDecisionButtonId(), PERSONA_REACTIONS, buildAgentTurnInput(), classifyActiveTurnBusy(), COMMAND_REACTIONS, crypto (+32 more)
 
 ### Community 85 - "test_workspace_mutations.js"
 Cohesion: 0.10
@@ -657,16 +658,28 @@ Cohesion: 0.15
 Nodes (29): ALLOWED_TIMER_STATUSES, createTimerStore(), armTimerHandle(), cancelTimer(), clearTimerHandle(), createTimer(), drain(), fireClaimedTimer() (+21 more)
 
 ### Community 88 - "vertex-fallback.test.js"
-Cohesion: 0.11
-Nodes (33): readStreamUtf8(), callGoogleRoutesApi(), callOsrmFallback(), callVertexApiWithRetry(), computeCommute(), createCircuitBreaker(), getAccessToken(), getCircuitBreaker() (+25 more)
+Cohesion: 0.16
+Nodes (24): {
+  ALLOWED_VERTEX_GENERATIVE_MODELS,
+  DEFAULT_SENSORY_FALLBACK_CHAIN,
+  DEFAULT_CARBON_FALLBACK_CHAIN,
+  DEFAULT_NEON_FALLBACK_CHAIN,
+  DEFAULT_SEARCH_FALLBACK_CHAIN,
+  isAllowedGemini4Model,
+  extractVertexLocationAndModel,
+  buildVertexGenerateContentPath,
+  resolveFallbackChain,
+  usesThinkingLevel,
+  deprecatesSamplingParams,
+  adaptVertexPayloadForModel,
+  isFallbackEligibleVertexError,
+  callVertexWithModelFallback,
+  extractVertexCandidateText,
+}, assert, fs, path, test, vm, adaptGenerationContainer(), adaptVertexPayloadForModel() (+16 more)
 
-### Community 89 - "p8"
-Cohesion: 0.11
-Nodes (3): Zi(), Dm(), p8
-
-### Community 90 - "dz"
-Cohesion: 0.11
-Nodes (33): ib(), pb(), Az(), bz(), cz(), dz(), eF(), fz() (+25 more)
+### Community 90 - "n"
+Cohesion: 0.06
+Nodes (74): ib(), ot(), _2(), a2(), as(), Az(), b2(), bo() (+66 more)
 
 ### Community 91 - "TestSparkyWhisperService"
 Cohesion: 0.10
@@ -677,12 +690,12 @@ Cohesion: 0.12
 Nodes (36): 3.1 Graph Canvas Library Decision, 3.2 Pure Geometry, Layout & Correlation Kernel (`ui/src/components/memory/memoryGraphUtils.ts`), 3.3 Canvas Lifecycle & 3-Effect State Split (`MemoryGraphCanvas.tsx`), 3.4 Styling & Tailwind v4 Theme Integration (`Blackboard/ui/src/index.css`), 3.5 Component Decomposition & Interactive UX (`MemoryPage → Graph`), 3. Frontend Replication Blueprint (`Blackboard/ui`), 5. Phased Implementation Plan & Verification Checklist, Phase 1 — Backend Graph & Community Endpoint (`src/`) (+28 more)
 
 ### Community 93 - "omni-video-and-reels.test.js"
-Cohesion: 0.09
-Nodes (19): assert, crypto, { EventEmitter }, fs, INVALID_MP4, json(), makeByteStream(), makeOmniFetchDriver() (+11 more)
+Cohesion: 0.05
+Nodes (38): assert, crypto, { EventEmitter }, fs, INVALID_MP4, json(), makeByteStream(), makeOmniFetchDriver() (+30 more)
 
 ### Community 94 - "instagram-reel-helpers.js"
-Cohesion: 0.17
-Nodes (15): isJpegSoi(), isMp4Ftyp(), parseByteRange(), path, serveSignedOutboxMedia(), createReelContainer(), crypto, dispatchReelDraftPreview() (+7 more)
+Cohesion: 0.09
+Nodes (27): createInstagramMediaSigner(), clientIp(), handlePublicMediaRequest(), hitLimit(), stageOutboxJpeg(), crypto, fs, isJpegSoi() (+19 more)
 
 ### Community 95 - "sparky-sentinel-ro/index.js"
 Cohesion: 0.20
@@ -693,20 +706,28 @@ Cohesion: 0.16
 Nodes (12): assert, BRIDGE_ROOT, fs, http, ilikeToRegex(), makeTimersMockDb(), clone(), queryPostgresParams() (+4 more)
 
 ### Community 97 - "phase3-remediation.test.js"
-Cohesion: 0.06
-Nodes (57): buildFallbackContext(), cleanNullable(), cleanPreMeetingTokens(), countPreMeetingTokenOverlap(), createSentinelJobs(), callBridgeJson(), dispatchMessage(), fetchCalendarEventsRange() (+49 more)
+Cohesion: 0.07
+Nodes (24): assert, { buildMetaWebhookPayload }, { createAcpRoutesHandler }, { createAnalyzeDocumentHandler }, { createDb }, { createSentinelErrorBoundary }, { createSentinelJobs }, { createSentinelScheduler } (+16 more)
+
+### Community 98 - "m6"
+Cohesion: 0.10
+Nodes (4): ft, g8(), m6(), x6()
 
 ### Community 99 - "image-capabilities-behavior.test.js"
-Cohesion: 0.06
-Nodes (41): clamp(), createCdpCardRenderer(), renderCard(), crypto, frameText(), fs, httpError(), isAnimatedWebp() (+33 more)
+Cohesion: 0.07
+Nodes (18): assert, {
+  createImageRoutes,
+  handleInspectImage,
+  handlePersonaVisualRef,
+}, { createWhatsAppIngressHandler }, fs, http, JPG, MockWs, openSync() (+10 more)
 
 ### Community 100 - "sparky-agy/package.json"
 Cohesion: 0.20
 Nodes (9): description, engines, node, name, private, scripts, start, test (+1 more)
 
 ### Community 101 - "acp-client.test.js"
-Cohesion: 0.07
-Nodes (38): ACP_CLIENT_PATH, assert, CHAT_MIRROR_PATH, close(), CONFIG_PATH, { createMockAcpFaultDriver }, { createPostgresMemoryDriver }, DB_PATH (+30 more)
+Cohesion: 0.04
+Nodes (38): assert, { evaluatePreInvocation }, EXEC_ENV, fs, HOOK_PATH, HOOKS_JSON_PATH, http, path (+30 more)
 
 ### Community 103 - "createDashboardTelemetryHandler"
 Cohesion: 0.17
@@ -716,9 +737,9 @@ Nodes (22): createDashboardTelemetryHandler(), assertNoDbErr(), broadcastSse(), 
 Cohesion: 0.14
 Nodes (28): detectImage(), ALLOWED_MEDIA_TYPES, ALLOWED_SCOPES, createMultimodalRagStore(), backfillPublishedPosts(), callEmbed(), handleMultimodalRoute(), indexMemory() (+20 more)
 
-### Community 105 - ".add"
-Cohesion: 0.13
-Nodes (6): jt(), Am(), Ee(), q6(), Um(), v8
+### Community 105 - "acp-gateway.js"
+Cohesion: 0.17
+Nodes (14): computeDirFingerprint(), walk(), createAcpGatewayServer(), { createAcpSessionPool }, createCachedTokenReader(), crypto, fs, http (+6 more)
 
 ### Community 106 - "Commitments & Scheduling Discipline"
 Cohesion: 0.33
@@ -733,8 +754,8 @@ Cohesion: 0.50
 Nodes (3): Family Relay Privacy & Delivery Protocol, Inbound Family Updates, Outbound Relay to Gal
 
 ### Community 109 - "image-routes.js"
-Cohesion: 0.08
-Nodes (40): { assertPublicSafeWardrobeAndTrace }, createImageRoutes(), handleImageRoute(), crypto, fs, { getPersonaVisualMeta }, handleInspectImage(), handlePersonaVisualRef() (+32 more)
+Cohesion: 0.11
+Nodes (29): { assertPublicSafeWardrobeAndTrace }, createImageRoutes(), handleImageRoute(), crypto, fs, { getPersonaVisualMeta }, handleInspectImage(), handlePersonaVisualRef() (+21 more)
 
 ### Community 111 - "seed-acp-tokens.sh"
 Cohesion: 0.43
@@ -763,16 +784,20 @@ Cohesion: 0.09
 Nodes (3): ED, SD, wD
 
 ### Community 116 - "server"
-Cohesion: 0.04
-Nodes (114): 4.1 Primary Path: Nightly Cortex Sleep Consolidation (`01:05` IST), Task 4: Bridge Prompt/XML & Ingress Self-Awareness (`server.js` + `whatsapp-ingress-helpers.js`) `[Complicated]`, fetchDialogueWatermarks(), validateSleepExtractionPayload(), buildDecisionTestIsolationSql(), buildPreserveDecisionSql(), extractInteractiveOptions(), linkOrCreateDecisionWithDeps() (+106 more)
+Cohesion: 0.05
+Nodes (97): fetchDialogueWatermarks(), buildDecisionTestIsolationSql(), buildPreserveDecisionSql(), extractInteractiveOptions(), linkOrCreateDecisionWithDeps(), inferDecisionSource(), applyWhatsAppDeliveryStatuses(), atomicWriteJson() (+89 more)
 
 ### Community 117 - "whatsapp-egress.js"
 Cohesion: 0.14
 Nodes (28): getMetaToken(), normalizeMetaGraphApiVersion(), applyBypassTestGuard(), buildInteractiveOrTextPayload(), buildReplyButtonsPayload(), computeFooterCappedText(), copyForwardedKeys(), createWhatsAppEgress() (+20 more)
 
-### Community 120 - "instagram-routes.js"
-Cohesion: 0.11
-Nodes (19): { chunkDmText }, createInstagramRoutesHandler(), handleDraft(), handleInstagramRoute(), handleStatus(), crypto, fs, { INVISIBLE_FORMAT_RE } (+11 more)
+### Community 119 - "oK"
+Cohesion: 0.14
+Nodes (3): De(), ID, oK()
+
+### Community 120 - "persona-registry.js"
+Cohesion: 0.07
+Nodes (40): FEMALE_VISUAL_ORDER, getClauseSlice(), hasPersonaCueInText(), isValidPersonaInput(), normalizePersonaEmoji(), normalizeRoundedSarcasm(), nullProtoFreeze(), parsePersonaFromNote() (+32 more)
 
 ### Community 121 - "Sparky Travel, Conference & Trip Prep Workflow"
 Cohesion: 0.33
@@ -783,20 +808,20 @@ Cohesion: 0.08
 Nodes (57): react, ApiAuthError, apiFetch(), formatDurationMs(), formatLocalDateTime(), formatTimeAgo(), isAbortError(), setOnUnauthorized() (+49 more)
 
 ### Community 123 - "reaction-commands.js"
-Cohesion: 0.11
-Nodes (29): { buildAgyTaskPayload }, buildReactionLoopTitle(), buildResult(), {
+Cohesion: 0.08
+Nodes (38): computeDefaultShipmentFollowUp(), getJerusalemDateTimeParts(), { buildAgyTaskPayload }, buildReactionLoopTitle(), buildResult(), {
   classifyShipmentLifecycle,
   computeDefaultShipmentFollowUp,
   getJerusalemDateTimeParts,
-}, computeSnoozeTarget(), createReactionCommandService(), dispatchByAction(), executeReactionCommand() (+21 more)
+}, computeSnoozeTarget(), createReactionCommandService() (+30 more)
 
 ### Community 124 - "MemoryTab.tsx"
 Cohesion: 0.09
 Nodes (29): 4.2 RAG Highlight Correlation (`correlateRagHit`), 5.1 Graph & RAG Payloads Consumed by the UI ([types.ts](file:///root/vertex-search-bridge/dashboard-ui/src/types.ts#L304-L433)), MemoryGraphCanvasProps, MemoryInspectorPanel(), MemoryInspectorPanelProps, NeighborChip, MemoryPreviewPanels(), MemoryPreviewPanelsProps (+21 more)
 
-### Community 126 - "callVertexWithCascade"
-Cohesion: 0.12
-Nodes (28): 6. Bounded Complex Probes Required at Session 2 Bootstrap, E. WhatsApp Ingress, Audio, Google Workspace MCP & Sentinels, 3. Goals, Non-Goals & Anti-Goals, Anti-Goals, Goals, Non-Goals, analyzeImageBuffer(), analyzeImageByMediaId() (+20 more)
+### Community 126 - "sparky-mcp/index.js"
+Cohesion: 0.10
+Nodes (18): { bridgeRequest }, fs, { getTurnContext, postTurnEgress }, HOST_TOOL_ALLOWLIST, INSTAGRAM_DAILY_POST_ALLOWLIST, INSTAGRAM_DM_STUDIO_ALLOWLIST, { isEvalMode, isQuarantinedQueueReviewCtx }, readline (+10 more)
 
 ### Community 127 - "test_whisper.py"
 Cohesion: 0.13
@@ -811,8 +836,8 @@ Cohesion: 0.20
 Nodes (9): description, engines, node, main, name, private, scripts, test (+1 more)
 
 ### Community 131 - "nano-banana-image.test.js"
-Cohesion: 0.09
-Nodes (13): assert, { createDb }, crypto, { EventEmitter }, fs, makeFakePgPool(), makeMockDb(), runQuery() (+5 more)
+Cohesion: 0.05
+Nodes (28): assert, createMockIgDb(), crypto, { EventEmitter }, fs, HITM_PATH, INGRESS_PATH, os (+20 more)
 
 ### Community 132 - "Sparky-AI — Gemini Skills (`Customise → Skills`)"
 Cohesion: 0.40
@@ -827,12 +852,12 @@ Cohesion: 0.12
 Nodes (29): { createDashboardControlHandler }, { createDashboardMemoryHandler }, createDashboardRoutesHandler(), checkHeaderAuth(), handleDashboardRoute(), pruneExpiredState(), registerSession(), serveStaticCockpit() (+21 more)
 
 ### Community 135 - "preturn-rag-injector.js"
-Cohesion: 0.10
-Nodes (30): createCortexRehydrateHandler(), buildRehydrated48hContext(), handleRehydrateRoute(), { INVISIBLE_FORMAT_RE, stripPromptInjectionMarkers, escapeSanitizedXml }, { redactSecretsInError }, { redactSecretsMultiline }, sanitizeRehydrateText(), trimAtWordBoundary() (+22 more)
+Cohesion: 0.13
+Nodes (24): 7.3 Cold-Start 48h Rehydration (`GET /cortex/rehydrate-48h`), sanitizeRehydrateText(), parseBareChoice(), clampMs(), clampSim(), { escXmlAttr }, extractPreTurnRagQuery(), fetchPreTurnRagContext() (+16 more)
 
 ### Community 136 - "host-adapters.js"
-Cohesion: 0.08
-Nodes (35): dns, { execFile, execSync }, {
+Cohesion: 0.07
+Nodes (42): fetchViaJina(), dns, { execFile, execSync }, {
   extractReadableDom,
   isEmptySpaHtml,
   decodeHttpBuffer,
@@ -847,55 +872,55 @@ Nodes (35): dns, { execFile, execSync }, {
   fetchPinnedRawResponse,
   resolveSafeMediaFilePath,
   handleWebReadRoute,
-}, net, PG_MAINTENANCE_STATEMENTS (+27 more)
+}, net (+34 more)
 
 ### Community 137 - "turn-ctx-client.js"
-Cohesion: 0.17
-Nodes (20): getBridgeToken(), handleToolCall(), assertNotSymlinkIfExists(), assertSafeSkillPaths(), assertValidSlug(), fs, handleManageSparkyPlugin(), path (+12 more)
+Cohesion: 0.18
+Nodes (19): getBridgeToken(), assertNotSymlinkIfExists(), assertSafeSkillPaths(), assertValidSlug(), fs, handleManageSparkyPlugin(), path, readFileNoFollow() (+11 more)
 
 ### Community 138 - "family-mcp/package.json"
 Cohesion: 0.33
 Nodes (5): description, main, name, private, version
 
 ### Community 139 - "instagram-policy.js"
-Cohesion: 0.07
-Nodes (60): createImageGeneratorPolicy(), allowedImageRoots(), checkKeys(), hasCleanSummary(), isAllowedForChild(), isAllowedInvoke(), isCleanText(), isFamilyCtx() (+52 more)
+Cohesion: 0.08
+Nodes (49): isSafeNonSymlinkImagePath(), ALLOWED_ASPECT_RATIOS, ALLOWED_IMAGE_SIZES, ALLOWED_MIME_TYPES, ALLOWED_VIDEO_ASPECTS, ALLOWED_VIDEO_MODELS, ALLOWED_VIDEO_RESOLUTIONS, ALLOWED_VIDEO_TASKS (+41 more)
 
 ### Community 142 - "omni-video-client.js"
-Cohesion: 0.07
-Nodes (51): ALLOWED_ASPECTS, ALLOWED_OMNI_VIDEO_MODELS, ALLOWED_TASKS, crypto, { detectImage }, extractVideoOutput(), fs, generateOmniVideo() (+43 more)
+Cohesion: 0.06
+Nodes (62): ALLOWED_ASPECTS, ALLOWED_OMNI_VIDEO_MODELS, ALLOWED_TASKS, crypto, { detectImage }, extractVideoOutput(), fs, generateOmniVideo() (+54 more)
 
 ### Community 144 - "cortex-sleep-mcp/package.json"
 Cohesion: 0.20
 Nodes (9): description, engines, node, main, name, private, scripts, test (+1 more)
 
 ### Community 145 - "server-endpoints.test.js"
-Cohesion: 0.06
-Nodes (37): assert, assertBalancedSentinelXml(), assertHostileEscaped(), callBridge(), checkActiveDecision(), checkCommute(), checkDue(), checkReminders() (+29 more)
+Cohesion: 0.07
+Nodes (36): assert, assertBalancedSentinelXml(), assertHostileEscaped(), callBridge(), checkActiveDecision(), checkCommute(), checkDue(), checkReminders() (+28 more)
 
 ### Community 146 - "acp-session-pool.js"
-Cohesion: 0.04
-Nodes (97): ALLOWED_SUBAGENT_MODELS, { applyWarmContextDelta }, clampEnvInt(), createAcpSessionPool(), buildMcpServers(), clearWarmState(), currentAuth(), eligibleChildType() (+89 more)
+Cohesion: 0.05
+Nodes (63): ALLOWED_SUBAGENT_MODELS, { applyWarmContextDelta }, clampEnvInt(), ensureSession(), getActiveTurns(), isSessionInvalidationError(), loadBoundedRehydration(), registerActiveTurn() (+55 more)
 
-### Community 147 - "instagram-webhook-and-hitm.test.js"
-Cohesion: 0.06
-Nodes (24): makeFakeReq(), assert, createMockIgDb(), crypto, { EventEmitter }, fs, HITM_PATH, INGRESS_PATH (+16 more)
+### Community 147 - "lifecycle.test.js"
+Cohesion: 0.08
+Nodes (18): makeFakeReq(), assert, CONFIG_PATH, { execFileSync }, fs, os, path, SERVER_PATH (+10 more)
 
 ### Community 148 - "karen-wardrobe-store.js"
-Cohesion: 0.10
-Nodes (42): { buildDailyFormatDirective }, createInstagramDailyPostJob(), runDailyPost(), summarizeCommentTags(), crypto, { formatPersonaVoiceXml }, getJerusalemDateKey(), { INVISIBLE_FORMAT_RE } (+34 more)
+Cohesion: 0.17
+Nodes (28): isRealDir(), crypto, { DB_ERR_SENTINEL }, deleteWardrobeItem(), { detectImage, isRealDir }, ensureWardrobeDir(), formatWardrobePromptSection(), fs (+20 more)
 
 ### Community 149 - "wall-of-fame-routes.js"
-Cohesion: 0.11
-Nodes (28): isWithinDir(), resolveRealOrLex(), resolveSafeMediaFilePath(), { createWallOfFameRag }, createWallOfFameRoutes(), enforceAdminSecret(), handleBridgeRoute(), handleCockpitRoute() (+20 more)
+Cohesion: 0.12
+Nodes (26): redact(), { createWallOfFameRag }, createWallOfFameRoutes(), enforceAdminSecret(), handleBridgeRoute(), handleCockpitRoute(), pruneAdminFailures(), recordActivity() (+18 more)
 
 ### Community 150 - "karen-wardrobe-routes.js"
-Cohesion: 0.13
-Nodes (25): ALLOWED_WARDROBE_FIELDS, checkExtraWof(), createKarenWardrobeHandler(), assertDmStudioMutationAllowed(), autoAttachFromTrace(), enforceCockpitMutationAuth(), handleBridgeRoute(), handleCockpitRoute() (+17 more)
+Cohesion: 0.15
+Nodes (24): ALLOWED_WARDROBE_FIELDS, checkExtraWof(), createKarenWardrobeHandler(), assertDmStudioMutationAllowed(), autoAttachFromTrace(), enforceCockpitMutationAuth(), handleBridgeRoute(), handleCockpitRoute() (+16 more)
 
 ### Community 151 - "createReactionActivityController"
-Cohesion: 0.15
-Nodes (24): A2. Full-Ecosystem Scope (Locked Across All 8 Branches), cloneConfig(), createReactionActivityController(), completeTurn(), dispatchEmojiNow(), evictIfFull(), getConfig(), getOrCreateState() (+16 more)
+Cohesion: 0.16
+Nodes (23): cloneConfig(), createReactionActivityController(), completeTurn(), dispatchEmojiNow(), evictIfFull(), getConfig(), getOrCreateState(), getStatus() (+15 more)
 
 ### Community 152 - "agents-md-reconciler.test.js"
 Cohesion: 0.09
@@ -909,21 +934,17 @@ Nodes (20): BINARY_EXT_TO_MIME, decodeXmlEntitiesOnce(), extractLinearTagStream(
 Cohesion: 0.11
 Nodes (11): assert, BRIDGE_DIR, { createPostgresMemoryDriver }, { EventEmitter }, fs, makeImageRouteDb(), os, path (+3 more)
 
-### Community 155 - "Rs"
-Cohesion: 0.11
-Nodes (27): Ad(), Ai(), B(), bm(), bp(), Co(), da(), dl() (+19 more)
-
-### Community 156 - "instagram-story-carousel-helpers.js"
-Cohesion: 0.13
-Nodes (24): { publishReelContainer }, { publishStoryContainer, publishCarouselContainer }, verifyOutboxHashStream(), badReq(), cleanupMediaArtifacts(), crypto, fetchPermalinkBestEffort(), fs (+16 more)
+### Community 155 - "cdp-card-renderer.js"
+Cohesion: 0.18
+Nodes (22): clamp(), createCdpCardRenderer(), renderCard(), crypto, frameText(), fs, httpError(), mimeOf() (+14 more)
 
 ### Community 157 - "agents-md-reconciler.js"
 Cohesion: 0.13
 Nodes (27): applyReconcilePlan(), buildArchiveMd(), buildDomainReferenceIndex(), buildInvariantsMd(), buildSkillMd(), checkBudget(), classifySection(), classifyWorkspaceSections() (+19 more)
 
-### Community 158 - "Io"
-Cohesion: 0.10
-Nodes (22): df(), Dg(), Di(), ed(), Eo(), Gc(), He(), Io() (+14 more)
+### Community 158 - "sentinel-ro-helpers.js"
+Cohesion: 0.17
+Nodes (16): coerceRawText(), decodeBase64Url(), escapeDrivePhraseLiteral(), extractGmailPlainText(), GOOGLE_EXPORT_MAP, googleRequestWithRetry(), htmlToPlainText(), { INVISIBLE_FORMAT_RE, stripPromptInjectionMarkers } (+8 more)
 
 ### Community 159 - "compilerOptions"
 Cohesion: 0.11
@@ -939,7 +960,7 @@ Nodes (10): clampInt(), createGoogleOAuthClient(), getAccessToken(), getOAuthMet
 
 ### Community 162 - "runtime-tools.js"
 Cohesion: 0.08
-Nodes (61): validateOptionalAgyModel(), assertTalLiveVisualAccess(), assertRecallTurnsAuthorized(), { bridgeRequest }, executeRecallRecentTurns(), { getTurnContext }, INTERACTIVE_EXACT_PHASES, { isEvalMode, isTalLiveActor, isTalBtwCtx } (+53 more)
+Nodes (60): handleToolCall(), readHeartbeatMeta(), assertRecallTurnsAuthorized(), { bridgeRequest }, executeRecallRecentTurns(), { getTurnContext }, INTERACTIVE_EXACT_PHASES, { isEvalMode, isTalLiveActor, isTalBtwCtx } (+52 more)
 
 ### Community 163 - "instagram-dm-studio.test.js"
 Cohesion: 0.07
@@ -950,80 +971,72 @@ Cohesion: 0.53
 Nodes (5): PATH, read_env_key(), sync-podman-secrets.sh script, upsert_podman_secret_from_file(), write_secret_file_if_missing()
 
 ### Community 168 - "scene-pinboard-store.js"
-Cohesion: 0.15
-Nodes (21): buildPublicSceneHintXml(), loadPublicSceneHintXml(), normalizeSlugSet(), { sanitizePinboardField, normalizeRoutineScene }, tryParseJson(), unwrapRows(), buildPinboardSeedIfEmptySql(), buildPinboardUpsertSql() (+13 more)
-
-### Community 169 - "lG"
-Cohesion: 0.14
-Nodes (3): constructor(), lG, setModuleOptions()
+Cohesion: 0.13
+Nodes (23): buildActiveScenePinboard(), maybeEquipPinboard(), buildPublicSceneHintXml(), loadPublicSceneHintXml(), normalizeSlugSet(), { sanitizePinboardField, normalizeRoutineScene }, tryParseJson(), unwrapRows() (+15 more)
 
 ### Community 170 - "wall-of-fame.test.js"
 Cohesion: 0.08
 Nodes (25): ANIMATED_WEBP, assert, createCockpitHttpDriver(), callBridge(), callCockpit(), createMockPgDb(), createStoreMockPgDb(), queryPostgresParams() (+17 more)
 
 ### Community 171 - "loop-keys.js"
-Cohesion: 0.06
-Nodes (46): buildCanonicalLoopKey(), classifyLoopsByDue(), classifyShipmentLifecycle(), computeDefaultShipmentFollowUp(), crypto, effectiveDue(), encodeCanonicalLoopId(), extractLoopEntityKey() (+38 more)
-
-### Community 172 - "._drawShape"
 Cohesion: 0.09
-Nodes (3): d4, distanceToBorder(), PW()
+Nodes (34): buildCanonicalLoopKey(), classifyLoopsByDue(), classifyShipmentLifecycle(), crypto, effectiveDue(), encodeCanonicalLoopId(), extractLoopEntityKey(), extractShipmentIdentifiers() (+26 more)
 
 ### Community 173 - "cdp-proxy.test.js"
-Cohesion: 0.06
-Nodes (38): buildUpstreamHeaders(), createCdpProxy(), crypto, DEFAULT_ALLOWED_HOSTS, fs, http, isAllowedHost(), isAllowedPath() (+30 more)
+Cohesion: 0.05
+Nodes (36): buildUpstreamHeaders(), createCdpProxy(), crypto, DEFAULT_ALLOWED_HOSTS, fs, http, isAllowedHost(), isAllowedPath() (+28 more)
 
 ### Community 174 - "config.js"
-Cohesion: 0.10
-Nodes (15): 1. User Intent & Selected Architecture, 2. Verified Architectural Invariants & Test Alignment, Requirements Anchor: Sparky-AI Dynamic Main Agent Model & Effort Routing, ALLOWED_FAMILY_POST_ROUTES, compactSessionChatHistory(), compactToolObservationContent(), crypto, defaultConfig (+7 more)
+Cohesion: 0.06
+Nodes (30): 1. User Intent & Selected Architecture, 2. Verified Architectural Invariants & Test Alignment, Requirements Anchor: Sparky-AI Dynamic Main Agent Model & Effort Routing, ALLOWED_FAMILY_POST_ROUTES, compactSessionChatHistory(), compactToolObservationContent(), crypto, defaultConfig (+22 more)
 
 ### Community 176 - "createMcpStdioDriver"
 Cohesion: 0.12
 Nodes (20): 1. Executive Summary & Core Architectural Decision, 2. Empirical Ground Truth Verified on Host (2026-11-20), 3. Target Architecture Topology, 4. Core Component Design & Invariants, 5. Phased Rollout Plan (Strangler Fig), A. `sparky-agy` Warm Container & ACP Gateway, B. Direct Family Privacy & Bidirectional Stream Bridge, C. SQL Turn Mirroring, Compaction Capture & Sentinel Isolation (+12 more)
 
 ### Community 177 - "turn-trace-store.js"
-Cohesion: 0.22
+Cohesion: 0.24
 Nodes (17): createTurnTraceStore(), emitEvent(), getTraceById(), listTraces(), recordComplete(), recordStart(), sanitizeCorrelatedRows(), sanitizeTraceFullRow() (+9 more)
 
 ### Community 178 - "whatsapp-ingress-helpers.js"
-Cohesion: 0.08
-Nodes (38): 1. Locked Architecture & 4-Model Periodic Roster (Bootstrap + `/grill-me` Convergence), 2. Live Empirical Probe Ground Truth (`spark-509400` & `agy` CLI, 2026-11-19), 3. Bounded Complex Probes Gating Rollout, 4. Post-Pre-Flight Run #1 `/grill-me` Convergence (Branches 1–5 Locked), A1. Strict Monotonic 6-Tier Periodic Matrix (`COGNITIVE_TIERS` in `/root/vertex-search-bridge/model-router.js`), A3. Generalized Heavy-Model Circuit Breaker & Guardrails, Requirements Anchor: Sparky-AI Gemini 4 Neon 4-Model Periodic Roster, ALLOWED_ROUTER_MODELS (+30 more)
+Cohesion: 0.07
+Nodes (40): 1. Locked Architecture & 4-Model Periodic Roster (Bootstrap + `/grill-me` Convergence), 2. Live Empirical Probe Ground Truth (`spark-509400` & `agy` CLI, 2026-11-19), 3. Bounded Complex Probes Gating Rollout, 4. Post-Pre-Flight Run #1 `/grill-me` Convergence (Branches 1–5 Locked), A1. Strict Monotonic 6-Tier Periodic Matrix (`COGNITIVE_TIERS` in `/root/vertex-search-bridge/model-router.js`), A2. Full-Ecosystem Scope (Locked Across All 8 Branches), A3. Generalized Heavy-Model Circuit Breaker & Guardrails, Requirements Anchor: Sparky-AI Gemini 4 Neon 4-Model Periodic Roster (+32 more)
 
 ### Community 179 - "aK"
 Cohesion: 0.15
 Nodes (4): aK(), e8, j6(), jo()
 
-### Community 180 - "le"
-Cohesion: 0.24
-Nodes (22): bb(), bh(), Bs(), db(), ea(), fb(), fm(), gb() (+14 more)
+### Community 180 - "ut"
+Cohesion: 0.10
+Nodes (45): ab(), bb(), bf(), bh(), Bs(), db(), dm(), ea() (+37 more)
 
 ### Community 181 - "memory-hygiene.js"
-Cohesion: 0.14
-Nodes (21): 7.1 `GET /memories/search` ([server.js](file:///root/vertex-search-bridge/server.js#L10783-L10884)), 7.2 `GET|POST /kg/query` & `/kg/stats` ([kg-store.js](file:///root/vertex-search-bridge/kg-store.js#L1433-L1646)), 7.3 Cold-Start 48h Rehydration (`GET /cortex/rehydrate-48h`), 7. Hybrid RAG & GraphRAG Retrieval Engine, computeRecencyBoost(), EPISODIC_TYPES, extractSearchTokens(), isTestContextNote() (+13 more)
+Cohesion: 0.10
+Nodes (37): 4.2 Manual / Fallback Sleep & Backfill Endpoints, 4.3 Real-Time & Direct Ingestion Paths, 4. How the KB, Vector Memory, & Knowledge Graph Are Created, 6. Memory Hygiene, Soft Supersession & Decay (`memory-hygiene.js`), 7.1 `GET /memories/search` ([server.js](file:///root/vertex-search-bridge/server.js#L10783-L10884)), 7.2 `GET|POST /kg/query` & `/kg/stats` ([kg-store.js](file:///root/vertex-search-bridge/kg-store.js#L1433-L1646)), 7. Hybrid RAG & GraphRAG Retrieval Engine, DEF-05: Semantic Memory Contradiction Detection & Temporal Decay (+29 more)
 
 ### Community 182 - "instagram-api-and-signer.test.js"
 Cohesion: 0.09
 Nodes (12): assert, crypto, dsl, fs, JPG_HEADER, makeAuthMockDb(), os, path (+4 more)
 
-### Community 183 - "host-adapters.test.js"
-Cohesion: 0.11
-Nodes (10): assert, CapCheckWs, fs, HOST_ADAPTERS_PATH, http, net, path, ShotWs (+2 more)
+### Community 183 - "syncMemoryGraphVault"
+Cohesion: 0.13
+Nodes (18): 10. Non-Negotiable Invariants for Future Changes, 1. Critical Disambiguation: Three Separate Knowledge & Graph Systems, 2. End-to-End Architecture & Data Flow, 3.1 Runtime & Volume Topology, 3.2 PostgreSQL Schema & Live State, 3. Infrastructure, Container Mounts & Database Layer, 5.1 Canonical Entity IDs & Bilingual Hebrew/English Slugs, 5.3 Direct PostgreSQL -> Graphify Vault Synthesis (Zero `.md` Files) (+10 more)
 
 ### Community 185 - "Precision Timers & Multi-Phase Conversational Arcs"
 Cohesion: 0.33
 Nodes (5): 1. When to Arm a Self-Wakeup Timer, 2. Writing a Rich `write_in` Handoff, 3. Behaving on `timer_wakeup`, Precision Timers & Multi-Phase Conversational Arcs, Why This Matters
 
-### Community 186 - "instagram-cockpit-routes.js"
-Cohesion: 0.07
-Nodes (52): { normalizeRows }, { safeTokenEqual }, { buildTodayPingSchedule }, { CFG_COLS, TOP_KEYS, normalizeRows, validatePausedUntil }, { createInstagramCockpitActionsHandler }, { createKarenWardrobeHandler }, { isFactFresh }, { normalizeKarenConfig, DEFAULT_KAREN_CONFIG, resolveDayRoutine, WEEKDAYS } (+44 more)
+### Community 186 - "karen-ping-window.js"
+Cohesion: 0.15
+Nodes (25): buildTodayPingSchedule(), { normalizePausedUntil }, { pad2, getJerusalemParts, resolveWindowAnchorDateKey, computeBlockOffsetMins, formatIlHm }, computeBlockOffsetMins(), crypto, escapeXml(), formatIlHm(), getJerusalemParts() (+17 more)
 
-### Community 187 - ".off"
-Cohesion: 0.16
-Nodes (3): ft, g8(), y8
+### Community 187 - ".on"
+Cohesion: 0.08
+Nodes (7): a4, Cj(), e(), dA(), Oo(), vo(), y8
 
 ### Community 188 - "dashboard-memory-helpers.js"
 Cohesion: 0.11
-Nodes (25): {
+Nodes (26): {
   DIRECT_TAL_RE,
   MEM_BASE_COLS,
   MEM_NOT_TEST_SQL,
@@ -1031,75 +1044,83 @@ Nodes (25): {
   isTestMemoryRow,
   isTestEntity,
   isTestKgEdge,
-}, { EPISODIC_TYPES, SUPERSESSION_LOCK_KEY }, executeSupersedeTx(), fs, loadMemoryAncestors(), makeRedactors(), mergePgAndVaultGraph(), normalizeDescendants() (+17 more)
+}, { EPISODIC_TYPES, SUPERSESSION_LOCK_KEY }, executeSupersedeTx(), fs, loadMemoryAncestors(), makeRedactors(), mergePgAndVaultGraph(), normalizeDescendants() (+18 more)
 
 ### Community 189 - "graphify-cluster.py"
 Cohesion: 0.19
 Nodes (3): atomic_write_text(), main(), strip_diacritics()
 
-### Community 190 - "sentinel-ro.test.js"
-Cohesion: 0.14
-Nodes (16): assert, buildSampleArgsForTool(), fs, http, INDEX_PATH, os, path, PKG_JSON_PATH (+8 more)
+### Community 190 - "sentinel-review-contract.test.js"
+Cohesion: 0.06
+Nodes (31): assert, buildSampleArgsForTool(), fs, http, INDEX_PATH, os, path, PKG_JSON_PATH (+23 more)
 
 ### Community 191 - "TurnsTab.tsx"
 Cohesion: 0.13
 Nodes (17): compareSortValues(), SortDir, SortHeaderProps, SortState, SortValue, TableFilterBarProps, useTableSortFilter(), UseTableSortFilterOptions (+9 more)
 
 ### Community 192 - "persona-registry.js"
-Cohesion: 0.05
-Nodes (67): Amendment Ledger (Pre-Flight Run #1 -> Update #1), Global Constraints, Persona Visual Self-Awareness (A+B) Implementation Plan, Review Focus, Revision History, Task 1: Live Probe — `agy-real acp` `ImageContentBlock` Protocol Acceptance `[Complex]`, Task 2: Canonical Persona Assets, Sidecars & Seeding Infrastructure `[Clear]`, Task 3: Persona Visual Registry & Safe Disk Resolver (`persona-registry.js` + `persona-visual-store.js`) `[Complicated]` (+59 more)
+Cohesion: 0.09
+Nodes (43): Amendment Ledger (Pre-Flight Run #1 -> Update #1), Global Constraints, Persona Visual Self-Awareness (A+B) Implementation Plan, Review Focus, Revision History, Task 1: Live Probe — `agy-real acp` `ImageContentBlock` Protocol Acceptance `[Complex]`, Task 2: Canonical Persona Assets, Sidecars & Seeding Infrastructure `[Clear]`, Task 3: Persona Visual Registry & Safe Disk Resolver (`persona-registry.js` + `persona-visual-store.js`) `[Complicated]` (+35 more)
 
 ### Community 193 - "warm-context-delta.test.js"
 Cohesion: 0.11
 Nodes (18): { applyWarmContextDelta, extractSystemContextBlocks, TRACKED_TAGS }, assert, { createAcpSessionPool }, fs, hookUtils, { isToolAllowedForProfile }, os, path (+10 more)
 
 ### Community 194 - "heartbeat-store.test.js"
-Cohesion: 0.07
-Nodes (29): Architecture & Failsafe Summary, Gemini Scheduled Briefings — Morning & End-of-Day Prompts, Task 1 — Daily Morning Brief (Schedule: `07:30 Asia/Jerusalem` Daily), Task 2 — Daily End-of-Day Brief (Schedule: `18:30 Asia/Jerusalem` Daily), Sparky-AI — Gemini Tasks Prompts Reference (Copy & Paste), Task 1 — Real-Time Incoming Email Triage, Task 2 — Daily VIP & Ghosting Follow-Up Radar, Task 3 — Daily Morning Brief (Flight Plan) (+21 more)
+Cohesion: 0.06
+Nodes (36): Architecture & Failsafe Summary, Gemini Scheduled Briefings — Morning & End-of-Day Prompts, Task 1 — Daily Morning Brief (Schedule: `07:30 Asia/Jerusalem` Daily), Task 2 — Daily End-of-Day Brief (Schedule: `18:30 Asia/Jerusalem` Daily), Sparky-AI — Gemini Tasks Prompts Reference (Copy & Paste), Task 1 — Real-Time Incoming Email Triage, Task 2 — Daily VIP & Ghosting Follow-Up Radar, Task 3 — Daily Morning Brief (Flight Plan) (+28 more)
 
-### Community 195 - ".updateShape"
-Cohesion: 0.26
-Nodes (14): Mi(), Vb(), Di(), g4, j4(), l4, o4, q4() (+6 more)
+### Community 195 - "ge"
+Cohesion: 0.04
+Nodes (70): wn(), je(), _6(), aH(), b3(), b6(), bH(), bW() (+62 more)
 
 ### Community 196 - "wall-of-fame-tools.js"
 Cohesion: 0.09
-Nodes (23): cleanStr(), pagedListView(), projectWofIndexItem(), { assertTalLiveVisualAccess }, BLOCKED_WOF_PHASES, BLOCKED_WOF_SESSIONS, cleanStr(), { getTurnContext } (+15 more)
+Nodes (25): assertTalLiveVisualAccess(), cleanStr(), pagedListView(), projectWofIndexItem(), { assertTalLiveVisualAccess }, BLOCKED_WOF_PHASES, BLOCKED_WOF_SESSIONS, cleanStr() (+17 more)
 
-### Community 202 - "syncMemoryGraphVault"
+### Community 197 - "instagram-daily-post-job.js"
 Cohesion: 0.17
-Nodes (11): 1. Critical Disambiguation: Three Separate Knowledge & Graph Systems, 2. End-to-End Architecture & Data Flow, 3.1 Runtime & Volume Topology, 3.2 PostgreSQL Schema & Live State, 3. Infrastructure, Container Mounts & Database Layer, 5.1 Canonical Entity IDs & Bilingual Hebrew/English Slugs, 5. Knowledge Graph Design Internals (`kg-store.js` & `graphify-cluster.py`), 9.1 Tool Access Across Agent Runtimes (+3 more)
+Nodes (15): { buildDailyFormatDirective }, createInstagramDailyPostJob(), runDailyPost(), summarizeCommentTags(), crypto, { formatPersonaVoiceXml }, getJerusalemDateKey(), { INVISIBLE_FORMAT_RE } (+7 more)
+
+### Community 201 - ".needsRefresh"
+Cohesion: 0.13
+Nodes (3): i4, lF(), ND
+
+### Community 202 - "image-generator-policy.js"
+Cohesion: 0.16
+Nodes (21): ASPECTS, createImageGeneratorPolicy(), allowedImageRoots(), checkKeys(), hasCleanSummary(), isAllowedForChild(), isAllowedInvoke(), isCleanText() (+13 more)
 
 ### Community 203 - "sparky-sentinel-ro/package.json"
 Cohesion: 0.20
 Nodes (9): description, engines, node, main, name, private, scripts, test (+1 more)
 
 ### Community 204 - "http-server.js"
-Cohesion: 0.05
-Nodes (44): RFC-8414, RFC-9728, ALLOWED_REDIRECT_HOSTS, { bridgeRequest }, createMcpHttpServer(), crypto, DEFAULT_PUBLIC_ORIGIN, escHtml() (+36 more)
+Cohesion: 0.10
+Nodes (26): RFC-8414, RFC-9728, ALLOWED_REDIRECT_HOSTS, { bridgeRequest }, createMcpHttpServer(), crypto, DEFAULT_PUBLIC_ORIGIN, escHtml() (+18 more)
 
-### Community 205 - "config.js"
-Cohesion: 0.23
-Nodes (17): createInstagramCockpitActionsHandler(), handleCockpitRoute(), handleDismissPost(), buildActiveScenePinboard(), createInstagramCockpitHandler(), handleBridgeRoute(), handleDashboardInstagramConfig(), handleDashboardInstagramOverview() (+9 more)
+### Community 205 - "instagram-cockpit-routes.js"
+Cohesion: 0.12
+Nodes (27): createInstagramCockpitActionsHandler(), handleCockpitRoute(), handleDismissPost(), { normalizeRows }, { safeTokenEqual }, { buildTodayPingSchedule }, { CFG_COLS, TOP_KEYS, normalizeRows, validatePausedUntil }, { createInstagramCockpitActionsHandler } (+19 more)
 
-### Community 209 - "family-mcp/index.js"
-Cohesion: 0.24
-Nodes (11): ALLOWED_TOOL_NAMES, callFamilyBridge(), DEFAULT_BRIDGE_URL, fs, getImmutableFamilySender(), handleToolCall(), readFamilyBridgeToken(), readline (+3 more)
+### Community 209 - "family-mcp.test.js"
+Cohesion: 0.10
+Nodes (21): ALLOWED_TOOL_NAMES, callFamilyBridge(), DEFAULT_BRIDGE_URL, fs, getImmutableFamilySender(), handleToolCall(), readFamilyBridgeToken(), readline (+13 more)
 
 ### Community 210 - "phase2-remediation.test.js"
-Cohesion: 0.07
-Nodes (27): createDecisionRoutesHandler(), DB_ERR_SENTINEL, createAnalyzeDocumentHandler(), acquireSlot(), handleAnalyzeDocumentRoute(), releaseSlot(), assert, { createAcpClient } (+19 more)
+Cohesion: 0.08
+Nodes (25): createAnalyzeDocumentHandler(), acquireSlot(), handleAnalyzeDocumentRoute(), releaseSlot(), assert, { createAcpClient }, { createAcpRoutesHandler }, { createAnalyzeDocumentHandler } (+17 more)
 
 ### Community 211 - "createHostAdapters"
-Cohesion: 0.12
-Nodes (16): 1. Adaptive Autonomy & Closed-Loop Feedback (Epic E4), 2. Quality Gates, Observability & Disaster Recovery (Epic E3), 3. Platform Architecture & Refactoring (Epic E5), DEF-01: Global Attention Budget & Quiet Hours Hold Queue (`23:00–07:00`), DEF-02: Nudge-Effectiveness Telemetry & Sentinel Self-Tuning, DEF-03: Sunday Weekly Review & Overdue Loop Escalation Ladder, DEF-06: Auto-Incident Knowledge Base (`knowledge-base.json`) Draft Capture, DEF-07: Golden Evaluation Dataset Expansion (`3/45` → Core Tools) & Change Gate (+8 more)
+Cohesion: 0.09
+Nodes (23): 1. Adaptive Autonomy & Closed-Loop Feedback (Epic E4), 2. Quality Gates, Observability & Disaster Recovery (Epic E3), 3. Platform Architecture & Refactoring (Epic E5), DEF-01: Global Attention Budget & Quiet Hours Hold Queue (`23:00–07:00`), DEF-02: Nudge-Effectiveness Telemetry & Sentinel Self-Tuning, DEF-03: Sunday Weekly Review & Overdue Loop Escalation Ladder, DEF-06: Auto-Incident Knowledge Base (`knowledge-base.json`) Draft Capture, DEF-07: Golden Evaluation Dataset Expansion (`3/45` → Core Tools) & Change Gate (+15 more)
 
 ### Community 212 - "shared/google-oauth-client.js"
 Cohesion: 0.24
 Nodes (10): clampInt(), createGoogleOAuthClient(), getAccessToken(), getOAuthMeta(), loadOAuthCredentials(), refreshToken(), defaultOAuthFilePath(), fs (+2 more)
 
-### Community 213 - "createSentinelScheduler"
-Cohesion: 0.23
-Nodes (8): safeCoerceErrorMessage(), createSentinelScheduler(), markExternalSlotComplete(), persistWatermark(), readWatermark(), start(), tickDueJobs(), getJerusalemSlotParts()
+### Community 213 - "karen-routine-config.js"
+Cohesion: 0.13
+Nodes (22): clampInt(), isHourInWindow(), normalizeKarenConfig(), { normalizeRoutineScene }, normalizeWeeklyRoutine(), normSlug(), resolveDayRoutine(), VALID_KINDS (+14 more)
 
 ### Community 214 - "backfill-wardrobe-refs.js"
 Cohesion: 0.27
@@ -1110,8 +1131,8 @@ Cohesion: 0.11
 Nodes (24): bridgeRequest(), fs, getBridgeToken(), redactSecretsInError(), atomicWriteJson(), { bridgeRequest, redactSecretsInError }, fs, handleJsonRpcMessage() (+16 more)
 
 ### Community 216 - "db.js"
-Cohesion: 0.12
-Nodes (26): { AsyncLocalStorage }, createDb(), bindPsqlParams(), ensureAcpSchema(), formatPsqlArrayLiteral(), formatPsqlLiteral(), getOrInitPgPool(), normalizePgParams() (+18 more)
+Cohesion: 0.06
+Nodes (46): readSecretFileTrimmed(), resolveConfig(), { AsyncLocalStorage }, createDb(), bindPsqlParams(), ensureAcpSchema(), formatPsqlArrayLiteral(), formatPsqlLiteral() (+38 more)
 
 ### Community 217 - "persona-lore-store.js"
 Cohesion: 0.15
@@ -1125,25 +1146,25 @@ Nodes (11): assert, dsl, fs, JPG, makeJpgMockWs(), makeMockWs(), os, path (+3 mo
 Cohesion: 0.20
 Nodes (4): Fe, fk, Im(), IW()
 
-### Community 220 - "decision-helpers.js"
-Cohesion: 0.16
-Nodes (14): decisionIdMatchesButton(), FAMILY_NON_DECISION_SOURCES, INTERACTIVE_SENTINEL_SOURCES, { INVISIBLE_FORMAT_RE }, mapDecisionLoopAction(), NON_DECISION_SOURCES, parseDecisionButtonId(), SOURCE_ALIAS_GROUPS (+6 more)
+### Community 220 - "family-relay.test.js"
+Cohesion: 0.14
+Nodes (17): assert, BACKUP_FILE, { buildCanonicalLoopKey, generateDeterministicLoopId }, clone(), createFakeWorld(), mergeJsonbLiteral(), queryPostgresJson(), queryPostgresWithStdin() (+9 more)
 
-### Community 221 - "ref_node_path"
+### Community 221 - "ref_node_assert"
 Cohesion: 0.02
-Nodes (129): fs, path, assert, { createAcpSessionPool }, dsl, fs, os, path (+121 more)
+Nodes (98): fs, path, assert, { createAcpSessionPool }, dsl, fs, os, path (+90 more)
 
 ### Community 222 - "cdp-browser-renderer.js"
-Cohesion: 0.16
-Nodes (20): 🛠️ Microservice Bridge (Port 5055), createBrowserRenderer(), assertSafeBrowserUrl(), assertSafeBrowserUrlAsync(), captureScreenshot(), fetchPagePrivate(), renderPage(), renderWithBrowserlessCdp() (+12 more)
+Cohesion: 0.17
+Nodes (19): 🛠️ Microservice Bridge (Port 5055), createBrowserRenderer(), assertSafeBrowserUrl(), assertSafeBrowserUrlAsync(), captureScreenshot(), fetchPagePrivate(), renderPage(), renderWithBrowserlessCdp() (+11 more)
 
 ### Community 224 - "y6"
-Cohesion: 0.15
+Cohesion: 0.18
 Nodes (3): g6(), q3(), y6()
 
-### Community 225 - "instagram-media-signer.js"
-Cohesion: 0.17
-Nodes (12): createInstagramMediaSigner(), clientIp(), handlePublicMediaRequest(), hitLimit(), stageOutboxJpeg(), crypto, fs, isJpegSoi() (+4 more)
+### Community 225 - "createDashboardMemoryHandler"
+Cohesion: 0.27
+Nodes (18): redactKgEdge(), clampFiniteFloat(), createDashboardMemoryHandler(), getCachedEmbedding(), handleGetGraph(), handleListMemories(), handleMemoryDetail(), handleMemoryGet() (+10 more)
 
 ### Community 226 - "persona-reference-policy.test.js"
 Cohesion: 0.12
@@ -1161,37 +1182,37 @@ Nodes (10): Creative images & character consistency, Curated pose templates & an
 Cohesion: 0.24
 Nodes (10): clampInt(), createGoogleOAuthClient(), getAccessToken(), getOAuthMeta(), loadOAuthCredentials(), refreshToken(), defaultOAuthFilePath(), fs (+2 more)
 
-### Community 230 - "dashboard-memory.test.js"
-Cohesion: 0.04
-Nodes (52): assert, { createMcpStdioDriver }, EXPECTED_5_TOOLS, FAMILY_MCP_ENTRY, fs, http, os, path (+44 more)
+### Community 230 - "phase35-parity.test.js"
+Cohesion: 0.06
+Nodes (31): createInstagramWebhookHandler(), processEvents(), crypto, extractWebhookItems(), { INVISIBLE_FORMAT_RE, stripPromptInjectionMarkers }, readRawBodyLimited(), { safeTokenEqual }, sanitizeIgValue() (+23 more)
 
 ### Community 231 - "loop-store.js"
-Cohesion: 0.06
-Nodes (59): updateLoopMetadata(), createFamilyOutboxStore(), ackBatch(), claimDueBatches(), deferBatch(), ensureSchema(), inspectBatchState(), loadQueuedBatch() (+51 more)
+Cohesion: 0.11
+Nodes (44): updateLoopMetadata(), createFamilyOutboxStore(), ackBatch(), claimDueBatches(), deferBatch(), ensureSchema(), inspectBatchState(), loadQueuedBatch() (+36 more)
 
-### Community 232 - "sentinel-error-boundary.js"
-Cohesion: 0.20
-Nodes (13): SENTINEL_ROUTE, SPARKY_ROUTE, createSentinelErrorBoundary(), evictExpiredCooldowns(), handleSentinelError(), recordIncidentCandidate(), sendDirectMetaFallback(), isLikelyCredentialError() (+5 more)
+### Community 232 - ".add"
+Cohesion: 0.26
+Nodes (3): jt(), Ee(), Um()
 
-### Community 233 - "instagram-dm-studio.js"
-Cohesion: 0.14
-Nodes (16): APPROVE_EMOJIS, CANCEL_EMOJIS, chunkDmText(), createInstagramDmStudio(), onMessagingEvent(), { downloadInboundIgImage }, formatAttachmentSummary(), { formatPersonaVoiceXml } (+8 more)
+### Community 233 - "ref_node_crypto"
+Cohesion: 0.13
+Nodes (19): createInstagramAuthStore(), decryptToken(), encryptToken(), getDecryptedToken(), refreshTokenIfDue(), seedBootstrapToken(), crypto, HKDF_INFO (+11 more)
 
-### Community 234 - "whatsapp-intake-media.js"
-Cohesion: 0.05
-Nodes (37): 1. Intent & Why, 2. Locked Decisions Ledger, 3. Goals, Non-Goals & Anti-Goals, 4. Approaches Considered, 5.2 `/screenshots/staging/` & Inbound Document Persistence (`services/vertex-search-bridge/`, `scripts/`), 5.3 `stage_text_file` MCP Tool (`services/sparky-mcp/`, `services/sparky-agy/`), 5.4 Skill Guidance Update, 5.5 Sandbox Write Access & Complex Probe (`services/sparky-agy/`) (+29 more)
+### Community 234 - "createStdioAcpRpcClient"
+Cohesion: 0.11
+Nodes (25): 1. Intent & Why, 2. Locked Decisions Ledger, 3. Goals, Non-Goals & Anti-Goals, 4. Approaches Considered, 5.2 `/screenshots/staging/` & Inbound Document Persistence (`services/vertex-search-bridge/`, `scripts/`), 5.3 `stage_text_file` MCP Tool (`services/sparky-mcp/`, `services/sparky-agy/`), 5.4 Skill Guidance Update, 5.5 Sandbox Write Access & Complex Probe (`services/sparky-agy/`) (+17 more)
 
 ### Community 235 - "Agent Technical Handoff: Replicating Sparky RAGraph Design in Blackboard"
 Cohesion: 0.18
 Nodes (10): 1. Visual & Functional Blueprint (What Makes the "RAGraph" Design Work), 2.1 Existing Building Blocks vs Target Replication, 2.2 Non-Negotiable Blackboard Invariants to Preserve, 2. Architecture Mapping & Gap Analysis (`The-Darwin-Project/Blackboard`), 4.1 Schema Enrichment (Backwards-Compatible in `src/memory/knowledge_graph.py`), 4.2 Target Endpoint 1: `GET /api/knowledge-graph/graph` (`src/routes/knowledge_graph_api.py`), 4.3 Target Endpoint 2: `POST /api/memory/rag-debug` (Hybrid Vector + KG Tracer), 4. Backend Graph & Hybrid RAG Debug Contract (`Blackboard/src`) (+2 more)
 
-### Community 236 - "createDashboardMemoryHandler"
-Cohesion: 0.27
-Nodes (18): redactKgEdge(), clampFiniteFloat(), createDashboardMemoryHandler(), getCachedEmbedding(), handleGetGraph(), handleListMemories(), handleMemoryDetail(), handleMemoryGet() (+10 more)
+### Community 236 - "wall-of-fame-rag.js"
+Cohesion: 0.18
+Nodes (16): ALLOWED_MEDIA_TYPES, assertNoSecrets(), createWallOfFameRag(), deleteWallOfFameVectorsBySlug(), indexWallOfFameItem(), searchWallOfFameMemories(), validateInlineBuffer(), crypto (+8 more)
 
 ### Community 237 - "ref_fs"
-Cohesion: 0.21
-Nodes (12): bridgeRequest(), fs, { bridgeRequest }, fs, isSafeHeartbeatPath(), path, readStdin(), runHook() (+4 more)
+Cohesion: 0.12
+Nodes (21): { execFileSync }, fs, main(), migrateJsCode(), migrateNodes(), migrateUrlParam(), path, runPsql() (+13 more)
 
 ### Community 238 - "gemini-media-tools.js"
 Cohesion: 0.11
@@ -1206,21 +1227,21 @@ Nodes (27): TOOLS, { assertTalLiveVisualAccess, stageBrainImageIfAuthorized }, G
 Cohesion: 0.16
 Nodes (13): assert, CONFIG_PATH, createHarness(), fs, loadPingJobOrFail(), makeBaseConfig(), path, PING_JOB_PATH (+5 more)
 
-### Community 240 - "tr"
-Cohesion: 0.22
-Nodes (3): cr(), EL(), tr()
+### Community 240 - "sentinel-reviewer-policy.js"
+Cohesion: 0.15
+Nodes (19): ALLOWED_SUBAGENT_MODELS, createSentinelReviewerPolicy(), isAllowedForQueueReview(), isAllowedForReviewer(), isCleanTextField(), validateReviewerReadPath(), validateReviewSource(), validateSubagentEntry() (+11 more)
 
 ### Community 241 - "draw"
-Cohesion: 0.22
-Nodes (3): draw(), hU(), n4
+Cohesion: 0.16
+Nodes (4): draw(), hU(), n4, resize()
 
 ### Community 242 - "run"
 Cohesion: 0.17
 Nodes (10): assert, entries, makeHttpErrorResponse(), makePlainJsonResponse(), makeSseStreamResponse(), makeWrappedAbortGaxiosError(), run(), bodyGen() (+2 more)
 
 ### Community 243 - "incident-store.test.js"
-Cohesion: 0.09
-Nodes (36): DEF-04: Real-Time In-Turn Correction Learning (`"No, I meant..."`), containsSecretOrPassword(), createCorrectionLearner(), extractAndSaveCorrection(), detectCorrectionSignal(), findDuplicateFieldNote(), redactAllSecrets(), SECRET_PATTERNS (+28 more)
+Cohesion: 0.10
+Nodes (33): DEF-04: Real-Time In-Turn Correction Learning (`"No, I meant..."`), containsSecretOrPassword(), createCorrectionLearner(), extractAndSaveCorrection(), detectCorrectionSignal(), findDuplicateFieldNote(), redactAllSecrets(), SECRET_PATTERNS (+25 more)
 
 ### Community 244 - "Conversational Multimodal Video Creation"
 Cohesion: 0.33
@@ -1230,47 +1251,40 @@ Nodes (5): Conversational Multimodal Video Creation, Modes, references, & conver
 Cohesion: 0.18
 Nodes (10): Core prompt structure & language, Intentional audio direction, Minimal follow-up edits & safety-block pivot, Physical realism, object permanence & inertia, Reference, Single-shot continuity default, Start-frame first & 2-frame geometry guardrail, Vertical 9:16 safe zones, camera choreography & pacing (+2 more)
 
-### Community 247 - "incident-store.test.js"
-Cohesion: 0.18
-Nodes (13): assert, { DEFAULT_SECRET_PATTERN: sleepSecretPattern }, { execFile, execFileSync }, getTcpPgPool(), isPodmanPostgresAvailable(), isPostgresReachable(), queryPostgresJson(), {
-  redactAllSecrets: learnerRedactAllSecrets,
-  containsSecretOrPassword: learnerContainsSecret,
-} (+5 more)
+### Community 247 - "sentinel-jobs.js"
+Cohesion: 0.10
+Nodes (41): BYPASS_SOURCES, computeQuietHoursVerdict(), getLocalHour(), hourFormatter, isQuietWindow(), buildFallbackContext(), cleanNullable(), cleanPreMeetingTokens() (+33 more)
 
 ### Community 248 - "incident-store.js"
-Cohesion: 0.05
-Nodes (76): ALLOWED_AGY_MODEL_SET, ALLOWED_AGY_MODELS, ALLOWED_WORKSPACES, buildAgyTaskPayload(), buildFencedMissionPrompt(), createAgyMissionQueueStore(), assertDb(), assertOkResult() (+68 more)
+Cohesion: 0.06
+Nodes (64): ALLOWED_AGY_MODEL_SET, ALLOWED_AGY_MODELS, ALLOWED_WORKSPACES, buildAgyTaskPayload(), buildFencedMissionPrompt(), createAgyMissionQueueStore(), assertDb(), assertOkResult() (+56 more)
 
 ### Community 249 - "run"
 Cohesion: 0.17
 Nodes (10): assert, entries, makeHttpErrorResponse(), makePlainJsonResponse(), makeSseStreamResponse(), makeWrappedAbortGaxiosError(), run(), bodyGen() (+2 more)
 
 ### Community 250 - "kg-store.js"
-Cohesion: 0.12
-Nodes (43): 10. Non-Negotiable Invariants for Future Changes, 5.2 Three-Stage Entity Deduplication & Edge Accrual, 5.3 Direct PostgreSQL -> Graphify Vault Synthesis (Zero `.md` Files), atomicWriteFile(), bareTableName(), buildAsciiVaultSlug(), buildCanonicalEntityId(), buildDeterministicEdgeId() (+35 more)
-
-### Community 251 - "sentinel-scheduler.test.js"
-Cohesion: 0.15
-Nodes (12): assert, { createDb }, createRealDbHarness(), dsl, ERROR_BOUNDARY_PATH, fs, JOBS_PATH, path (+4 more)
+Cohesion: 0.14
+Nodes (36): 5.2 Three-Stage Entity Deduplication & Edge Accrual, bareTableName(), buildAsciiVaultSlug(), buildCanonicalEntityId(), buildDeterministicEdgeId(), canonicalDescriptorToString(), createKgStore(), ensureKgTables() (+28 more)
 
 ### Community 252 - "acp-client.js"
 Cohesion: 0.04
-Nodes (70): { buildCandidateList, resolveSilentAndFallbackEgress, runPostTurnMaintenanceWithDeps }, { computeVisualSyncState }, createAcpClient(), runTurn(), crypto, { fetchDialogueWatermarks }, { isCallerAbortError, createTurnTimelineTracker, finalizeTurnTrace }, { isOutageSuppression, computeCandidateTimeoutMs, classifyAcpAttemptError } (+62 more)
+Nodes (73): { buildCandidateList, resolveSilentAndFallbackEgress, runPostTurnMaintenanceWithDeps }, { computeVisualSyncState }, createAcpClient(), runTurn(), crypto, { fetchDialogueWatermarks }, { isCallerAbortError, createTurnTimelineTracker, finalizeTurnTrace }, { isOutageSuppression, computeCandidateTimeoutMs, classifyAcpAttemptError } (+65 more)
 
-### Community 253 - "soft-recycle.test.js"
-Cohesion: 0.15
-Nodes (7): assert, { createAcpSessionPool }, fs, os, path, { readLatestTranscriptUsage }, test
+### Community 253 - "v8"
+Cohesion: 0.17
+Nodes (3): Zi(), Am(), v8
 
 ### Community 254 - "createSentinelQueueMockDb"
-Cohesion: 0.32
-Nodes (13): createSentinelQueueMockDb(), evalSqlExpr(), extractBypassSourcesFromParams(), extractIncludePostQuietHeld(), isRowEligibleQueued(), matchRowsWhere(), parseBooleanArgFlags(), queryPostgresJson() (+5 more)
+Cohesion: 0.13
+Nodes (21): assert, BRIDGE_ROOT, createSentinelQueueMockDb(), evalSqlExpr(), extractBypassSourcesFromParams(), extractIncludePostQuietHeld(), isRowEligibleQueued(), matchRowsWhere() (+13 more)
 
 ### Community 255 - "persona-directive-loader.js"
 Cohesion: 0.22
 Nodes (11): ALL_PRELOAD_KEYS, directiveCache, fs, loadPersonaDirective(), makeSecurityError(), MODE_FILES, path, PERSONA_DIR (+3 more)
 
 ### Community 256 - "mcp.test.js"
-Cohesion: 0.11
+Cohesion: 0.12
 Nodes (13): RUNTIME_AND_REMOTE_TOOLS, RUNTIME_ONLY_NAMES, assert, { createMcpHttpServer, processJsonRpcMessage }, crypto, fs, http, RFC-7591 (+5 more)
 
 ### Community 257 - "instagram-tools.js"
@@ -1278,32 +1292,35 @@ Cohesion: 0.18
 Nodes (15): assertDailyVideosAllowed(), { assertTalLiveVisualAccess, stageBrainImageIfAuthorized }, cleanStr(), DM_STUDIO_KINDS, getRawMediaPaths(), { getTurnContext }, { handleGeminiMediaTool }, handleInstagramTool() (+7 more)
 
 ### Community 261 - "redactSecretText"
-Cohesion: 0.16
-Nodes (24): buildCompactContextNotesIndex(), buildCompactFieldNotesIndex(), { buildFieldNotesPromotionReport }, createCortexSleepService(), buildSleepContextBundle(), commitSleepConsolidation(), safeBuildPromotionReport(), formatIsraelIsoDate() (+16 more)
+Cohesion: 0.11
+Nodes (31): 4.1 Primary Path: Nightly Cortex Sleep Consolidation (`01:05` IST), atomicWriteJson(), buildCompactContextNotesIndex(), buildCompactFieldNotesIndex(), { buildFieldNotesPromotionReport }, createCortexSleepService(), buildSleepContextBundle(), commitSleepConsolidation() (+23 more)
 
-### Community 262 - "Sparky-Plex: Autonomous Executive Assistant & Infrastructure"
-Cohesion: 0.25
-Nodes (7): Automated Backup, 🔄 Automated Backup & Disaster Recovery, Full Disaster Recovery, 📁 Repository Structure, 🔒 Security & Privacy Notice, Sparky-Plex: Autonomous Executive Assistant & Infrastructure, 🏛️ System Architecture
+### Community 262 - "kg-store.test.js"
+Cohesion: 0.16
+Nodes (11): assert, { execFile }, fs, kgModule, makeSyntheticVector(), path, queryPostgresJson(), queryPostgresWithStdin() (+3 more)
 
 ### Community 263 - "Instagram Candid Lifestyle & Feed Craft"
 Cohesion: 0.29
 Nodes (6): 1. Candid Golden Rule, 2. Dynamic Angles & Uninhibited Framing, 3. Candid Micro-Gestures & Real-World Imperfections, 4. Bold Contrast & Carousel Storytelling, 5. Minimal Human Captions, Instagram Candid Lifestyle & Feed Craft
 
-### Community 264 - "probe-memory-contradictions.js"
+### Community 264 - "incident-store.test.js"
 Cohesion: 0.18
-Nodes (18): 4.2 Manual / Fallback Sleep & Backfill Endpoints, 4.3 Real-Time & Direct Ingestion Paths, 4. How the KB, Vector Memory, & Knowledge Graph Are Created, 6. Memory Hygiene, Soft Supersession & Decay (`memory-hygiene.js`), DEF-05: Semantic Memory Contradiction Detection & Temporal Decay, createMemoryHygieneStore(), findCandidateNeighbors(), ingestMemoryWithHygiene() (+10 more)
+Nodes (13): assert, { DEFAULT_SECRET_PATTERN: sleepSecretPattern }, { execFile, execFileSync }, getTcpPgPool(), isPodmanPostgresAvailable(), isPostgresReachable(), queryPostgresJson(), {
+  redactAllSecrets: learnerRedactAllSecrets,
+  containsSecretOrPassword: learnerContainsSecret,
+} (+5 more)
 
 ### Community 265 - "Sparky Brain Sync Workflow"
 Cohesion: 0.33
 Nodes (5): Safety Invariants, Sparky Brain Sync Workflow, Step 1 — Audit Existing State Before Writing, Step 2 — Respect Consent & Confirmation Boundaries, Step 3 — Route Each Artifact to the Exact Right Tool
 
-### Community 266 - "kg-store.test.js"
-Cohesion: 0.16
-Nodes (11): assert, { execFile }, fs, kgModule, makeSyntheticVector(), path, queryPostgresJson(), queryPostgresWithStdin() (+3 more)
+### Community 266 - "tr"
+Cohesion: 0.27
+Nodes (3): cr(), EL(), tr()
 
-### Community 267 - "createHostAdapters"
-Cohesion: 0.38
-Nodes (7): DEF-10: Bridge Monolith Decomposition (`server.js`), Native PG Pool & `BRIDGE_URL` Env, createHostAdapters(), checkNfs(), listContainers(), probeServices(), runDatabaseMaintenance(), probeHttpEndpointNative()
+### Community 267 - "sentinel-commute-helpers.js"
+Cohesion: 0.27
+Nodes (11): evaluateCommuteWindow(), filterAndSortEvents(), formatCommuteBriefingLine(), formatOriginLabel(), hasVideo(), isPhysical(), isVirtualLink(), nextPriorPhysical() (+3 more)
 
 ### Community 268 - "Agent Technical Handoff: Knowledge Graph Explorer UI & Visualization Logic"
 Cohesion: 0.20
@@ -1325,21 +1342,21 @@ Nodes (14): pg, dependencies, pg, description, engines, node, main, name (+6 mor
 Cohesion: 0.33
 Nodes (5): 1. Context Hydration Before Acting (Orient), 2. Choosing the Right Response Shape (Decide -> Act), 3. Clean Closure & Continuity, Decision Pipeline & Conversational Flow, Why This Matters
 
-### Community 274 - "createInstagramApiClient"
-Cohesion: 0.52
-Nodes (7): createInstagramApiClient(), graphRequest(), publishMediaPost(), publishReelPost(), replyToComment(), sendDirectMessage(), sleep()
+### Community 274 - "ref_node_crypto"
+Cohesion: 0.24
+Nodes (13): assertNotSymlinkFile(), crypto, decryptN8nCredential(), evpBytesToKeyMd5(), { execFileSync }, fs, inspectWorkflowVerifyFallback(), main() (+5 more)
 
 ### Community 275 - "dashboard-control-routes.js"
-Cohesion: 0.24
-Nodes (10): { buildAdminMutationSql }, createDashboardControlHandler(), handleControlPost(), requireDb(), { DB_ERR_SENTINEL, isDbError }, { isContainerPeerDenied }, parsePgBigIntId(), { safeTokenEqual } (+2 more)
+Cohesion: 0.21
+Nodes (11): { buildAdminMutationSql }, createDashboardControlHandler(), handleControlPost(), requireDb(), { DB_ERR_SENTINEL, isDbError }, { isContainerPeerDenied }, parsePgBigIntId(), { safeTokenEqual } (+3 more)
 
 ### Community 277 - "karen-weekly-planner-job.js"
-Cohesion: 0.21
-Nodes (12): validatePlannerRoutine(), createKarenWeeklyPlannerJob(), runWeeklyPlanner(), { DB_ERR_SENTINEL }, extractBalancedJsonObject(), { INVISIBLE_FORMAT_RE }, { listWardrobeItems }, { normalizeRows, validatePlannerRoutine } (+4 more)
+Cohesion: 0.17
+Nodes (14): DB_ERR_SENTINEL, validatePlannerRoutine(), WEEKDAYS, createKarenWeeklyPlannerJob(), runWeeklyPlanner(), { DB_ERR_SENTINEL }, extractBalancedJsonObject(), { INVISIBLE_FORMAT_RE } (+6 more)
 
-### Community 278 - "createMetaTokenReader"
-Cohesion: 0.70
-Nodes (5): createMetaTokenReader(), getMetaAppSecret(), getMetaVerifyToken(), parseEnvKey(), refreshIfNeeded()
+### Community 278 - "pp"
+Cohesion: 0.20
+Nodes (11): Ad(), bp(), Ds(), er(), gp(), iu(), pp(), rm() (+3 more)
 
 ### Community 279 - "Wardrobe & Weekly Routine Flow"
 Cohesion: 0.40
@@ -1353,9 +1370,9 @@ Nodes (13): assert, createPersonaLoaderDriver(), captureWarnings(), createMapped
 Cohesion: 0.33
 Nodes (5): 1. Google Tasks & Google Keep Boundary, 2. Interactive Incognito Browser Testing, 3. Heavy Coding & Host Diagnostics, 4. Honest Ground Truth, Search Budget & Attribution, Workspace, Browser & Research Discipline
 
-### Community 283 - "instagram-inbound-media.js"
-Cohesion: 0.27
-Nodes (10): ALLOWED_SUFFIXES, crypto, downloadInboundIgImage(), fs, isSafeIgInboundHost(), path, readBoundedBody(), sniffImageMagic() (+2 more)
+### Community 283 - "ref_child_process"
+Cohesion: 0.28
+Nodes (7): assert, { createLoopStore }, { execFile }, queryPostgresJson(), queryPostgresWithStdin(), store, test
 
 ### Community 285 - "Public Instagram Editorial & Triage"
 Cohesion: 0.40
@@ -1365,13 +1382,21 @@ Nodes (4): 1. Bold Creator Tone & Privacy Boundary, 2. Untrusted Audience Commen
 Cohesion: 0.36
 Nodes (10): inspectGraph(), inspectGraphAs(), inspectLineage(), listMemories(), parseJsonSafe(), previewReconcile(), previewSleep(), resyncVault() (+2 more)
 
+### Community 287 - "u8"
+Cohesion: 0.38
+Nodes (7): Ub(), a8(), l8(), n8(), o8(), s8(), u8()
+
 ### Community 288 - "dashboard-memory.test.js"
-Cohesion: 0.25
-Nodes (8): createCockpitMemoryHttpDriver(), isTestContent(), memStatus(), mockQueryPostgresJson(), mockQueryPostgresParams(), resolveSupersessionGraph(), readBodyStrict(), sendJson()
+Cohesion: 0.07
+Nodes (29): assert, { createCockpitMemoryHttpDriver }, { createDashboardRoutesHandler }, { createDb }, { createKgStore }, dsl, { execFileSync }, fs (+21 more)
 
 ### Community 289 - "generate-flow-map.js"
-Cohesion: 0.05
-Nodes (51): assertNoLeakage(), buildMappedToolIndex(), CAPABILITY_DOMAINS, collectForbiddenToolNames(), DEFAULT_OUTPUT_PATH, DEFAULT_SKILLS_DIR, escapeRegExp(), FORBIDDEN_OUTPUT_CHECKS (+43 more)
+Cohesion: 0.08
+Nodes (32): assertNoLeakage(), buildMappedToolIndex(), CAPABILITY_DOMAINS, collectForbiddenToolNames(), DEFAULT_OUTPUT_PATH, DEFAULT_SKILLS_DIR, escapeRegExp(), FORBIDDEN_OUTPUT_CHECKS (+24 more)
+
+### Community 291 - "legal-portal.js"
+Cohesion: 0.33
+Nodes (3): renderLegalPage(), SHARED_STYLE, { SPARKY_LOGO_DATA_URI }
 
 ### Community 292 - "whisper-transcribe.test.js"
 Cohesion: 0.22
@@ -1387,7 +1412,11 @@ Nodes (4): Isolation Invariants, Reference Sheets (`references/`), Sibling Perso
 
 ### Community 299 - "context-continuation.test.js"
 Cohesion: 0.05
-Nodes (58): chatHistoryFilter, { classifyChatTurnRole, formatNonUserTriggerPreview }, createAcpRoutesHandler(), handleAcpOrSearchRoute(), requireBridgeToken(), dns, ERROR_STATUS_ALLOWLIST, { escapeSanitizedXml } (+50 more)
+Nodes (67): chatHistoryFilter, { classifyChatTurnRole, formatNonUserTriggerPreview }, createAcpRoutesHandler(), handleAcpOrSearchRoute(), requireBridgeToken(), dns, ERROR_STATUS_ALLOWLIST, { escapeSanitizedXml } (+59 more)
+
+### Community 311 - "services_vertex_search_bridge_url_watcher_invisible_format_re"
+Cohesion: 0.28
+Nodes (7): createCortexRehydrateHandler(), buildRehydrated48hContext(), handleRehydrateRoute(), { INVISIBLE_FORMAT_RE, stripPromptInjectionMarkers, escapeSanitizedXml }, { redactSecretsInError }, { redactSecretsMultiline }, trimAtWordBoundary()
 
 ### Community 314 - "Design Spec: Persona Visual Self-Awareness (A+B) — `EDITH`, `FRIDAY`, `KAREN`"
 Cohesion: 0.20
@@ -1397,32 +1426,24 @@ Nodes (8): 1. Intent & Why, 2. Canonical Image-to-Persona Mapping, 4. Constraint
 Cohesion: 0.22
 Nodes (8): Behavioral Annotations, Boundary Notes, OODA Loop Overlay & Cynefin Re-Weighting, Overlapping-Loops Decision Map, Phase x Capability Boundary Table, Transition Skill Pointers, Turn-Flow Map (Overlapping-Loops Architecture), Why This Map Exists
 
-### Community 317 - "createInstagramAuthStore"
-Cohesion: 0.60
-Nodes (6): createInstagramAuthStore(), decryptToken(), encryptToken(), getDecryptedToken(), refreshTokenIfDue(), seedBootstrapToken()
-
-### Community 318 - "migrate-workflow-bridge-urls.js"
-Cohesion: 0.29
-Nodes (9): { execFileSync }, fs, main(), migrateJsCode(), migrateNodes(), migrateUrlParam(), path, runPsql() (+1 more)
-
 ## Knowledge Gaps
 - **30 isolated node(s):** `PATH`, `PATH`, `PATH`, `PATH`, `HOME` (+25 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3252 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **63 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3253 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **74 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `b()` connect `e` to `mcp.test.js`, `MemoryGraphCanvas-BkVs93KK.js`, `m6`, `t`, `acp-client.test.js`, `dashboard-memory.test.js`, `index-C2mxOoj0.js`, `google-oauth-client.test.js`, `n`, `le`, `dG`, `ref_node_path`, `c`, `sparky-runtime-dsl.js`?**
-  _High betweenness centrality (0.213) - this node is a cross-community bridge._
+- **Why does `b()` connect `index-C2mxOoj0.js` to `mcp.test.js`, `MemoryGraphCanvas-BkVs93KK.js`, `ge`, `n`, `acp-client.test.js`, `phase35-parity.test.js`, `e`, `google-oauth-client.test.js`, `whatsapp-intake-parity.test.js`, `ut`, `dG`, `sparky-runtime-dsl.js`?**
+  _High betweenness centrality (0.212) - this node is a cross-community bridge._
 - **Are the 36 inferred relationships involving `Bb()` (e.g. with `af()` and `al()`) actually correct?**
   _`Bb()` has 36 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PATH`, `PATH`, `PATH` to the rest of the system?**
   _30 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `server.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.012177515535747913 - nodes in this community are weakly interconnected._
-- **Why does `a()` connect `e` to `MemoryGraphCanvas-BkVs93KK.js`, `Gk`, `t`, `dz`, `.updateShape`, `m6`, `wall-of-fame.test.js`, `l`, `Bb`, `xf`, `ut`, `c`, `Rs`, `omni-video-and-reels.test.js`, `Io`?**
-  _High betweenness centrality (0.117) - this node is a cross-community bridge._
+  _Cohesion score 0.012178836600608941 - nodes in this community are weakly interconnected._
+- **Why does `a()` connect `n` to `MemoryGraphCanvas-BkVs93KK.js`, `Gk`, `n`, `e`, `index-C2mxOoj0.js`, `wall-of-fame.test.js`, `Bb`, `WN`, `l`, `pn`, `ut`, `xf`, `omni-video-and-reels.test.js`, `u8`?**
+  _High betweenness centrality (0.119) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `n()` (e.g. with `e5()` and `tK()`) actually correct?**
   _`n()` has 4 INFERRED edges - model-reasoned connections that need verification._
 - **Should `reaction-commands.test.js` be split into smaller, more focused modules?**

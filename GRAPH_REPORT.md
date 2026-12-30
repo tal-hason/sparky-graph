@@ -1,7 +1,7 @@
 # Graph Report - sparky-backup  (2026-12-30)
 
 ## Corpus Check
-- 507 files · ~1,279,322 words
+- 507 files · ~1,279,426 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 21 file(s) not represented in the graph (top: (none) 11, .service 5, .css 3)
 
@@ -1661,7 +1661,7 @@ Nodes (4): Architecture & Failsafe Summary, Gemini Scheduled Briefings — Morni
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `st()` connect `r2` to `MemoryGraphCanvas-Bjh8pWhv.js`, `e`, `l`, `Vb`, `tt`, `n`, `omni-video-and-reels.test.js`?**
-  _High betweenness centrality (0.186) - this node is a cross-community bridge._
+  _High betweenness centrality (0.184) - this node is a cross-community bridge._
 - **Are the 36 inferred relationships involving `Vb()` (e.g. with `ab()` and `bb()`) actually correct?**
   _`Vb()` has 36 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PATH`, `PATH`, `PATH` to the rest of the system?**
@@ -1669,7 +1669,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `vertex-search-bridge/server.js` be split into smaller, more focused modules?**
   _Cohesion score 0.012179998228363895 - nodes in this community are weakly interconnected._
 - **Why does `json()` connect `omni-video-and-reels.test.js` to `r2`?**
-  _High betweenness centrality (0.186) - this node is a cross-community bridge._
+  _High betweenness centrality (0.184) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `n()` (e.g. with `e5()` and `tK()`) actually correct?**
   _`n()` has 4 INFERRED edges - model-reasoned connections that need verification._
 - **Should `reaction-commands.test.js` be split into smaller, more focused modules?**
